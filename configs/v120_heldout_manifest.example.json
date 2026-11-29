@@ -1,0 +1,7 @@
+{
+  "protocol": "ACTIONLENS_V120_PREDECLARED_TEMPORAL_PRESETS",
+  "frozen_before_scoring": true,
+  "selection_rule": "NO_AUTOMATIC_PRESET_SELECTION",
+  "training_participant_ids": [],
+  "videos": []
+}

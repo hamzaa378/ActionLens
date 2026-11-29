@@ -1,0 +1,12 @@
+# v0.23.0 — Fixed-policy dense temporal localization
+
+Exploratory on already inspected P02/P03/P04; not an official benchmark or independent test. No additional datasets or retraining. Existing reports and checkpoint remain unchanged.
+
+- RUN_129 verifies source; RUN_130 freezes a plan after recomputing the v0.22 benchmark. This can take CPU time and does not start inference.
+- RUN_131 P02 1 (enter DENSE) creates a 1-second stride report. RUN_132 audits it. Repeat P03 and P04. Run one invocation at a time.
+- Optional RUN_131 P02 0.5 only after the 1-second report for P02 exists. Repeat other participants only if justified by results. This roughly doubles the number of additional anchors relative to 1s.
+- Existing 2-second grid and exact shared intervals are reused from audited probability caches; half-second experiments reuse the 1-second records. Each new anchor uses three official TSM passes (4-second input and centered 2/1-second inputs). Policies are original 4s, centered 2s, and fixed Long 60 joint probability fusion (60/30/10). Original 4s anchors can be clipped at video end as in the historical workflow.
+- Dense output reports in reports/v230 store top-five results per policy, not full new marginal distributions. Partial journals are updated every 25 completed anchors; resume the same command if interrupted. Do not edit journals or run two commands on the same participant/stride concurrently. Completed reports are immutable; the partial journal remains as a record.
+- Same-policy internal mAP deltas compare detections on the same full video and GT with the original 2-second stride. Boundary statistics use confidence-ordered one-to-one same-class matches at tIoU .3, plus matched-only start/end MAE and F1. Matched-only errors can change with the matched subset; interpret with TP/FP/FN. Detection remains approximate clip-to-interval merging, not a learned boundary model.
+- Midpoint recognition is descriptive at each grid: finer grids have different eligible counts, not paired accuracy improvements. Shared anchors retain identical predictions. Use fixed-video internal mAP for the stride comparison. Runtime is loop time including journal writes and excludes model load/audit; not an end-to-end latency comparison.
+- Source tests use synthetic fixtures; native Windows CUDA remains unverified at release. No new improvement claimed. Expanded cohort, new architectures and learned boundary supervision are separate future work.

@@ -1,0 +1,37 @@
+# Local datasets, downloaded third-party repositories, media and checkpoints
+/datasets/
+/tools/
+/weights/
+/outputs/
+/reports/
+/_state/
+/_update_backups/
+/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.vscode/
+.idea/
+.env
+/configs/local.yaml
+/configs/local.json
+
+# Additional publication safeguards
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.pkl
+*.zip
+*.7z
+*.tar.gz
+*.log
+.env.*
+!.env.example

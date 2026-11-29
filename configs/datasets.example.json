@@ -1,0 +1,9 @@
+{
+  "epic_annotations_source": "datasets/epic_kitchens/annotations_source",
+  "epic_downloader_source": "tools/epic_downloader",
+  "epic_download_root": "datasets/epic_kitchens/videos_download",
+  "fpvsum_source": "datasets/fpvsum/source",
+  "fpvsum_videos": "datasets/fpvsum/videos",
+  "pilot_manifest": "datasets/manifests/epic_validation_pilot.csv",
+  "notes": "No downloaded datasets or inferred model results are included."
+}
