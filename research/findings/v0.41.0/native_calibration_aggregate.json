@@ -1,0 +1,27 @@
+{
+  "automatic_promotion": false,
+  "limitations": [
+    "Same previously inspected cohort; participant-held-out fitting only.",
+    "ECE is a sample-weighted mean of per-video ECE values, not pooled ECE.",
+    "Calibration is top-label correctness, not a calibrated multiclass distribution. No deployment."
+  ],
+  "policies": {
+    "candidate": {
+      "calibrated_brier": 0.1824657385727276,
+      "calibrated_ece": 0.06446061252224085,
+      "count": 2751,
+      "raw_brier": 0.1817808151760103,
+      "raw_ece": 0.06929633363140676
+    },
+    "reference": {
+      "calibrated_brier": 0.18033820138034487,
+      "calibrated_ece": 0.061952082985318326,
+      "count": 2751,
+      "raw_brier": 0.17954904798385543,
+      "raw_ece": 0.06526728255906943
+    }
+  },
+  "source_plan_sha256": "d9a05087179d53275464ef89f59990b1cdd44a9ffdda41ccf399987c5c55d253",
+  "source_report_sha256": "80847d3d0d7adcfa969d00d2e60905f89ea81f53ca8817a1bcea1af280c57720",
+  "status": "TRAIN_PARTICIPANT_DISJOINT_BIN_CALIBRATION_NOT_INDEPENDENT"
+}
