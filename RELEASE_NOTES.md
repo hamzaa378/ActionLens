@@ -1,3 +1,15 @@
+## v0.41.0 HF1 — Windows file URI compatibility
+
+Normalizes review media paths to absolute paths before URI conversion; uses a portable temporary-directory fixture and adds relative/rooted path URI regression coverage. Native Windows re-verification pending. Release schema and version remain 0.41.0; no research algorithm or model change.
+
+# v0.41.0 — Semantic Activity Review
+
+New task-aware selector, participant-held-out bin calibration diagnostics, common-timeline comparison, editable summary intervals, sampled tracking overlays and chronological activity exports. See [v0.41 documentation](docs/V410_SEMANTIC_ACTIVITY_REVIEW.md). Native v0.41 evaluation and GUI acceptance pending; no automatic promotion. Historical source remains intact.
+
+# v0.36.0 — dense interaction-proxy timeline and summary preview
+
+Cumulative v0.35 research baseline. New exploratory dense recognition continuity, motion evidence, temporal AP, summary budget and optional silent MP4. No protected evaluation scoring, new weights or promotion. Native execution pending.
+
 # v0.35.0 Stage A + B (2026-11-29)
 
 Cumulative source release from exact v0.34.0. Includes verified Stage A diagnostics and new adaptive spatial diagnostics, training-only paired experiments, immutable reports, searchable local review, publication aggregate export. No policy promotion or model updates. Native Stage B results pending. See docs/V350_ADAPTIVE_SPATIAL_STAGE_B.md.
@@ -183,3 +195,21 @@ Greedy capped class-support acquisition, distinct unused participants, frozen li
 Preserves all official media, checkpoints, reports and old releases. Requires completed v320 audit. Fixed training videos P22_103 (HEVC) and P24_07 (H.264), 48 evenly spaced complete anchors each, 4/2/1s contexts. Baseline replay must match v320 probabilities within 1e-4 with no top1 or top5-set changes. Silent H.264 proxies: 720p30 CRF22 capped rate 2M, 480p30 CRF24 capped rate 800k. Each encode checks space for original-size cap plus 10 GiB reserve; output cap approximate, metadata must match duration within 0.15 s, expected dimensions, fps and codec. Failed partials preserved; no originals replaced. A completed proxy must have matching SHA-256 and receipt; completed sample predictions can be reused. Interrupted sample inference restarts only that sample set. The pilot measures paired midpoint recognition for fixed original4s, short2s, long70, actual derivative size, encode time and combined decode/inference time. Sparse samples do NOT provide temporal mAP. No development scoring, independent test, promotion, or new weights. No automated cleanup; proxies add storage until originals can be archived separately.
 
 Windows: RUN_173_VERIFY_V330_SOURCE_FRESH_WINDOWS_CMD.cmd, RUN_174_FREEZE_PROXY_PILOT_V330_FRESH_WINDOWS_CMD.cmd, RUN_175_RUN_PROXY_PILOT_V330_FRESH_WINDOWS_CMD.cmd. Output reports/v330/proxy_pilot_result.json.
+
+## v0.37.0
+
+Added optional MediaPipe hand landmarks + EfficientDet-Lite0 object boxes, persistent proximity episodes, gated temporal candidate and interaction summary ablation, verified baseline guard, replay audit and audio-aware reference preview. New dependencies are opt-in and isolated. Native detector setup/inference pending; no camera compensation, contact validation or model promotion.
+
+## v0.38.0
+
+Added a boundary-aware contiguous-clip selector, soft motion and interaction fusion, exact noun compatibility candidates, structural and annotation overlap evaluation, deterministic report replay and strict-duration audio preview. No automatic promotion.
+
+## v0.39.0
+- Custom-video pipeline using pinned TSM, optional verified MediaPipe environment, dense temporal events, four summary options and strict audio export.
+- Quality-first and balanced summary candidates; training-only benchmark and replay audit.
+- Local clickable video timeline and report integrity audit. Native inference and annotation-based scoring pending.
+
+
+## v0.40.0 — Semantic intelligence and video studio
+
+Additive local candidate: bounded translation compensation, one-to-one gap-aware object association, confidence-constrained temporal and boundary refinement, multi-objective selection with 5–30% configurable budget, strict audio rendering, audited cache reuse, Tkinter studio, multi-video comparison, blinded review packs and rating ingestion, training-only paired experiment and holdout preparation. Reference retained. No weight updates, automatic promotion, independent scoring or GitHub publication. See `docs/V400_INTELLIGENCE_STUDIO.md`.

@@ -1,0 +1,237 @@
+{
+  "aggregate": {
+    "correct": {
+      "candidate": 1538,
+      "reference": 1530
+    },
+    "corrected": 14,
+    "eligible": 2751,
+    "introduced": 6,
+    "mean_video_internal_map": {
+      "candidate": 0.3359976,
+      "reference": 0.3384342
+    },
+    "reliability": {
+      "candidate": {
+        "bins": [
+          {
+            "accuracy": 0.1827956989247312,
+            "count": 93,
+            "lower": 0.0,
+            "mean_score": 0.06784837548387097,
+            "upper": 0.1
+          },
+          {
+            "accuracy": 0.2198581560283688,
+            "count": 282,
+            "lower": 0.1,
+            "mean_score": 0.15575813131205674,
+            "upper": 0.2
+          },
+          {
+            "accuracy": 0.28753993610223644,
+            "count": 313,
+            "lower": 0.2,
+            "mean_score": 0.24959201741214057,
+            "upper": 0.3
+          },
+          {
+            "accuracy": 0.34797297297297297,
+            "count": 296,
+            "lower": 0.3,
+            "mean_score": 0.3487343393581081,
+            "upper": 0.4
+          },
+          {
+            "accuracy": 0.47411444141689374,
+            "count": 367,
+            "lower": 0.4,
+            "mean_score": 0.4522801022888283,
+            "upper": 0.5
+          },
+          {
+            "accuracy": 0.55,
+            "count": 340,
+            "lower": 0.5,
+            "mean_score": 0.5494423602352941,
+            "upper": 0.6
+          },
+          {
+            "accuracy": 0.7242647058823529,
+            "count": 272,
+            "lower": 0.6,
+            "mean_score": 0.6480323267647058,
+            "upper": 0.7
+          },
+          {
+            "accuracy": 0.8493723849372385,
+            "count": 239,
+            "lower": 0.7,
+            "mean_score": 0.7480236558995815,
+            "upper": 0.8
+          },
+          {
+            "accuracy": 0.8594377510040161,
+            "count": 249,
+            "lower": 0.8,
+            "mean_score": 0.8517690264257028,
+            "upper": 0.9
+          },
+          {
+            "accuracy": 0.97,
+            "count": 300,
+            "lower": 0.9,
+            "mean_score": 0.9617024383666668,
+            "upper": 1.0
+          }
+        ],
+        "brier": 0.1817808151760103,
+        "count": 2751,
+        "ece": 0.035779173137041084
+      },
+      "reference": {
+        "bins": [
+          {
+            "accuracy": 0.16666666666666666,
+            "count": 90,
+            "lower": 0.0,
+            "mean_score": 0.06709159277777778,
+            "upper": 0.1
+          },
+          {
+            "accuracy": 0.20141342756183744,
+            "count": 283,
+            "lower": 0.1,
+            "mean_score": 0.1551695466784452,
+            "upper": 0.2
+          },
+          {
+            "accuracy": 0.27884615384615385,
+            "count": 312,
+            "lower": 0.2,
+            "mean_score": 0.24981999083333334,
+            "upper": 0.3
+          },
+          {
+            "accuracy": 0.348993288590604,
+            "count": 298,
+            "lower": 0.3,
+            "mean_score": 0.3487223773154362,
+            "upper": 0.4
+          },
+          {
+            "accuracy": 0.47411444141689374,
+            "count": 367,
+            "lower": 0.4,
+            "mean_score": 0.45243651871934604,
+            "upper": 0.5
+          },
+          {
+            "accuracy": 0.5513196480938416,
+            "count": 341,
+            "lower": 0.5,
+            "mean_score": 0.5494025583577713,
+            "upper": 0.6
+          },
+          {
+            "accuracy": 0.7242647058823529,
+            "count": 272,
+            "lower": 0.6,
+            "mean_score": 0.6480323267647058,
+            "upper": 0.7
+          },
+          {
+            "accuracy": 0.8493723849372385,
+            "count": 239,
+            "lower": 0.7,
+            "mean_score": 0.7480236558995815,
+            "upper": 0.8
+          },
+          {
+            "accuracy": 0.8594377510040161,
+            "count": 249,
+            "lower": 0.8,
+            "mean_score": 0.8517690264257028,
+            "upper": 0.9
+          },
+          {
+            "accuracy": 0.97,
+            "count": 300,
+            "lower": 0.9,
+            "mean_score": 0.9617024383666668,
+            "upper": 1.0
+          }
+        ],
+        "brier": 0.17954904798385543,
+        "count": 2751,
+        "ece": 0.032406953420574335
+      }
+    },
+    "summary_comparison": {
+      "balanced": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 162,
+        "human_summary_f1": null,
+        "mean_annotation_duration_coverage": 0.16125429270057387,
+        "mean_confidence": 0.7603776864467102,
+        "mean_distinct_pairs": 23.0,
+        "mean_run_seconds": 5.68501123,
+        "total_continuous_runs": 100,
+        "total_selected_seconds": 568.501123,
+        "total_target_seconds": 568.65915,
+        "videos": 5,
+        "videos_within_one_second": 5
+      },
+      "continuity": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 148,
+        "human_summary_f1": null,
+        "mean_annotation_duration_coverage": 0.16568070995793555,
+        "mean_confidence": 0.7889219691390658,
+        "mean_distinct_pairs": 18.4,
+        "mean_run_seconds": 6.386766573033708,
+        "total_continuous_runs": 89,
+        "total_selected_seconds": 568.422225,
+        "total_target_seconds": 568.65915,
+        "videos": 5,
+        "videos_within_one_second": 5
+      },
+      "event_coverage": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 169,
+        "human_summary_f1": null,
+        "mean_annotation_duration_coverage": 0.16127914639563745,
+        "mean_confidence": 0.7469085358334202,
+        "mean_distinct_pairs": 22.8,
+        "mean_run_seconds": 5.6842222499999995,
+        "total_continuous_runs": 100,
+        "total_selected_seconds": 568.4222249999999,
+        "total_target_seconds": 568.65915,
+        "videos": 5,
+        "videos_within_one_second": 5
+      },
+      "reference": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 168,
+        "human_summary_f1": null,
+        "mean_annotation_duration_coverage": 0.16638396304537884,
+        "mean_confidence": 0.7953976139847458,
+        "mean_distinct_pairs": 21.8,
+        "mean_run_seconds": 4.897436350574713,
+        "total_continuous_runs": 116,
+        "total_selected_seconds": 568.1026166666667,
+        "total_target_seconds": 568.65915,
+        "videos": 5,
+        "videos_within_one_second": 5
+      }
+    }
+  },
+  "automatic_promotion": false,
+  "human_summary_f1": null,
+  "independent_test": false,
+  "limitations": [
+    "Previously inspected train cohort. Motion is bounded translation only; no true contact or calibrated score claims. Annotation overlap is not human summary quality."
+  ],
+  "status": "TRAIN_V400_COMPLETE_NO_PROMOTION",
+  "weights_updated": false
+}

@@ -1,28 +1,22 @@
-# ActionLens — Egocentric Video Understanding and Intelligent Summarization
+## v0.41.0 HF1 — Windows file URI compatibility
 
-**Research preview v0.35.0 (Stage A + B)** | Python | Windows-first
+Normalizes review media paths to absolute paths before URI conversion; uses a portable temporary-directory fixture and adds relative/rooted path URI regression coverage. Native Windows re-verification pending. Release schema and version remain 0.41.0; no research algorithm or model change.
 
-ActionLens is a research-oriented application for recognizing actions and object interactions in first-person video, localizing meaningful events, and producing duration-constrained, action-aware highlights. The target workflow takes a roughly 2–10 minute MP4 and produces a structured timeline plus an approximately 15%-duration summary in JSON and MP4. Full independent benchmark validation remains unfinished.
+# ActionLens v0.41.0 — development candidate
 
-## Current milestone
+Research-oriented egocentric video understanding, temporal action localization and duration-constrained audio-preserving summarization. See [publication notes](PUBLICATION_NOTES.md), [v0.41 workflow](docs/V410_SEMANTIC_ACTIVITY_REVIEW.md) and [aggregate findings](research/findings/README.md). This flat snapshot is intended for GitHub; use the separate private installer to update the local research environment. Native v0.41 validation is pending.
 
-- Frozen pretrained TSM reference, multi-context temporal recognition and multi-view spatial recognition.
-- Confidence-aware spatial routing experiments, paired error analysis, participant-disjoint exploratory policy selection and aggregate reporting.
-- Existing temporal localization, event consolidation and summarization foundations retained.
-- On the inspected five-participant training cohort: 320 sampled anchors, 233 eligible, center temporal reference 133/233 (57.08%); no adaptive policy improved overall recognition. Reference retained.
-- [Research findings and limitations](research/findings/v0.35.0/README.md) | [Aggregate JSON](research/findings/v0.35.0/stage_b_aggregate.json) | [Policy CSV](research/findings/v0.35.0/policy_comparison.csv).
+# v0.41.0 — Semantic Activity Review
 
-## Getting started
+New task-aware selector, participant-held-out bin calibration diagnostics, common-timeline comparison, editable summary intervals, sampled tracking overlays and chronological activity exports. See [v0.41 documentation](docs/V410_SEMANTIC_ACTIVITY_REVIEW.md). Native v0.41 evaluation and GUI acceptance pending; no automatic promotion. Historical source remains intact.
 
-Extract or clone into a separate folder. From that folder on Windows, run `RUN_01_PREFLIGHT_FRESH_WINDOWS_CMD.cmd` and `RUN_180_VERIFY_V350_SOURCE_FRESH_WINDOWS_CMD.cmd` for source checks. The latter includes the legacy test suite and Stage A/B tests. See [Windows troubleshooting](docs/WINDOWS_TROUBLESHOOTING.md) and [Stage B methodology](docs/V350_ADAPTIVE_SPATIAL_STAGE_B.md). Native research replay requires separately acquired lawful EPIC media, metadata, original TSM code and weights, and the earlier frozen caches. This source-only snapshot does not contain those prerequisites; it is not an installer or a ready-to-run pretrained model bundle.
+# ActionLens v0.36.0 — Dense interaction-proxy timeline and budgeted summary
 
-## Publication and limitations
+Dense center-cache continuity candidate, original-frame lower-region motion evidence, event consolidation, internal temporal detection diagnostics, 15% duration-budget plans and opt-in local MP4 rendering. No hand detector, no promotion or new weights. Native run pending. RUN_184–188; see [guide](docs/V360_DENSE_INTERACTION_PROXY_AND_SUMMARY.md).
 
-No datasets, raw videos, model checkpoints, external repositories, local caches, or full participant-level reports are included. Public source includes historical dataset IDs and guard fingerprints used by experiment code. Stage A tests use synthetic data in this public copy; observed aggregate findings are separate. No license has been selected for this repository: do not infer an open-source license. Check third-party dataset and model terms before use or redistribution.
+# ActionLens v0.35.0 — Adaptive spatial recognition (Stage A + B)
 
-## Historical development notes
-
-The following sections describe earlier release states and may mention verification pending at that earlier time.
+Integrated confidence-aware spatial routing, participant-disjoint paired scoring, class-level error atlas, estimated compute accounting, and searchable local clip review. Reuses frozen v0.34 receipts without retraining or new GPU inference. Current reference remains `center_long70`; native Stage B evaluation pending. RUN_180–183; see [Stage B documentation](docs/V350_ADAPTIVE_SPATIAL_STAGE_B.md). Historical sections below are retained as release history.
 
 ## v0.34.0 — Spatial multiscale recognition
 
@@ -204,3 +198,19 @@ Class-aware training-only third batch, browser and parallel acquisition. See doc
 Preserves all official media, checkpoints, reports and old releases. Requires completed v320 audit. Fixed training videos P22_103 (HEVC) and P24_07 (H.264), 48 evenly spaced complete anchors each, 4/2/1s contexts. Baseline replay must match v320 probabilities within 1e-4 with no top1 or top5-set changes. Silent H.264 proxies: 720p30 CRF22 capped rate 2M, 480p30 CRF24 capped rate 800k. Each encode checks space for original-size cap plus 10 GiB reserve; output cap approximate, metadata must match duration within 0.15 s, expected dimensions, fps and codec. Failed partials preserved; no originals replaced. A completed proxy must have matching SHA-256 and receipt; completed sample predictions can be reused. Interrupted sample inference restarts only that sample set. The pilot measures paired midpoint recognition for fixed original4s, short2s, long70, actual derivative size, encode time and combined decode/inference time. Sparse samples do NOT provide temporal mAP. No development scoring, independent test, promotion, or new weights. No automated cleanup; proxies add storage until originals can be archived separately.
 
 Windows: RUN_173_VERIFY_V330_SOURCE_FRESH_WINDOWS_CMD.cmd, RUN_174_FREEZE_PROXY_PILOT_V330_FRESH_WINDOWS_CMD.cmd, RUN_175_RUN_PROXY_PILOT_V330_FRESH_WINDOWS_CMD.cmd. Output reports/v330/proxy_pilot_result.json.
+
+## v0.37.0: Hand/object proximity and audio-aware preview
+
+See [v0.37 experimental workflow](docs/V370_HAND_OBJECT_PROXIMITY.md). Uses an isolated CPU detector environment and preserves v0.36 reference; native detector experiment pending.
+
+## v0.38.0 coherent semantic summary experiment
+
+See `docs/V380_COHERENT_SEMANTIC_SUMMARY.md` for the four new policies, frozen replay, audio-aware duration cap and research limitations.
+
+## v0.39.0 — Local custom video workflow
+See [custom video and quality-aware summaries](docs/V390_CUSTOM_VIDEO.md). Four comparison policies; fixed 15% strict audio-aware renderer; label-free custom inference with separate resumable job outputs. No automatic promotion.
+
+
+## v0.40.0 — Semantic intelligence and video studio
+
+Additive local candidate: bounded translation compensation, one-to-one gap-aware object association, confidence-constrained temporal and boundary refinement, multi-objective selection with 5–30% configurable budget, strict audio rendering, audited cache reuse, Tkinter studio, multi-video comparison, blinded review packs and rating ingestion, training-only paired experiment and holdout preparation. Reference retained. No weight updates, automatic promotion, independent scoring or GitHub publication. See `docs/V400_INTELLIGENCE_STUDIO.md`.

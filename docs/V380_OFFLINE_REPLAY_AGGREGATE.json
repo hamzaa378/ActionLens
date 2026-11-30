@@ -1,0 +1,87 @@
+{
+  "aggregate": {
+    "candidate_diverse_motion": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.7935047918587765,
+      "mean_distinct_pairs": 21.8,
+      "mean_run_seconds": 4.853746418396418,
+      "total_continuous_runs": 117,
+      "total_selected_seconds": 567.8883309523809,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "coherent_fused": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.7573696836103327,
+      "mean_distinct_pairs": 25.8,
+      "mean_run_seconds": 5.353229716981132,
+      "total_continuous_runs": 106,
+      "total_selected_seconds": 567.44235,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "coherent_motion": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.7589239312131892,
+      "mean_distinct_pairs": 25.8,
+      "mean_run_seconds": 5.35533537735849,
+      "total_continuous_runs": 106,
+      "total_selected_seconds": 567.6655499999999,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "reference_confidence": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.8205370521773292,
+      "mean_distinct_pairs": 12.2,
+      "mean_run_seconds": 6.046398936170212,
+      "total_continuous_runs": 94,
+      "total_selected_seconds": 568.3615,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "reference_diverse_motion": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.7953976139847458,
+      "mean_distinct_pairs": 21.8,
+      "mean_run_seconds": 4.897436350574713,
+      "total_continuous_runs": 116,
+      "total_selected_seconds": 568.1026166666667,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "v370_interaction_gated": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.7966940674102156,
+      "mean_distinct_pairs": 21.2,
+      "mean_run_seconds": 5.070191964285714,
+      "total_continuous_runs": 112,
+      "total_selected_seconds": 567.8615,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "v370_interaction_reference": {
+      "human_summary_f1": null,
+      "mean_confidence": 0.7966341129809111,
+      "mean_distinct_pairs": 21.2,
+      "mean_run_seconds": 5.113858558558558,
+      "total_continuous_runs": 111,
+      "total_selected_seconds": 567.6383,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    }
+  },
+  "limitations": [
+    "No annotation CSV or official noun vocabulary available in this environment. Semantic policies not scored here.",
+    "Predicted pair diversity is not correctness or human summary quality.",
+    "Same previously inspected training cohort."
+  ],
+  "status": "REAL_CACHED_TIMELINE_STRUCTURAL_REPLAY_NO_PROMOTION"
+}

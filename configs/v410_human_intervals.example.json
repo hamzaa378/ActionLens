@@ -1,0 +1,6 @@
+{
+  "schema": "actionlens-human-intervals-v1",
+  "duration": 20.0,
+  "prediction": [{"start": 1.0, "end": 4.0}],
+  "reviewers": {"SYNTHETIC_R01": [{"start": 2.0, "end": 5.0}]}
+}

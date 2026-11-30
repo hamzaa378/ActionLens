@@ -17,21 +17,22 @@
 /configs/local.yaml
 /configs/local.json
 
-# Additional publication safeguards
+# Do not publish local media, credentials, archives or caches
 *.mp4
-*.avi
+*.MP4
 *.mov
 *.mkv
-*.pt
+*.avi
+*.wav
 *.pth
-*.ckpt
+*.pt
 *.onnx
-*.npz
-*.npy
-*.pkl
+*.tflite
+*.task
 *.zip
 *.7z
-*.tar.gz
 *.log
 .env.*
-!.env.example
+!*.example
+*.pem
+*.key

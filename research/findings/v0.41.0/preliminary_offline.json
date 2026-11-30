@@ -1,0 +1,75 @@
+{
+  "calibration": {
+    "candidate": {
+      "calibrated_brier": 0.1824657385727276,
+      "calibrated_ece": 0.06446061252224085,
+      "count": 2751,
+      "raw_brier": 0.1817808151760103,
+      "raw_ece": 0.06929633363140676
+    },
+    "reference": {
+      "calibrated_brier": 0.18033820138034487,
+      "calibrated_ece": 0.061952082985318326,
+      "count": 2751,
+      "raw_brier": 0.17954904798385543,
+      "raw_ece": 0.06526728255906943
+    }
+  },
+  "calibration_limitations": [
+    "Previously inspected five-participant training cohort; participant-held-out fitting only.",
+    "ECE is weighted mean per-video ECE, not pooled ECE. No mapping deployed."
+  ],
+  "custom_report_replay": {
+    "activity_count": 81,
+    "chapters_touched": 18,
+    "common_reference_metrics": {
+      "event_coverage": {
+        "continuous_runs": 19,
+        "covered_quarters": 4,
+        "distinct_pairs": 20,
+        "mean_confidence": 0.7706028833136563,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 23.0,
+        "selected_seconds": 94.29764999999998,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 1.4210854715202004e-14
+      },
+      "reference": {
+        "continuous_runs": 22,
+        "covered_quarters": 4,
+        "distinct_pairs": 22,
+        "mean_confidence": 0.7940527417402982,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 25.0,
+        "selected_seconds": 94.29764999999999,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 0.0
+      },
+      "task_aware": {
+        "continuous_runs": 16,
+        "covered_quarters": 4,
+        "distinct_pairs": 24,
+        "mean_confidence": 0.7725842956883893,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 28.0,
+        "selected_seconds": 94.2958870000001,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 0.0017629999998831636
+      }
+    },
+    "limitations": [
+      "Existing v400 report only; observed class labels reconstructed from corresponding HTML timeline. No new model inference, no independent evaluation, no actual v410 real-video rendering."
+    ],
+    "task_groups_selected": [
+      "beverage",
+      "food_preparation",
+      "other",
+      "storage"
+    ],
+    "vocab_coverage": {
+      "observed_nouns": 31,
+      "observed_verbs": 23
+    }
+  },
+  "status": "OFFLINE_REPORT_REPLAY_NOT_NATIVE_OR_INDEPENDENT"
+}
