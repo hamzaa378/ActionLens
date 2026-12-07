@@ -1,0 +1,146 @@
+{
+  "automatic_promotion": false,
+  "human_summary_f1": null,
+  "independent_test": false,
+  "limitations": [
+    "Previously inspected training cohort, no new model training. Verb-aware task proxies are not human task labels. Internal mAP and annotation overlap are not official benchmark or human summary quality."
+  ],
+  "pareto": {
+    "annotation_frontier": [
+      "hybrid_task",
+      "reference",
+      "task_aware",
+      "verb_task"
+    ],
+    "automatic_promotion": false,
+    "proxy_equal_weight_diagnostic": {
+      "adaptive": 0.41894136349515554,
+      "hybrid_task": 0.6596790278860604,
+      "reference": 0.3333333333333333,
+      "task_aware": 0.5471369618922263,
+      "verb_task": 0.5772357723577236
+    },
+    "proxy_frontier": [
+      "adaptive",
+      "hybrid_task",
+      "reference",
+      "task_aware",
+      "verb_task"
+    ],
+    "scope": "Previously inspected cohort; annotation frontier is retrospective, not a selection policy. Proxy normalization is cohort-dependent."
+  },
+  "plan_sha256": "e133380719287b685fd664efc4943186b99487d92050418e68e3fe1de85c8f9f",
+  "recognition": {
+    "correct": {
+      "candidate": 1543,
+      "reference": 1530
+    },
+    "corrected": 31,
+    "eligible": 2751,
+    "introduced": 18,
+    "mean_video_internal_map": {
+      "boundary": 0.3337454,
+      "candidate": 0.3337454,
+      "reference": 0.3384342
+    },
+    "sequence": {
+      "correct": 1536,
+      "corrected": 22,
+      "introduced": 16,
+      "mean_video_internal_map": 0.33194179999999995
+    },
+    "temporal_only": {
+      "correct": 1536,
+      "corrected": 22,
+      "introduced": 16,
+      "mean_video_internal_map": 0.33194179999999995
+    }
+  },
+  "status": "TRAIN_V450_COMPLETE_NO_PROMOTION",
+  "summary_comparison": {
+    "adaptive": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 166,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16469914099794086,
+      "mean_confidence": 0.7817798227369417,
+      "mean_distinct_pairs": 23.0,
+      "mean_run_seconds": 5.16059906060606,
+      "total_continuous_runs": 110,
+      "total_selected_seconds": 567.6658966666666,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "event_coverage": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 168,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.1617121282203761,
+      "mean_confidence": 0.7442895237826301,
+      "mean_distinct_pairs": 23.2,
+      "mean_run_seconds": 5.738916515151517,
+      "total_continuous_runs": 99,
+      "total_selected_seconds": 568.1527350000001,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "hybrid_task": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 163,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.17062040773846285,
+      "mean_confidence": 0.7578778786523257,
+      "mean_distinct_pairs": 24.0,
+      "mean_run_seconds": 7.580224759999999,
+      "total_continuous_runs": 75,
+      "total_selected_seconds": 568.516857,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "reference": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 168,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16638396304537884,
+      "mean_confidence": 0.7953976139847458,
+      "mean_distinct_pairs": 21.8,
+      "mean_run_seconds": 4.897436350574713,
+      "total_continuous_runs": 116,
+      "total_selected_seconds": 568.1026166666667,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "task_aware": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 175,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.1618353632501151,
+      "mean_confidence": 0.7468119604852582,
+      "mean_distinct_pairs": 24.6,
+      "mean_run_seconds": 6.46121271590909,
+      "total_continuous_runs": 88,
+      "total_selected_seconds": 568.5867189999999,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "verb_task": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 168,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16511093662028015,
+      "mean_confidence": 0.7392321734114308,
+      "mean_distinct_pairs": 25.2,
+      "mean_run_seconds": 6.609067139534884,
+      "total_continuous_runs": 86,
+      "total_selected_seconds": 568.379774,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    }
+  }
+}

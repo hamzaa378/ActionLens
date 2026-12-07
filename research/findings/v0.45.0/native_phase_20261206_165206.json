@@ -1,0 +1,337 @@
+{
+  "automatic_promotion": false,
+  "groups": [
+    {
+      "automatic_promotion": false,
+      "candidates": {
+        "phase_corrected": {
+          "normalized_exact": [
+            true,
+            true,
+            true
+          ],
+          "per_frame_max_difference": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rgb_exact": [
+            true,
+            true,
+            true
+          ],
+          "seconds": 0.7197307999595068
+        },
+        "v440_shared": {
+          "normalized_exact": [
+            true,
+            true,
+            true
+          ],
+          "per_frame_max_difference": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rgb_exact": [
+            true,
+            true,
+            true
+          ],
+          "seconds": 0.701797700021416
+        }
+      },
+      "legacy_seconds": 1.7889183000079356,
+      "windows": [
+        [
+          2.0,
+          6.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.5,
+          4.5
+        ]
+      ]
+    },
+    {
+      "automatic_promotion": false,
+      "candidates": {
+        "phase_corrected": {
+          "normalized_exact": [
+            true,
+            true,
+            true
+          ],
+          "per_frame_max_difference": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rgb_exact": [
+            true,
+            true,
+            true
+          ],
+          "seconds": 0.7502277999883518
+        },
+        "v440_shared": {
+          "normalized_exact": [
+            false,
+            false,
+            false
+          ],
+          "per_frame_max_difference": [
+            [
+              81,
+              132,
+              229,
+              216,
+              165,
+              230,
+              224,
+              199
+            ],
+            [
+              208,
+              0,
+              182,
+              0,
+              190,
+              0,
+              235,
+              0
+            ],
+            [
+              202,
+              186,
+              196,
+              0,
+              186,
+              175,
+              189,
+              0
+            ]
+          ],
+          "rgb_exact": [
+            false,
+            false,
+            false
+          ],
+          "seconds": 0.7272238999721594
+        }
+      },
+      "legacy_seconds": 1.602214400016237,
+      "windows": [
+        [
+          312.3255,
+          316.3255
+        ],
+        [
+          313.3255,
+          315.3255
+        ],
+        [
+          313.8255,
+          314.8255
+        ]
+      ]
+    },
+    {
+      "automatic_promotion": false,
+      "candidates": {
+        "phase_corrected": {
+          "normalized_exact": [
+            true,
+            true,
+            true
+          ],
+          "per_frame_max_difference": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rgb_exact": [
+            true,
+            true,
+            true
+          ],
+          "seconds": 0.7588449000031687
+        },
+        "v440_shared": {
+          "normalized_exact": [
+            true,
+            false,
+            false
+          ],
+          "per_frame_max_difference": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              138,
+              0,
+              81,
+              0,
+              102,
+              0,
+              46,
+              0
+            ],
+            [
+              58,
+              75,
+              0,
+              0,
+              134,
+              109,
+              0,
+              0
+            ]
+          ],
+          "rgb_exact": [
+            true,
+            false,
+            false
+          ],
+          "seconds": 0.7730346999596804
+        }
+      },
+      "legacy_seconds": 1.6780364000005648,
+      "windows": [
+        [
+          622.651,
+          626.651
+        ],
+        [
+          623.651,
+          625.651
+        ],
+        [
+          624.151,
+          625.151
+        ]
+      ]
+    }
+  ],
+  "source_sha256": "e0368423d22e0ef22a4c417990ca45af88c92a308bdad82bb58213b838ee2e2f",
+  "status": "V450_PHASE_PROBE_NO_PROMOTION"
+}

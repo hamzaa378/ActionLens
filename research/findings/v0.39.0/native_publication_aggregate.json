@@ -1,0 +1,70 @@
+{
+  "aggregate": {
+    "coherent_motion": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 156,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.1620298320725366,
+      "mean_confidence": 0.7589239312131892,
+      "mean_distinct_pairs": 25.8,
+      "mean_run_seconds": 5.35533537735849,
+      "total_continuous_runs": 106,
+      "total_selected_seconds": 567.6655499999999,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "quality_aware": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 143,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.1662813686686133,
+      "mean_confidence": 0.8124675523459517,
+      "mean_distinct_pairs": 16.4,
+      "mean_run_seconds": 6.177842391304347,
+      "total_continuous_runs": 92,
+      "total_selected_seconds": 568.3615,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "quality_balanced": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 151,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.1624536923424189,
+      "mean_confidence": 0.7830644611236803,
+      "mean_distinct_pairs": 19.6,
+      "mean_run_seconds": 5.965214736842105,
+      "total_continuous_runs": 95,
+      "total_selected_seconds": 566.6954,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "reference_diverse_motion": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 168,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16638396304537884,
+      "mean_confidence": 0.7953976139847458,
+      "mean_distinct_pairs": 21.8,
+      "mean_run_seconds": 4.897436350574713,
+      "total_continuous_runs": 116,
+      "total_selected_seconds": 568.1026166666667,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    }
+  },
+  "automatic_promotion": false,
+  "human_summary_f1": null,
+  "independent_test": false,
+  "limitations": [
+    "Previously inspected train cohort. Annotation overlap is not human summary agreement.",
+    "Quality weights fixed by developer, not learned; predicted completeness is not ground truth."
+  ],
+  "plan_sha256": "b73dd240ad347d177344f727ddf323520ec10d9c382fa52519ba99ca39b4f238",
+  "status": "TRAIN_QUALITY_SUMMARY_COMPLETE_NO_PROMOTION",
+  "weights_updated": false
+}

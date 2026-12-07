@@ -1,0 +1,109 @@
+{
+  "annotation_score": {
+    "annotation_sha256": "2d692435e217a3fb199e094d034ac051ddcd685f97e7b83f444c12183d53f162",
+    "automatic_promotion": false,
+    "correct": {
+      "candidate": 248,
+      "reference": 246
+    },
+    "corrected": 4,
+    "eligible": 450,
+    "independent_test": false,
+    "internal_map": {
+      "recognition": 0.318556,
+      "reference": 0.315753
+    },
+    "introduced": 2,
+    "plan_sha256": "f217c2e4cf219a595ed413ae29d1355479ece3b1564e363c7b7f14afa7262961",
+    "status": "TRAIN_V420_SINGLE_VIDEO_DIAGNOSTIC_NO_PROMOTION",
+    "summary_comparison": {
+      "adaptive": {
+        "annotation_count": 284,
+        "annotations_half_covered": 35,
+        "continuous_runs": 18,
+        "covered_quarters": 4,
+        "distinct_pairs": 25,
+        "mean_annotation_duration_coverage": 0.1602388213283445,
+        "mean_confidence": 0.7732950925198906,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 28.0,
+        "selected_seconds": 94.29764999999999,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 0.0
+      },
+      "event_coverage": {
+        "annotation_count": 284,
+        "annotations_half_covered": 36,
+        "continuous_runs": 19,
+        "covered_quarters": 4,
+        "distinct_pairs": 20,
+        "mean_annotation_duration_coverage": 0.15754142188961712,
+        "mean_confidence": 0.7706028833136563,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 23.0,
+        "selected_seconds": 94.29764999999998,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 1.4210854715202004e-14
+      },
+      "reference": {
+        "annotation_count": 284,
+        "annotations_half_covered": 41,
+        "continuous_runs": 22,
+        "covered_quarters": 4,
+        "distinct_pairs": 22,
+        "mean_annotation_duration_coverage": 0.16761019644527642,
+        "mean_confidence": 0.7940527417402982,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 25.0,
+        "selected_seconds": 94.29764999999999,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 0.0
+      },
+      "task_aware": {
+        "annotation_count": 284,
+        "annotations_half_covered": 35,
+        "continuous_runs": 18,
+        "covered_quarters": 4,
+        "distinct_pairs": 25,
+        "mean_annotation_duration_coverage": 0.1602388213283445,
+        "mean_confidence": 0.7732950925198906,
+        "predicted_events": 261,
+        "predicted_events_half_covered": 28.0,
+        "selected_seconds": 94.29764999999999,
+        "target_seconds": 94.29764999999999,
+        "unused_seconds": 0.0
+      }
+    }
+  },
+  "automatic_promotion": false,
+  "independent_test": false,
+  "performance": {
+    "analysis_seconds": 1.5516,
+    "encoded_count": 2,
+    "load_and_base_audit_seconds": 7.186791,
+    "render_seconds": 348.100859,
+    "reuse_enabled": true,
+    "reused_count": 2,
+    "variants": {
+      "adaptive": {
+        "elapsed_seconds": 0.196788,
+        "operation": "same_job:task_aware"
+      },
+      "event_coverage": {
+        "elapsed_seconds": 178.757699,
+        "operation": "encode"
+      },
+      "reference": {
+        "elapsed_seconds": 0.172441,
+        "operation": "audited_v400:reference"
+      },
+      "task_aware": {
+        "elapsed_seconds": 168.917228,
+        "operation": "encode"
+      }
+    }
+  },
+  "processing_seconds": 379.1791675,
+  "source": "Owner native console report; not a separately checksummed report archive.",
+  "source_log_sha256": "cbc9052c284c37df4dca88f680f438827f4dab903b15b3a618d81002be1e9f8c"
+}

@@ -1,0 +1,56 @@
+{
+  "identical_receipts_all_four": true,
+  "results": {
+    "forced": {
+      "encoded_count": 4,
+      "render_seconds": 5.952088,
+      "reuse_enabled": false,
+      "reused_count": 0,
+      "variants": {
+        "adaptive": {
+          "elapsed_seconds": 1.594451,
+          "operation": "encode"
+        },
+        "event_coverage": {
+          "elapsed_seconds": 1.340016,
+          "operation": "encode"
+        },
+        "reference": {
+          "elapsed_seconds": 1.346852,
+          "operation": "encode"
+        },
+        "task_aware": {
+          "elapsed_seconds": 1.607594,
+          "operation": "encode"
+        }
+      }
+    },
+    "reuse": {
+      "encoded_count": 2,
+      "render_seconds": 3.062984,
+      "reuse_enabled": true,
+      "reused_count": 2,
+      "variants": {
+        "adaptive": {
+          "elapsed_seconds": 0.074961,
+          "operation": "same_job:task_aware"
+        },
+        "event_coverage": {
+          "elapsed_seconds": 1.315837,
+          "operation": "encode"
+        },
+        "reference": {
+          "elapsed_seconds": 0.07007,
+          "operation": "audited_v400:reference"
+        },
+        "task_aware": {
+          "elapsed_seconds": 1.530844,
+          "operation": "encode"
+        }
+      }
+    }
+  },
+  "source_duration_seconds": 24.0,
+  "source_unchanged": true,
+  "synthetic_source": "24s 720p 30fps with AAC audio"
+}

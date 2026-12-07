@@ -1,0 +1,10 @@
+{
+  "crop_hits": 0,
+  "crop_misses": 1886,
+  "gray_decodes": 1,
+  "guarded_fallback": 0,
+  "guarded_shared": 1886,
+  "intermediate_mp4_encodes": 0,
+  "perception_reused": false,
+  "seconds": 888.941478
+}

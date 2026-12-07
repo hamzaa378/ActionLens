@@ -1,0 +1,24 @@
+{
+  "elapsed_before_final_audit": 31.521847,
+  "encoded_count": 0,
+  "index_skipped": [],
+  "rejected_candidates": [],
+  "variants": {
+    "adaptive": {
+      "elapsed_seconds": 0.436287,
+      "operation": "same_job"
+    },
+    "event_coverage": {
+      "elapsed_seconds": 0.473292,
+      "operation": "v420:P30_101_v420_HF1_20261130_231627:event_coverage"
+    },
+    "reference": {
+      "elapsed_seconds": 15.071053,
+      "operation": "v420:P30_101_v420_HF1_20261130_231627:reference"
+    },
+    "task_aware": {
+      "elapsed_seconds": 0.448875,
+      "operation": "v420:P30_101_v420_HF1_20261130_231627:adaptive"
+    }
+  }
+}

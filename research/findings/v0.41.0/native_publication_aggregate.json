@@ -1,0 +1,55 @@
+{
+  "aggregate": {
+    "event_coverage": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 169,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16127914639563745,
+      "mean_confidence": 0.7460751651632249,
+      "mean_distinct_pairs": 23.0,
+      "mean_run_seconds": 5.6842222499999995,
+      "total_continuous_runs": 100,
+      "total_selected_seconds": 568.4222249999999,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "reference": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 168,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16638396304537884,
+      "mean_confidence": 0.7953976139847458,
+      "mean_distinct_pairs": 21.8,
+      "mean_run_seconds": 4.897436350574713,
+      "total_continuous_runs": 116,
+      "total_selected_seconds": 568.1026166666667,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    },
+    "task_aware": {
+      "annotation_count": 1204,
+      "annotations_half_covered": 170,
+      "human_summary_f1": null,
+      "mean_annotation_duration_coverage": 0.16250222004624043,
+      "mean_confidence": 0.7492705342433794,
+      "mean_distinct_pairs": 24.4,
+      "mean_run_seconds": 6.535459195402299,
+      "total_continuous_runs": 87,
+      "total_selected_seconds": 568.58495,
+      "total_target_seconds": 568.65915,
+      "videos": 5,
+      "videos_within_one_second": 5
+    }
+  },
+  "automatic_promotion": false,
+  "human_summary_f1": null,
+  "independent_test": false,
+  "limitations": [
+    "Previously inspected training cohort; all structural metrics use the same reference timeline.",
+    "Task proxies and annotation coverage do not validate human summary quality."
+  ],
+  "plan_sha256": "0c2e9731e05d6dabdfdbc606958c78c3f8a112436f94b6c29449b234b8ec034c",
+  "status": "TRAIN_V410_TASK_SUMMARY_COMPLETE_NO_PROMOTION"
+}

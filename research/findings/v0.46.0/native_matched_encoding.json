@@ -1,0 +1,122 @@
+{
+  "actual_encoder": "h264_nvenc",
+  "automatic_promotion": false,
+  "encode_seconds": 133.820677300042,
+  "fallback_reason": null,
+  "matched_cpu_single_pass": {
+    "comparison": {
+      "audio_present_both": true,
+      "candidate_decode": {
+        "audio_hash": "SHA256=31157a574ab3ddde578f157a105927417ad38feb05cdfd2fcd91ef68b105ccce",
+        "video_hash": "SHA256=e9d3ae8f40127f0316cb7f4c78b99fbca851199ec67430df9cd10a37c6e91fc6"
+      },
+      "candidate_fps": 50.0,
+      "candidate_geometry": [
+        1920,
+        1080
+      ],
+      "common_prefix_seconds": 94.16,
+      "comparison_status": "COMMON_PREFIX_DIAGNOSTIC",
+      "decoded_audio_hash_equal": true,
+      "duration_delta_seconds": 0.0,
+      "legacy_decode": {
+        "audio_hash": "SHA256=31157a574ab3ddde578f157a105927417ad38feb05cdfd2fcd91ef68b105ccce",
+        "video_hash": "SHA256=8d85f09f2a5c772d2b319b2c336c88399b25be35f5ad6c8e2d9f2f0ffe7e8b31"
+      },
+      "legacy_fps": 50.0,
+      "legacy_geometry": [
+        1920,
+        1080
+      ],
+      "psnr": 41.521092,
+      "psnr_infinite": false,
+      "ssim": 0.982735,
+      "ssim_infinite": false
+    },
+    "seconds": 145.3081842000247,
+    "validation": {
+      "decoded": {
+        "audio_hash": "SHA256=31157a574ab3ddde578f157a105927417ad38feb05cdfd2fcd91ef68b105ccce",
+        "video_hash": "SHA256=8d85f09f2a5c772d2b319b2c336c88399b25be35f5ad6c8e2d9f2f0ffe7e8b31"
+      },
+      "fps_within_one_percent": true,
+      "limitations": "Stream endpoint diagnostics do not establish content-level synchronization.",
+      "probe": {
+        "avg_fps": 50.0,
+        "duration_seconds": 94.16,
+        "has_audio": true,
+        "height": 1080,
+        "probe_status": "PROBED_UNVERIFIED",
+        "video_codec": "h264",
+        "video_stream_count": 1,
+        "width": 1920
+      },
+      "source_avg_fps": 50.0,
+      "stream_timing": {
+        "audio": {
+          "duration": 94.147646,
+          "end": 94.147646,
+          "start": 0.0
+        },
+        "av_end_delta": -0.012354000000001975,
+        "av_start_delta": 0.0,
+        "video": {
+          "duration": 94.16,
+          "end": 94.16,
+          "start": 0.0
+        }
+      },
+      "summary_sha256": "e155fa9dad4571bea3449a2ce43ac29078f6cab706cd0602904ed6fe66d2a427"
+    }
+  },
+  "plan_sha256": "26ee8a7a4cad76fa0a0bd2e0c63d8b106331587c62511121e612619dfc57b49a",
+  "policy": "reference",
+  "preflight": {
+    "automatic_promotion": false,
+    "available_api": null,
+    "minimum_driver": null,
+    "production_encoder": "libx264",
+    "required_api": null,
+    "returncode": 0,
+    "status": "NVENC_PREFLIGHT_PASS",
+    "stderr": ""
+  },
+  "requested_encoder": "h264_nvenc",
+  "segments_sha256": "98d25d462ce033c84d8191d1f067a48d7048b9677201250b3dfa1e9b68c262f5",
+  "source_sha256": "e0368423d22e0ef22a4c417990ca45af88c92a308bdad82bb58213b838ee2e2f",
+  "status": "V460_EXPORT_INTEGRITY_NOT_HUMAN_VALIDATED",
+  "validation": {
+    "decoded": {
+      "audio_hash": "SHA256=31157a574ab3ddde578f157a105927417ad38feb05cdfd2fcd91ef68b105ccce",
+      "video_hash": "SHA256=e9d3ae8f40127f0316cb7f4c78b99fbca851199ec67430df9cd10a37c6e91fc6"
+    },
+    "fps_within_one_percent": true,
+    "limitations": "Stream endpoint diagnostics do not establish content-level synchronization.",
+    "probe": {
+      "avg_fps": 50.0,
+      "duration_seconds": 94.16,
+      "has_audio": true,
+      "height": 1080,
+      "probe_status": "PROBED_UNVERIFIED",
+      "video_codec": "h264",
+      "video_stream_count": 1,
+      "width": 1920
+    },
+    "source_avg_fps": 50.0,
+    "stream_timing": {
+      "audio": {
+        "duration": 94.147646,
+        "end": 94.147646,
+        "start": 0.0
+      },
+      "av_end_delta": -0.012354000000001975,
+      "av_start_delta": 0.0,
+      "video": {
+        "duration": 94.16,
+        "end": 94.16,
+        "start": 0.0
+      }
+    },
+    "summary_sha256": "9141d61c6ae9b8cadfe9e83727c26c5a6ccc4095b58ea1c0079faf1d431eeeb1"
+  }
+}

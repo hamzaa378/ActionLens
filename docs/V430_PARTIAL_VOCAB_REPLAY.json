@@ -1,0 +1,90 @@
+{
+  "status": "PARTIAL_VOCABULARY_CACHED_REPLAY_NOT_ACCURACY_VALIDATED",
+  "anchors": 629,
+  "known_verb_labels": 23,
+  "known_noun_labels": 31,
+  "source_report_sha256": "235344293be89aca32e6aab80cf2751b6e67e47fcfdf0f8ad2f7a079f982435c",
+  "legacy_interval_parity": {
+    "reference": true,
+    "event_coverage": true,
+    "task_aware": true,
+    "adaptive": true
+  },
+  "recognition_events_match": true,
+  "original_chapters": 77,
+  "verb_aware_chapters": 105,
+  "original_group_counts": {
+    "food_preparation": 21,
+    "beverage": 14,
+    "storage": 6,
+    "other": 34,
+    "cleaning": 2
+  },
+  "verb_aware_group_counts": {
+    "food_preparation": 20,
+    "beverage": 14,
+    "storage": 6,
+    "other": 40,
+    "cleaning": 25
+  },
+  "metrics": {
+    "reference": {
+      "target_seconds": 94.29764999999999,
+      "selected_seconds": 94.29764999999999,
+      "unused_seconds": 0.0,
+      "distinct_pairs": 22,
+      "continuous_runs": 22,
+      "mean_confidence": 0.7940527417402982,
+      "predicted_events_half_covered": 25.0,
+      "predicted_events": 261,
+      "covered_quarters": 4
+    },
+    "event_coverage": {
+      "target_seconds": 94.29764999999999,
+      "selected_seconds": 94.29764999999998,
+      "unused_seconds": 1.4210854715202004e-14,
+      "distinct_pairs": 20,
+      "continuous_runs": 19,
+      "mean_confidence": 0.7706028833136563,
+      "predicted_events_half_covered": 23.0,
+      "predicted_events": 261,
+      "covered_quarters": 4
+    },
+    "task_aware": {
+      "target_seconds": 94.29764999999999,
+      "selected_seconds": 94.29764999999999,
+      "unused_seconds": 0.0,
+      "distinct_pairs": 25,
+      "continuous_runs": 18,
+      "mean_confidence": 0.7732950925198906,
+      "predicted_events_half_covered": 28.0,
+      "predicted_events": 261,
+      "covered_quarters": 4
+    },
+    "adaptive": {
+      "target_seconds": 94.29764999999999,
+      "selected_seconds": 94.29764999999999,
+      "unused_seconds": 0.0,
+      "distinct_pairs": 25,
+      "continuous_runs": 18,
+      "mean_confidence": 0.7732950925198906,
+      "predicted_events_half_covered": 28.0,
+      "predicted_events": 261,
+      "covered_quarters": 4
+    },
+    "verb_task": {
+      "target_seconds": 94.29764999999999,
+      "selected_seconds": 94.29764999999998,
+      "unused_seconds": 1.4210854715202004e-14,
+      "distinct_pairs": 26,
+      "continuous_runs": 17,
+      "mean_confidence": 0.7612427260318416,
+      "predicted_events_half_covered": 29.0,
+      "predicted_events": 261,
+      "covered_quarters": 4
+    }
+  },
+  "limitations": [
+    "Only labels recovered from the old review; no official class file, annotations or original video in this replay."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "actionlens-fpvsum-intervals-v1",
+  "videos": {
+    "EXAMPLE_ONLY_NOT_DATASET_LABEL": {
+      "source_sha256": "REPLACE_WITH_SOURCE_SHA256",
+      "duration": 100,
+      "reviewers": {"example_reviewer": [{"start": 1, "end": 5}]}
+    }
+  }
+}

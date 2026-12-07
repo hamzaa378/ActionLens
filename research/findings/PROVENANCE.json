@@ -1,0 +1,360 @@
+[
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/README.md",
+    "entry_sha256": "949e7e92cf996f5fd1d99964949cd13bff3d7a83f9460dd2f559d6d667aa3b67",
+    "publication_sha256": "949e7e92cf996f5fd1d99964949cd13bff3d7a83f9460dd2f559d6d667aa3b67",
+    "published_path": "research/findings/README.md",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.35.0/README.md",
+    "entry_sha256": "3479db194371738e3ee5fda9cd7f0450118b78a2abe423dcc1f0989df3d0db84",
+    "publication_sha256": "3479db194371738e3ee5fda9cd7f0450118b78a2abe423dcc1f0989df3d0db84",
+    "published_path": "research/findings/v0.35.0/README.md",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.35.0/policy_comparison.csv",
+    "entry_sha256": "7e8206da083692aba7d1a4d8520b4a73eaf9d3f33f2f1eb0816c7f415be7a987",
+    "publication_sha256": "7e8206da083692aba7d1a4d8520b4a73eaf9d3f33f2f1eb0816c7f415be7a987",
+    "published_path": "research/findings/v0.35.0/policy_comparison.csv",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.35.0/stage_b_aggregate.json",
+    "entry_sha256": "20dfb5ada6a4d7ca19d9eeb3a1b23f42f02e951d440ffe58ef32c9e370a13198",
+    "publication_sha256": "20dfb5ada6a4d7ca19d9eeb3a1b23f42f02e951d440ffe58ef32c9e370a13198",
+    "published_path": "research/findings/v0.35.0/stage_b_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.36.0/aggregate.json",
+    "entry_sha256": "44dee194057b135c69539db0f9b85cd53ccfbc77517cbf48e66e0f7bbec538e7",
+    "publication_sha256": "44dee194057b135c69539db0f9b85cd53ccfbc77517cbf48e66e0f7bbec538e7",
+    "published_path": "research/findings/v0.36.0/aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.37.0/aggregate.json",
+    "entry_sha256": "3b5f3599c6e95da2a3cb1a04d684f91a5d3533fccb58bc32e624c55f83ee7eb9",
+    "publication_sha256": "3b5f3599c6e95da2a3cb1a04d684f91a5d3533fccb58bc32e624c55f83ee7eb9",
+    "published_path": "research/findings/v0.37.0/aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.38.0/aggregate.json",
+    "entry_sha256": "4d64746e93fb64901f9233e3e9db055d91d493831f4baf1e918453c163491828",
+    "publication_sha256": "4d64746e93fb64901f9233e3e9db055d91d493831f4baf1e918453c163491828",
+    "published_path": "research/findings/v0.38.0/aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.39.0/aggregate.json",
+    "entry_sha256": "4f8db0a7616729d1a1121963298d92ed5aa613a0a0790e48ec6d859f630b3109",
+    "publication_sha256": "4f8db0a7616729d1a1121963298d92ed5aa613a0a0790e48ec6d859f630b3109",
+    "published_path": "research/findings/v0.39.0/aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.40.0/aggregate.json",
+    "entry_sha256": "91354ab56efce54cf2b5bd14adb7538dd7481f5aa69bf5d7aeaab2ae45f4fd49",
+    "publication_sha256": "91354ab56efce54cf2b5bd14adb7538dd7481f5aa69bf5d7aeaab2ae45f4fd49",
+    "published_path": "research/findings/v0.40.0/aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.41.0/README.md",
+    "entry_sha256": "b6daa68f60d4c05d728843418958d3237d9dad7cd2c2d9698942e8aefce00fc0",
+    "publication_sha256": "b6daa68f60d4c05d728843418958d3237d9dad7cd2c2d9698942e8aefce00fc0",
+    "published_path": "research/findings/v0.41.0/README.md",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.41.0/native_application_aggregate.json",
+    "entry_sha256": "e16f686341b7dd14c7cd04eed5bdc93efc1dae9117417b88cc889cf54b019855",
+    "publication_sha256": "e16f686341b7dd14c7cd04eed5bdc93efc1dae9117417b88cc889cf54b019855",
+    "published_path": "research/findings/v0.41.0/native_application_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.41.0/native_benchmark_aggregate.json",
+    "entry_sha256": "29cc623b0c0443a89a9d29e4ad0edba0a42abd2e4a08d2d18d7470fc1097c17f",
+    "publication_sha256": "29cc623b0c0443a89a9d29e4ad0edba0a42abd2e4a08d2d18d7470fc1097c17f",
+    "published_path": "research/findings/v0.41.0/native_benchmark_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.41.0/native_calibration_aggregate.json",
+    "entry_sha256": "0dd138be14163530d2efe3b98ad47048586e962158962225ce6e34e96318e3d3",
+    "publication_sha256": "0dd138be14163530d2efe3b98ad47048586e962158962225ce6e34e96318e3d3",
+    "published_path": "research/findings/v0.41.0/native_calibration_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
+    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
+    "entry": "research/findings/v0.41.0/preliminary_offline.json",
+    "entry_sha256": "8ca82eb1792021006efefbd4a4ee06ecf24c92b6b73b174b69be9da05b177a05",
+    "publication_sha256": "8ca82eb1792021006efefbd4a4ee06ecf24c92b6b73b174b69be9da05b177a05",
+    "published_path": "research/findings/v0.41.0/preliminary_offline.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V035_StageB_Evidence_20261129_211727.zip",
+    "archive_sha256": "b0436ca71195e28ab397f4011629d882d2b5f14ab00393d7425a161725fa19ea",
+    "entry": "publication_aggregate.json",
+    "entry_sha256": "df3aeed9cab901bd1d3235d88638fb5f985370a84012f23ba2016855fc4edca2",
+    "publication_sha256": "df3aeed9cab901bd1d3235d88638fb5f985370a84012f23ba2016855fc4edca2",
+    "published_path": "research/findings/v0.35.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V036_Evidence_20261129_232746.zip",
+    "archive_sha256": "f5d68ebd487a130bd2d5c6fe415af98f3f49bec70a08f6f98f01117e9211e668",
+    "entry": "publication_aggregate.json",
+    "entry_sha256": "6949c3b8316205c758ce65b7da3c07615465ccd6931ecd3e5e890d173dd83df2",
+    "publication_sha256": "6949c3b8316205c758ce65b7da3c07615465ccd6931ecd3e5e890d173dd83df2",
+    "published_path": "research/findings/v0.36.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V037_Evidence_20261130_055121.zip",
+    "archive_sha256": "14c48105b67924f8f484378fcc0825b289e48370b0526d76f018cdf30faf1449",
+    "entry": "publication_aggregate.json",
+    "entry_sha256": "48f2517fd0ff9bbee8b8d35fcbda3b953a0e409cc481396d469295a5ec95d85d",
+    "publication_sha256": "48f2517fd0ff9bbee8b8d35fcbda3b953a0e409cc481396d469295a5ec95d85d",
+    "published_path": "research/findings/v0.37.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V038_Evidence_20261130_113128.zip",
+    "archive_sha256": "745aa3fa777f555de328661bdc49670b163576f1e0faf9973a2130f8cf63aded",
+    "entry": "publication_aggregate.json",
+    "entry_sha256": "049b6f9e33a73492f56b28a974d3ba40f7073cfabf9ab338bd233c7ab3e485c5",
+    "publication_sha256": "049b6f9e33a73492f56b28a974d3ba40f7073cfabf9ab338bd233c7ab3e485c5",
+    "published_path": "research/findings/v0.38.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V040_Research_20261130_192417.zip",
+    "archive_sha256": "2d0ac108395633f9886158512aaaf9f97e9f51e9663e83a289afcaf9e222062a",
+    "entry": "v390\\publication_aggregate.json",
+    "entry_sha256": "d0d7ec4ffefdbb5b2a75f6dd37415142d0c7612e3c9d821faa43a492373dd7c9",
+    "publication_sha256": "d0d7ec4ffefdbb5b2a75f6dd37415142d0c7612e3c9d821faa43a492373dd7c9",
+    "published_path": "research/findings/v0.39.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V040_Research_20261130_192417.zip",
+    "archive_sha256": "2d0ac108395633f9886158512aaaf9f97e9f51e9663e83a289afcaf9e222062a",
+    "entry": "v400\\publication_aggregate.json",
+    "entry_sha256": "078298e5d708a8aff65e5ae221ed2aa670af39723fceab4040ec987feb14532b",
+    "publication_sha256": "078298e5d708a8aff65e5ae221ed2aa670af39723fceab4040ec987feb14532b",
+    "published_path": "research/findings/v0.40.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V041_HF1_Evidence_20261130_222820.zip",
+    "archive_sha256": "603ef82d84b49e3c442dd83e3dd7fc09a432f18a86dab3c56cd8fdd4e2fa09c1",
+    "entry": "research\\publication_aggregate.json",
+    "entry_sha256": "29cc623b0c0443a89a9d29e4ad0edba0a42abd2e4a08d2d18d7470fc1097c17f",
+    "publication_sha256": "29cc623b0c0443a89a9d29e4ad0edba0a42abd2e4a08d2d18d7470fc1097c17f",
+    "published_path": "research/findings/v0.41.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V043_Evidence_20261201_121838.zip",
+    "archive_sha256": "12b01c4b0c5e6bfa4e859b1f73634cbec89c12360cb37d703dbb7b649b299e57",
+    "entry": "benchmark\\publication_aggregate.json",
+    "entry_sha256": "5f5ffb257de013cbfb37144da8a0907f933248517ed01c1e2d70eca8a66a81a4",
+    "publication_sha256": "5f5ffb257de013cbfb37144da8a0907f933248517ed01c1e2d70eca8a66a81a4",
+    "published_path": "research/findings/v0.43.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V044_Evidence_20261201_154547.zip",
+    "archive_sha256": "9a0d36ff79ab2c812ea4fc9cb43214a1d67fc7e18001d80fad5b7cfddb05d449",
+    "entry": "benchmark\\publication_aggregate.json",
+    "entry_sha256": "ba4eab7ded5a3b41c02289d82cd67030d1458f3682ea9db84e692c762ede7062",
+    "publication_sha256": "ba4eab7ded5a3b41c02289d82cd67030d1458f3682ea9db84e692c762ede7062",
+    "published_path": "research/findings/v0.44.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V045_Evidence_20261206_165247.zip",
+    "archive_sha256": "576c3def0cb28eafd3ae5b978c146a3e9ffc750ee92b7119fe0a6e2447a86eb9",
+    "entry": "benchmark\\publication_aggregate.json",
+    "entry_sha256": "70439b3aae5e8a8a7f6e9ebf5f7e6ac75dbb30ec3c7721f1550351614b4a2e4c",
+    "publication_sha256": "70439b3aae5e8a8a7f6e9ebf5f7e6ac75dbb30ec3c7721f1550351614b4a2e4c",
+    "published_path": "research/findings/v0.45.0/native_publication_aggregate.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V045_Evidence_20261206_165247.zip",
+    "archive_sha256": "576c3def0cb28eafd3ae5b978c146a3e9ffc750ee92b7119fe0a6e2447a86eb9",
+    "entry": "benchmark\\plan.json",
+    "entry_sha256": "13b0135af3759edb029c00f343c02802bb351dae8a87733549579f25239d40ac",
+    "publication_sha256": "13b0135af3759edb029c00f343c02802bb351dae8a87733549579f25239d40ac",
+    "published_path": "research/reproduction/v450_benchmark_plan.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V043_Evidence_20261201_121838.zip",
+    "archive_sha256": "12b01c4b0c5e6bfa4e859b1f73634cbec89c12360cb37d703dbb7b649b299e57",
+    "entry": "rendered\\performance.json",
+    "entry_sha256": "91c96f8a3c2db01aa83bf6765938e6fa1d560a4c4715c87e9194edef8860b8cc",
+    "publication_sha256": "91c96f8a3c2db01aa83bf6765938e6fa1d560a4c4715c87e9194edef8860b8cc",
+    "published_path": "research/findings/v0.43.0/native_performance.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V044_Evidence_20261201_154547.zip",
+    "archive_sha256": "9a0d36ff79ab2c812ea4fc9cb43214a1d67fc7e18001d80fad5b7cfddb05d449",
+    "entry": "planned\\perception_performance.json",
+    "entry_sha256": "808a69e43f7df0739f0a7b1a8ab783a82742b4cf90cdf4c9642b193b877dacce",
+    "publication_sha256": "808a69e43f7df0739f0a7b1a8ab783a82742b4cf90cdf4c9642b193b877dacce",
+    "published_path": "research/findings/v0.44.0/native_perception_performance.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V045_Evidence_20261206_165247.zip",
+    "archive_sha256": "576c3def0cb28eafd3ae5b978c146a3e9ffc750ee92b7119fe0a6e2447a86eb9",
+    "entry": "decoding\\phase_20261206_165206.json",
+    "entry_sha256": "7d7c885b2f8860eef42e8107964477f34b2f60216f1adc4850015ad35fac7c3e",
+    "publication_sha256": "7d7c885b2f8860eef42e8107964477f34b2f60216f1adc4850015ad35fac7c3e",
+    "published_path": "research/findings/v0.45.0/native_phase_20261206_165206.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V045_Evidence_20261206_165247.zip",
+    "archive_sha256": "576c3def0cb28eafd3ae5b978c146a3e9ffc750ee92b7119fe0a6e2447a86eb9",
+    "entry": "encoding\\report.json",
+    "entry_sha256": "d893068bb50e8e82a523b67003f14b5f56a3c166ce01398c118778ad9611ae89",
+    "publication_sha256": "d893068bb50e8e82a523b67003f14b5f56a3c166ce01398c118778ad9611ae89",
+    "published_path": "research/findings/v0.45.0/native_report.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V046_Evidence_20261207_162640_604.zip",
+    "archive_sha256": "b0e9669c3cde78e72cec0ab1ccb27ffc4b146d33db864b7b4ee2409e887bfd56",
+    "entry": "exports\\P30_v460_gpu_20261206_215533\\report.json",
+    "entry_sha256": "9111ebc8bbeb4659be1d8e0b68831fc3c5419328f879a01c0e475f40e0ba18a3",
+    "publication_sha256": "358c6067cee2f4f81855261031cc85cf6311657ee9e18e92e81d80d11bae1889",
+    "published_path": "research/findings/v0.46.0/native_matched_encoding.json",
+    "transformation": "aggregate projection"
+  },
+  {
+    "archive": "ActionLens_V046_Evidence_20261207_162640_604.zip",
+    "archive_sha256": "b0e9669c3cde78e72cec0ab1ccb27ffc4b146d33db864b7b4ee2409e887bfd56",
+    "entry": "plans\\P30_v460_guarded\\perception_performance.json",
+    "entry_sha256": "895acca75ea695a241fbdeedb8a3a2a59a5c2e04e840b65a77cefd32c5c318f5",
+    "publication_sha256": "895acca75ea695a241fbdeedb8a3a2a59a5c2e04e840b65a77cefd32c5c318f5",
+    "published_path": "research/findings/v0.46.0/native_perception_performance.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V046_Evidence_20261207_162640_604.zip",
+    "archive_sha256": "b0e9669c3cde78e72cec0ab1ccb27ffc4b146d33db864b7b4ee2409e887bfd56",
+    "entry": "reports\\P30_101_decode_certificate.json",
+    "entry_sha256": "80f756ec80d0122ef8ca143b9b73701304908f1c443cbcbfed3b72254898b318",
+    "publication_sha256": "d2c700aa9ad582f3e1fbda1baf39adaec9d4c59b8281cf618314e11ba3954581",
+    "published_path": "research/findings/v0.46.0/native_decode_certificate_summary.json",
+    "transformation": "aggregate projection"
+  },
+  {
+    "archive": "ActionLens_V046_Evidence_20261207_162640_604.zip",
+    "archive_sha256": "b0e9669c3cde78e72cec0ab1ccb27ffc4b146d33db864b7b4ee2409e887bfd56",
+    "entry": "reports\\P30_owl_dense_score_20261207_155936.json",
+    "entry_sha256": "a39125acb9822995f29a801c4a2b89b1e17c5af7a8c0d23f7ba7563738d1e4b4",
+    "publication_sha256": "a39125acb9822995f29a801c4a2b89b1e17c5af7a8c0d23f7ba7563738d1e4b4",
+    "published_path": "research/findings/v0.46.0/native_fusion_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V046_Evidence_20261207_162640_604.zip",
+    "archive_sha256": "b0e9669c3cde78e72cec0ab1ccb27ffc4b146d33db864b7b4ee2409e887bfd56",
+    "entry": "objects\\P30_owl_dense\\report.json",
+    "entry_sha256": "efdd995f9e6df73348248c58e2707af84fb5805622ac883ebdf11f28c677860e",
+    "publication_sha256": "863339bab3885d1276b4549a2b0766df4f1d58085582d9e713ad19dd902253be",
+    "published_path": "research/findings/v0.46.0/native_owl_dense_summary.json",
+    "transformation": "aggregate projection"
+  },
+  {
+    "archive": "ActionLens_V047_Cache_Evidence_20261207_164704_237.zip",
+    "archive_sha256": "e5458952ddad1a7beb786b3e809e423674345903d72fcf645c7b5a84b55617cc",
+    "entry": "score.json",
+    "entry_sha256": "60de4b5001c02d5fa99d216f214f70bd78c2c181c64d94203d11d88560aa5cae",
+    "publication_sha256": "60de4b5001c02d5fa99d216f214f70bd78c2c181c64d94203d11d88560aa5cae",
+    "published_path": "research/findings/v0.47.0/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V048_Learned_Evidence_20261207_173724_674.zip",
+    "archive_sha256": "cecc811d532e635eb19a9b3599a5a762b27ce50917fb53d493cf2fca5fcadca4",
+    "entry": "score.json",
+    "entry_sha256": "834ee4375f04d66496749cbdf2b5d956ddb9a552da1b04d805972ca1c7c52b06",
+    "publication_sha256": "834ee4375f04d66496749cbdf2b5d956ddb9a552da1b04d805972ca1c7c52b06",
+    "published_path": "research/findings/v0.48.0/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V048_Learned_Evidence_20261207_173724_674.zip",
+    "archive_sha256": "cecc811d532e635eb19a9b3599a5a762b27ce50917fb53d493cf2fca5fcadca4",
+    "entry": "frozen.json",
+    "entry_sha256": "1e192a1141d9e438b64fed10fb157cc38b2672a87ebf6367aac5b7514e523cbe",
+    "publication_sha256": "a0b2d7176fc860565e6401f2129a01772010956adbad0c8b0a8a9159695cb342",
+    "published_path": "research/findings/v0.48.0/native_fold_provenance.json",
+    "transformation": "aggregate projection"
+  },
+  {
+    "archive": "ActionLens_V049_Advanced_Evidence_20261207_182408_393.zip",
+    "archive_sha256": "22e6bb4ecd3b6c9e6f74c09057c87d3f1d66edf7f07d0431444d9d3bd15ed5d6",
+    "entry": "score.json",
+    "entry_sha256": "f430288ed9df4b701b9a19d8f81afa9310a98cca9e40a0f3f1973b7ee0e629e0",
+    "publication_sha256": "f430288ed9df4b701b9a19d8f81afa9310a98cca9e40a0f3f1973b7ee0e629e0",
+    "published_path": "research/findings/v0.49.0/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V049_Advanced_Evidence_20261207_182408_393.zip",
+    "archive_sha256": "22e6bb4ecd3b6c9e6f74c09057c87d3f1d66edf7f07d0431444d9d3bd15ed5d6",
+    "entry": "frozen.json",
+    "entry_sha256": "6dd4e2f3061cb873a1e53acfef6a03aeb2fcdb4f33c6e23256c445886a0b1ff0",
+    "publication_sha256": "cc11249d7a100580adfdf8fb1190d1fba1edfd74a1bc9b16ad5fcfe378a8582a",
+    "published_path": "research/findings/v0.49.0/native_fold_provenance.json",
+    "transformation": "aggregate projection"
+  },
+  {
+    "publication_sha256": "9b61684d61b82be70dbc19b60059100903020accecc1f3c6e3717686c0130ea9",
+    "published_path": "research/findings/v0.42.0/native_console_aggregate.json",
+    "source": "Native v0.42 console log (not distributed)",
+    "source_log_sha256": "cbc9052c284c37df4dca88f680f438827f4dab903b15b3a618d81002be1e9f8c",
+    "transformation": "Parsed two reported JSON objects and recorded elapsed duration; no raw media audit."
+  }
+]

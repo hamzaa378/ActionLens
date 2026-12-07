@@ -8,17 +8,17 @@ from pathlib import Path
 from audit_spatial import analyze, validate, BASE
 
 ROOT=Path(__file__).resolve().parent
-FIXTURE=ROOT/'synthetic_v340_report.json'
+FIXTURE=ROOT/'reference_v340_report.json'
 class AuditTests(unittest.TestCase):
     def setUp(self):
         self.r=json.loads(FIXTURE.read_text(encoding='utf-8'))
     def test_reference(self):
         a=analyze(self.r)
-        self.assertEqual((a['sampled_anchors'],a['eligible']),(320,200))
-        self.assertEqual(a['skipped'],{'unannotated':100,'ambiguous_gt':20})
-        self.assertEqual(a['policies'][0]['policy'],'panorama_4s')
-        self.assertEqual(next(p['correct'] for p in a['policies'] if p['policy']==BASE),100)
-        self.assertEqual([x['selected_correct'] for x in a['lopo_exploratory']],[110,110])
+        self.assertEqual((a['sampled_anchors'],a['eligible']),(320,233))
+        self.assertEqual(a['skipped'],{'unannotated':71,'ambiguous_gt':16})
+        self.assertEqual(a['policies'][0]['policy'],BASE)
+        self.assertEqual(a['policies'][0]['correct'],133)
+        self.assertEqual([x['selected_correct'] for x in a['lopo_exploratory']],[128,133])
         self.assertEqual(len(a['duration_strata']),30)
         self.assertEqual(len(a['participant_comparison']),50)
     def test_wrong_plan(self):

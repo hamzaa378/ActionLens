@@ -1,0 +1,47 @@
+{
+  "annotation_sha256": "2d692435e217a3fb199e094d034ac051ddcd685f97e7b83f444c12183d53f162",
+  "automatic_promotion": false,
+  "eligible": 450,
+  "fusion_sha256": "7c7325c23b0476ce60a13eb92ed3a2c5f888a9a71d75f03e78f4065d9cc27434",
+  "independent_test": false,
+  "status": "V460_TRAIN_FUSION_DIAGNOSTIC_NO_PROMOTION",
+  "variants": {
+    "legacy_fusion": {
+      "correct": 246,
+      "corrected": 0,
+      "internal_map": 0.314017,
+      "introduced": 0
+    },
+    "legacy_objects_only": {
+      "correct": 246,
+      "corrected": 0,
+      "internal_map": 0.314017,
+      "introduced": 0
+    },
+    "owl_fusion": {
+      "correct": 247,
+      "corrected": 1,
+      "internal_map": 0.3146,
+      "introduced": 0
+    },
+    "owl_objects_only": {
+      "correct": 247,
+      "corrected": 1,
+      "internal_map": 0.3146,
+      "introduced": 0
+    },
+    "reference": {
+      "correct": 246,
+      "corrected": 0,
+      "internal_map": 0.314017,
+      "introduced": 0
+    },
+    "temporal_only": {
+      "correct": 246,
+      "corrected": 0,
+      "internal_map": 0.314017,
+      "introduced": 0
+    }
+  },
+  "video_id": "P30_101"
+}

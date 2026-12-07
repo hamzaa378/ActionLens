@@ -1,0 +1,272 @@
+{
+  "annotation_sha256": "2d692435e217a3fb199e094d034ac051ddcd685f97e7b83f444c12183d53f162",
+  "automatic_promotion": false,
+  "benchmark_plan_sha256": "e133380719287b685fd664efc4943186b99487d92050418e68e3fe1de85c8f9f",
+  "cache_hashes": {
+    "P21_01": "8ae3f8433ad03cc0c228adef866c22f6fb347b27ccefd0b110242941d0402821",
+    "P22_103": "6a142754136ac74bd8259c0c3f46d18335218263dcf26dde24c9d34f35bc6122",
+    "P24_07": "db66fda2a276556d893642ce9a1c14d6b4d75c41600a320fb5d5c7f2f5bc11f4",
+    "P28_111": "fa6e37e4c36deb75488770188cc2017052ce6dee2993f517039c447111783e02",
+    "P30_101": "b09ef8062bab07ae10976d5204ee7cfdf084d8d443979606a3c89f5799aecb53"
+  },
+  "folds": {
+    "P21_01": {
+      "held_out": "P21_01",
+      "inner_folds": [
+        {
+          "training": [
+            "P24_07",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P22_103",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P28_111"
+        },
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy": {
+        "compatibility": 0.6065695026775367,
+        "equal_scale": 0.628410469875092,
+        "learned": 0.6250275408460072,
+        "learned_compatibility": 0.6264331796829097,
+        "reference": 0.5979057785800117
+      },
+      "selected_method": "equal_scale",
+      "training": [
+        "P22_103",
+        "P24_07",
+        "P28_111",
+        "P30_101"
+      ]
+    },
+    "P22_103": {
+      "held_out": "P22_103",
+      "inner_folds": [
+        {
+          "training": [
+            "P24_07",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P28_111"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy": {
+        "compatibility": 0.5500885285098425,
+        "equal_scale": 0.5456182620828842,
+        "learned": 0.5430846593273234,
+        "learned_compatibility": 0.5496647857531325,
+        "reference": 0.5338153974164599
+      },
+      "selected_method": "compatibility",
+      "training": [
+        "P21_01",
+        "P24_07",
+        "P28_111",
+        "P30_101"
+      ]
+    },
+    "P24_07": {
+      "held_out": "P24_07",
+      "inner_folds": [
+        {
+          "training": [
+            "P22_103",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P30_101"
+          ],
+          "validation": "P28_111"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P28_111"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy": {
+        "compatibility": 0.5335408796474438,
+        "equal_scale": 0.5594715612500847,
+        "learned": 0.5591453157253616,
+        "learned_compatibility": 0.5620011003801313,
+        "reference": 0.5250746485739939
+      },
+      "selected_method": "learned_compatibility",
+      "training": [
+        "P21_01",
+        "P22_103",
+        "P28_111",
+        "P30_101"
+      ]
+    },
+    "P28_111": {
+      "held_out": "P28_111",
+      "inner_folds": [
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P30_101"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P24_07"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy": {
+        "compatibility": 0.5338416579349533,
+        "equal_scale": 0.5393862390723377,
+        "learned": 0.5377743103445827,
+        "learned_compatibility": 0.5391708691736035,
+        "reference": 0.5203414245894833
+      },
+      "selected_method": "equal_scale",
+      "training": [
+        "P21_01",
+        "P22_103",
+        "P24_07",
+        "P30_101"
+      ]
+    },
+    "P30_101": {
+      "held_out": "P30_101",
+      "inner_folds": [
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P28_111"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P24_07"
+          ],
+          "validation": "P28_111"
+        }
+      ],
+      "inner_mean_accuracy": {
+        "compatibility": 0.556603300909375,
+        "equal_scale": 0.5524436589082811,
+        "learned": 0.5564022976166954,
+        "learned_compatibility": 0.5616829111854462,
+        "reference": 0.5434901941644273
+      },
+      "selected_method": "learned_compatibility",
+      "training": [
+        "P21_01",
+        "P22_103",
+        "P24_07",
+        "P28_111"
+      ]
+    }
+  },
+  "implementation_sha256": "301f3e1dac20939f596c270b270e8f13e86b7653f94f72f80c2af89e7056490d",
+  "independent_test": false,
+  "status": "V480_NESTED_CV_FROZEN"
+}

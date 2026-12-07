@@ -1,0 +1,52 @@
+{
+  "automatic_promotion": false,
+  "focused_tests": 221,
+  "limitations": "Synthetic and partial-vocabulary cached replay; not native throughput, annotation improvement, model accuracy or independent quality.",
+  "p30_cached_replay": {
+    "boundary_changes": 0,
+    "bridge_operations": 11,
+    "chapters_after": 83,
+    "chapters_before": 105,
+    "hybrid_metrics": {
+      "continuous_runs": 14,
+      "distinct_pairs": 28,
+      "mean_confidence": 0.758703035275496,
+      "predicted_events": 261,
+      "predicted_events_half_covered": 30,
+      "selected_seconds": 94.29764999999999
+    },
+    "legacy_policies_exact": 5,
+    "mapped_nouns": 31,
+    "mapped_verbs": 23,
+    "recognition_events_exact": true
+  },
+  "status": "PORTABLE_EXPERIMENTS_NOT_NATIVE_VALIDATED",
+  "synthetic_crop_cache": {
+    "cold_seconds": 0.4397032519998447,
+    "exact": [
+      true,
+      true,
+      true
+    ],
+    "warm_seconds": 0.0029088650001085625
+  },
+  "synthetic_encoding_quality": {
+    "candidate_seconds": 0.39901564199999484,
+    "legacy_seconds": 0.5832812319999903,
+    "pixel_metric_status": "GEOMETRY_OR_FPS_MISMATCH_NO_PIXEL_METRIC"
+  },
+  "synthetic_shared_decode": {
+    "legacy_seconds": 0.42883963300005234,
+    "normalized_exact": [
+      true,
+      true,
+      true
+    ],
+    "rgb_exact": [
+      true,
+      true,
+      true
+    ],
+    "shared_seconds": 0.1658840140000848
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "Generated 160x96 videos, CPU; native data not decoded here. Recognition statistics from verified prior five-video training report.",
+  "synthetic_full_grid": [
+    {
+      "duration": 10.2,
+      "groups": 10,
+      "guarded_exact": 29,
+      "guarded_fallback": 0,
+      "guarded_seconds": 1.0944827700000133,
+      "guarded_shared": 29,
+      "legacy_seconds": 2.7194826909999392,
+      "rate": "25",
+      "shared_exact": 29,
+      "shared_seconds": 1.1118492030000198,
+      "windows": 29
+    },
+    {
+      "duration": 10.21,
+      "groups": 10,
+      "guarded_exact": 29,
+      "guarded_fallback": 0,
+      "guarded_seconds": 1.1083795219999502,
+      "guarded_shared": 29,
+      "legacy_seconds": 2.5829181069998413,
+      "rate": "30000/1001",
+      "shared_exact": 29,
+      "shared_seconds": 1.054360251000162,
+      "windows": 29
+    }
+  ],
+  "v450_retrospective_bootstrap": {
+    "automatic_promotion": false,
+    "draws": 10000,
+    "independent_test": false,
+    "limitations": "Only five previously inspected participants; percentile intervals are exploratory, not independent generalization or formal significance.",
+    "participants": 5,
+    "seed": 460,
+    "source_report_sha256": "437307f0e9ba925f0bf050ccdcdaf96073ac6849f84775dedb2226336f448f89",
+    "status": "DESCRIPTIVE_TRAINING_COHORT_CLUSTER_BOOTSTRAP",
+    "variants": {
+      "candidate": {
+        "delta_pp": 0.4725554343874955,
+        "negative_participants": 1,
+        "percentile_95_interval_pp": [
+          -0.035137034434293744,
+          1.0620075368276807
+        ],
+        "positive_participants": 3
+      },
+      "sequence": {
+        "delta_pp": 0.21810250817884405,
+        "negative_participants": 1,
+        "percentile_95_interval_pp": [
+          -0.24896265560165975,
+          0.6339144215530903
+        ],
+        "positive_participants": 3
+      },
+      "temporal_only": {
+        "delta_pp": 0.21810250817884405,
+        "negative_participants": 1,
+        "percentile_95_interval_pp": [
+          -0.24896265560165975,
+          0.6339144215530903
+        ],
+        "positive_participants": 3
+      }
+    }
+  }
+}

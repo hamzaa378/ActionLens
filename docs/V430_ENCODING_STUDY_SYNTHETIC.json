@@ -1,0 +1,38 @@
+{
+  "status": "EXPERIMENTAL_ENCODING_DIAGNOSTIC_NO_PROMOTION",
+  "legacy": {
+    "source_sha256": "2a8d2a910b644b278b5cb0f6d971bd190ef1935a84f6d5377d8912e72430a09f",
+    "summary_sha256": "4e350b334a3ea713d009ace3a086a3c8fd55f096b793d3f5110fcacca3589601",
+    "segments_sha256": "2dcce361d2a6a19d2a0b3138dec911cd972691ee2d7408bb35382c413599aac8",
+    "actual_seconds": 3.467,
+    "planned_seconds": 3.5999999999999988,
+    "target_seconds": 3.5999999999999996,
+    "summary_has_audio": true,
+    "trimmed_for_budget": true
+  },
+  "single_pass": {
+    "attempts": 1,
+    "actual_seconds": 3.45,
+    "summary_sha256": "2e44dd50a3462bf18d9f23fce54d0827edb8ebfc705d64d3404079207c6e5e38",
+    "summary_has_audio": true,
+    "source_sha256": "2a8d2a910b644b278b5cb0f6d971bd190ef1935a84f6d5377d8912e72430a09f",
+    "segments_sha256": "2dcce361d2a6a19d2a0b3138dec911cd972691ee2d7408bb35382c413599aac8"
+  },
+  "legacy_seconds": 0.8673266519999743,
+  "candidate_seconds": 0.5030219259997466,
+  "legacy_decode": {
+    "video_hash": "SHA256=17ab232b63195bf43c8022b2f2fe441b321baa3603aa6eee19f9c1f60ad989d1",
+    "audio_hash": "SHA256=19262d1241a0191550b839dd021d30945f62f36cfc73b3f97f34033609f39d09"
+  },
+  "candidate_decode": {
+    "video_hash": "SHA256=49ba33fd8327f022e3b9060a55d9933b2fbe35f73f7884ef1fec98cc0f2c2ec3",
+    "audio_hash": "SHA256=f68f6196ab63429774348825458bfad28ab945149765c6eae05d036d4e0b6e28"
+  },
+  "decoded_pixel_hash_equal": false,
+  "decoded_audio_hash_equal": false,
+  "automatic_promotion": false,
+  "limitations": [
+    "Decoded stream hashes test exact equality, not perceptual quality or audiovisual synchronization. Candidate not used by final renderer."
+  ],
+  "fixture": "Synthetic 24s 640x360 30 FPS audio; two disjoint clips"
+}

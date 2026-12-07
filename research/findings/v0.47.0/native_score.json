@@ -1,0 +1,459 @@
+{
+  "annotation_sha256": "2d692435e217a3fb199e094d034ac051ddcd685f97e7b83f444c12183d53f162",
+  "automatic_promotion": false,
+  "eligible": 450,
+  "frozen_sha256": "7b6c761ad8618c8b0894f66f1977802744b8462124946f075bb7ee46dae6425a",
+  "independent_test": false,
+  "limitations": "Macro metrics over union of predicted and true classes; ambiguous and unannotated anchors excluded; internal temporal mAP not official. This previously inspected video cannot establish generalization.",
+  "status": "V470_DEVELOPMENT_DIAGNOSTIC_NO_PROMOTION",
+  "variants": {
+    "active_objects": {
+      "action": {
+        "accuracy": 0.5555555555555556,
+        "classes_union": 121,
+        "macro_f1": 0.2686185674234086,
+        "macro_precision": 0.2902163010786005,
+        "macro_recall": 0.29493729732964186
+      },
+      "correct": 250,
+      "corrected": 3,
+      "internal_map": 0.316254,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7888888888888889,
+        "classes_union": 34,
+        "macro_f1": 0.5462216545629376,
+        "macro_precision": 0.577221816827407,
+        "macro_recall": 0.5788532759614647
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 137,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.397103,
+          "tiou": 0.1,
+          "true_positives": 128
+        },
+        {
+          "false_positives": 149,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.364984,
+          "tiou": 0.2,
+          "true_positives": 116
+        },
+        {
+          "false_positives": 159,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.341319,
+          "tiou": 0.3,
+          "true_positives": 106
+        },
+        {
+          "false_positives": 183,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.256327,
+          "tiou": 0.4,
+          "true_positives": 82
+        },
+        {
+          "false_positives": 196,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.221539,
+          "tiou": 0.5,
+          "true_positives": 69
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6355555555555555,
+        "classes_union": 26,
+        "macro_f1": 0.5101977491160068,
+        "macro_precision": 0.5249016409733356,
+        "macro_recall": 0.5333177579756324
+      }
+    },
+    "active_persistent": {
+      "action": {
+        "accuracy": 0.5555555555555556,
+        "classes_union": 120,
+        "macro_f1": 0.26641216516959354,
+        "macro_precision": 0.2840435004129857,
+        "macro_recall": 0.29477165135059874
+      },
+      "correct": 250,
+      "corrected": 3,
+      "internal_map": 0.317489,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7888888888888889,
+        "classes_union": 34,
+        "macro_f1": 0.5424891179135877,
+        "macro_precision": 0.5747208840862091,
+        "macro_recall": 0.5742855397760814
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 134,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.399731,
+          "tiou": 0.1,
+          "true_positives": 127
+        },
+        {
+          "false_positives": 146,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.367411,
+          "tiou": 0.2,
+          "true_positives": 115
+        },
+        {
+          "false_positives": 155,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.344524,
+          "tiou": 0.3,
+          "true_positives": 106
+        },
+        {
+          "false_positives": 179,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.254678,
+          "tiou": 0.4,
+          "true_positives": 82
+        },
+        {
+          "false_positives": 192,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.221103,
+          "tiou": 0.5,
+          "true_positives": 69
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6333333333333333,
+        "classes_union": 26,
+        "macro_f1": 0.5040715304606777,
+        "macro_precision": 0.524640884780376,
+        "macro_recall": 0.5278232524811268
+      }
+    },
+    "active_temporal": {
+      "action": {
+        "accuracy": 0.5555555555555556,
+        "classes_union": 120,
+        "macro_f1": 0.26641216516959354,
+        "macro_precision": 0.2840435004129857,
+        "macro_recall": 0.29477165135059874
+      },
+      "correct": 250,
+      "corrected": 3,
+      "internal_map": 0.317489,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7888888888888889,
+        "classes_union": 34,
+        "macro_f1": 0.5424891179135877,
+        "macro_precision": 0.5747208840862091,
+        "macro_recall": 0.5742855397760814
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 134,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.399731,
+          "tiou": 0.1,
+          "true_positives": 127
+        },
+        {
+          "false_positives": 146,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.367411,
+          "tiou": 0.2,
+          "true_positives": 115
+        },
+        {
+          "false_positives": 155,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.344524,
+          "tiou": 0.3,
+          "true_positives": 106
+        },
+        {
+          "false_positives": 179,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.254678,
+          "tiou": 0.4,
+          "true_positives": 82
+        },
+        {
+          "false_positives": 192,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.221103,
+          "tiou": 0.5,
+          "true_positives": 69
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6333333333333333,
+        "classes_union": 26,
+        "macro_f1": 0.5040715304606777,
+        "macro_precision": 0.524640884780376,
+        "macro_recall": 0.5278232524811268
+      }
+    },
+    "nms_top5": {
+      "action": {
+        "accuracy": 0.5511111111111111,
+        "classes_union": 121,
+        "macro_f1": 0.26232183385394775,
+        "macro_precision": 0.2802989457066997,
+        "macro_recall": 0.2901163606905234
+      },
+      "correct": 248,
+      "corrected": 1,
+      "internal_map": 0.316012,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7844444444444445,
+        "classes_union": 34,
+        "macro_f1": 0.5409925312011193,
+        "macro_precision": 0.5737292052078604,
+        "macro_recall": 0.5726725427986343
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 137,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.397912,
+          "tiou": 0.1,
+          "true_positives": 126
+        },
+        {
+          "false_positives": 149,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.365793,
+          "tiou": 0.2,
+          "true_positives": 114
+        },
+        {
+          "false_positives": 159,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.342128,
+          "tiou": 0.3,
+          "true_positives": 104
+        },
+        {
+          "false_positives": 182,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.2539,
+          "tiou": 0.4,
+          "true_positives": 81
+        },
+        {
+          "false_positives": 195,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.220325,
+          "tiou": 0.5,
+          "true_positives": 68
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6311111111111111,
+        "classes_union": 26,
+        "macro_f1": 0.5031081772806024,
+        "macro_precision": 0.5234172496584357,
+        "macro_recall": 0.5271110017688762
+      }
+    },
+    "reference": {
+      "action": {
+        "accuracy": 0.5488888888888889,
+        "classes_union": 121,
+        "macro_f1": 0.2612622873398558,
+        "macro_precision": 0.2802989457066997,
+        "macro_recall": 0.2892899144095316
+      },
+      "correct": 247,
+      "corrected": 0,
+      "internal_map": 0.315429,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7822222222222223,
+        "classes_union": 34,
+        "macro_f1": 0.5379474127049244,
+        "macro_precision": 0.5734445752268358,
+        "macro_recall": 0.5708343075045166
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 137,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.397265,
+          "tiou": 0.1,
+          "true_positives": 125
+        },
+        {
+          "false_positives": 149,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.365146,
+          "tiou": 0.2,
+          "true_positives": 113
+        },
+        {
+          "false_positives": 159,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.341589,
+          "tiou": 0.3,
+          "true_positives": 103
+        },
+        {
+          "false_positives": 182,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.253361,
+          "tiou": 0.4,
+          "true_positives": 80
+        },
+        {
+          "false_positives": 195,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.219786,
+          "tiou": 0.5,
+          "true_positives": 67
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6311111111111111,
+        "classes_union": 26,
+        "macro_f1": 0.5031081772806024,
+        "macro_precision": 0.5234172496584357,
+        "macro_recall": 0.5271110017688762
+      }
+    },
+    "wide_guarded": {
+      "action": {
+        "accuracy": 0.5533333333333333,
+        "classes_union": 121,
+        "macro_f1": 0.26409279017035864,
+        "macro_precision": 0.2816763561750193,
+        "macro_recall": 0.2921824763930027
+      },
+      "correct": 249,
+      "corrected": 2,
+      "internal_map": 0.316983,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7866666666666666,
+        "classes_union": 34,
+        "macro_f1": 0.5417742392331694,
+        "macro_precision": 0.5738066045886654,
+        "macro_recall": 0.5739513151771509
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 137,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.399531,
+          "tiou": 0.1,
+          "true_positives": 127
+        },
+        {
+          "false_positives": 149,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.367411,
+          "tiou": 0.2,
+          "true_positives": 115
+        },
+        {
+          "false_positives": 159,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.343747,
+          "tiou": 0.3,
+          "true_positives": 105
+        },
+        {
+          "false_positives": 183,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.2539,
+          "tiou": 0.4,
+          "true_positives": 81
+        },
+        {
+          "false_positives": 196,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.220325,
+          "tiou": 0.5,
+          "true_positives": 68
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6333333333333333,
+        "classes_union": 26,
+        "macro_f1": 0.5040715304606777,
+        "macro_precision": 0.524640884780376,
+        "macro_recall": 0.5278232524811268
+      }
+    },
+    "wide_objects": {
+      "action": {
+        "accuracy": 0.5533333333333333,
+        "classes_union": 121,
+        "macro_f1": 0.26409279017035864,
+        "macro_precision": 0.2816763561750193,
+        "macro_recall": 0.2921824763930027
+      },
+      "correct": 249,
+      "corrected": 2,
+      "internal_map": 0.316983,
+      "introduced": 0,
+      "noun": {
+        "accuracy": 0.7866666666666666,
+        "classes_union": 34,
+        "macro_f1": 0.5417742392331694,
+        "macro_precision": 0.5738066045886654,
+        "macro_recall": 0.5739513151771509
+      },
+      "temporal_thresholds": [
+        {
+          "false_positives": 137,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.399531,
+          "tiou": 0.1,
+          "true_positives": 127
+        },
+        {
+          "false_positives": 149,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.367411,
+          "tiou": 0.2,
+          "true_positives": 115
+        },
+        {
+          "false_positives": 159,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.343747,
+          "tiou": 0.3,
+          "true_positives": 105
+        },
+        {
+          "false_positives": 183,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.2539,
+          "tiou": 0.4,
+          "true_positives": 81
+        },
+        {
+          "false_positives": 196,
+          "ground_truth_instances": 284,
+          "mAP_including_zero_hit_gt_classes": 0.220325,
+          "tiou": 0.5,
+          "true_positives": 68
+        }
+      ],
+      "verb": {
+        "accuracy": 0.6333333333333333,
+        "classes_union": 26,
+        "macro_f1": 0.5040715304606777,
+        "macro_precision": 0.524640884780376,
+        "macro_recall": 0.5278232524811268
+      }
+    }
+  }
+}

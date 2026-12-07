@@ -1,0 +1,2 @@
+# Preserve source and evidence bytes used by SHA-256 verification.
+* -text

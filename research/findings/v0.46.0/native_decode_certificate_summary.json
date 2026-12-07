@@ -1,0 +1,33 @@
+{
+  "automatic_promotion": false,
+  "complete": true,
+  "completed_groups": 629,
+  "exact_windows": 1886,
+  "identity": {
+    "duration": 628.651,
+    "ffmpeg_sha256": "3ab4a9c404504ebff6662d6a48661db952f88ee7fb7d5949a711cad7a763b2cf",
+    "ffmpeg_version": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "implementation": {
+      "custom_video_v390.py": "9a46ed4315a439c69c47f5d9bd0bded3f1a69170860d29f7f6806baf1363e3c0",
+      "decode_v450.py": "9263a15d5e09762b7afca01dbcfbd254d541743a65dd36d564d88892a115a24b",
+      "epic_tsm_v080.py": "c870697762607a7e085198edc59fe6b7b1aab28fd0c97a15696feb1af44da0bd",
+      "expanded_cache_v260.py": "1cd5a7e014a0f08653fd715eedb9dd9228a6348576231e04e31f3dafccdd5fb3",
+      "guarded_decode_v460.py": "4961ee420b1fed756719cc4d198b6e0c41548f7a5f41bd6c45fc589bf028c1e4",
+      "temporal_context_v200.py": "0d353ca43e53bfbb14ff5cd841b983c962bfd91615d192c45bd89528df0cd027"
+    },
+    "numpy": "2.5.4",
+    "python": "3.12.10",
+    "size": [
+      1920,
+      1080
+    ],
+    "source_sha256": "e0368423d22e0ef22a4c417990ca45af88c92a308bdad82bb58213b838ee2e2f",
+    "torch": "2.14.1+cu126"
+  },
+  "legacy_seconds": 1061.8069734008168,
+  "rows_sha256": "8b151559d8e8e6e4f5a22cd1937084c3f57723ffe77e47c1eaf1cfdbbda8c0c2",
+  "shared_seconds": 508.7000393992057,
+  "status": "V460_DECODE_CERTIFICATE_NO_GLOBAL_PROMOTION",
+  "total_groups": 629,
+  "windows": 1886
+}

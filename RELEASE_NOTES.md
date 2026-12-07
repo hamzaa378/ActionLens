@@ -1,22 +1,14 @@
-# ActionLens v0.41.0 HF1 — native verification, 30 November 2026
+# v0.46.0 — Guarded perception and accelerated export
 
-Windows source gate passed 1,088 cumulative regression executions (17 new HF1 tests). The five-video training-cohort benchmark and repeated benchmark execution succeeded. Native P30_101 reuse generated three audio-preserving summaries, each reported at 94.160 seconds (15% cap: 94.29765 seconds), and passed the local integrity audit. The evidence archive was independently checked: all nine available manifest-listed files, both plan fingerprints, 401 summary intervals and the exact calibration replay passed. Three MP4 hashes agree with their recorded receipts; the media bytes were not supplied for independent checking. The Studio launcher returned successfully, but interactive overlay and editor behavior remains unconfirmed.
-
-Task-aware selection: 170 of 1,204 annotations at least half-covered versus 168 for the retained reference; mean predicted action diversity 24.4 versus 21.8; continuous runs 87 versus 116 (25% fewer); mean run length 6.535 versus 4.897 seconds. Mean prediction confidence and annotation-duration coverage declined. All three policies use a common reference timeline in v0.41. No human summary F1 or independent test is available. Participant-held-out calibration lowers weighted per-video ECE but slightly worsens Brier score; no deployment or automatic policy promotion. Retain the original reference recommendation.
-
-See `research/findings/v0.41.0/` for the native aggregates and earlier preliminary results. No new trained kitchen detector or independent EPIC-KITCHENS/FPVSum result is claimed.
-
----
-
-## Historical release notes (older pending statements refer to their original release stage)
+See [v0.46 research guide](docs/V460_GUARDED_PERCEPTION.md) for the new launchers, native acceptance, model provisioning, and limitations. Historical defaults and earlier source modules are unchanged.
 
 ## v0.41.0 HF1 — Windows file URI compatibility
 
-Normalizes review media paths to absolute paths before URI conversion; uses a portable temporary-directory fixture and adds relative/rooted path URI regression coverage. Native Windows re-verification passed (1,088 cumulative regression executions). Release schema and version remain 0.41.0; no research algorithm or model change.
+Normalizes review media paths to absolute paths before URI conversion; uses a portable temporary-directory fixture and adds relative/rooted path URI regression coverage. Native Windows re-verification pending. Release schema and version remain 0.41.0; no research algorithm or model change.
 
 # v0.41.0 — Semantic Activity Review
 
-New task-aware selector, participant-held-out bin calibration diagnostics, common-timeline comparison, editable summary intervals, sampled tracking overlays and chronological activity exports. See [v0.41 documentation](docs/V410_SEMANTIC_ACTIVITY_REVIEW.md). Native v0.41 research and reuse rendering passed; interactive GUI acceptance remains pending; no automatic promotion. Historical source remains intact.
+New task-aware selector, participant-held-out bin calibration diagnostics, common-timeline comparison, editable summary intervals, sampled tracking overlays and chronological activity exports. See [v0.41 documentation](docs/V410_SEMANTIC_ACTIVITY_REVIEW.md). Native v0.41 evaluation and GUI acceptance pending; no automatic promotion. Historical source remains intact.
 
 # v0.36.0 — dense interaction-proxy timeline and summary preview
 
@@ -225,3 +217,45 @@ Added a boundary-aware contiguous-clip selector, soft motion and interaction fus
 ## v0.40.0 — Semantic intelligence and video studio
 
 Additive local candidate: bounded translation compensation, one-to-one gap-aware object association, confidence-constrained temporal and boundary refinement, multi-objective selection with 5–30% configurable budget, strict audio rendering, audited cache reuse, Tkinter studio, multi-video comparison, blinded review packs and rating ingestion, training-only paired experiment and holdout preparation. Reference retained. No weight updates, automatic promotion, independent scoring or GitHub publication. See `docs/V400_INTELLIGENCE_STUDIO.md`.
+
+
+## v0.42.0 — Recognition research and unified Studio
+
+Additive development candidate: opt-in local Faster R-CNN kitchen detector training, geometry-based contact classifier, constrained cached action reranking, adaptive summary guards, one-command fresh/reuse processing, interval normalization, guarded training/validation and human-overlap diagnostics. Reference retained; no automatic promotion, domain checkpoint, official benchmark score or new model download. See `docs/V420_RECOGNITION_RESEARCH.md`.
+
+## v0.42.0 HF1 — performance and installation recovery
+
+- Cumulative installer includes missing v420 launch script and all prior managed source.
+- Exact audited base and within-job rendering reuse; copied byte hashes and media properties verified; original codec, intervals and recognition unchanged.
+- Per-stage timing and `--force-render` comparison option. Explicit compatibility with historical v420 implementation fingerprint, with full replay and media validation.
+- 28 new-version tests and 180 focused tests passed. Synthetic four-variant render 5.952088 to 3.062984 seconds with identical receipts. Actual native timing pending; no accuracy or end-to-end speed claim.
+
+
+## v0.43.0 — Performance and verb-aware semantic Studio
+
+Plan-only review, cross-version verified MP4 reuse, per-variant resumable rendering, verb-aware task policy, five-video cached training benchmark, opt-in single-pass and FP32 batch diagnostics. Existing functional source retained. Portable focused regression passed (200 tests: 180 previous and 20 new); Windows acceptance, full cohort and scientific validation pending. See `docs/V430_PERFORMANCE_AND_SEMANTICS.md`.
+
+
+## v0.44.0 — Direct perception and hybrid semantic research
+
+Direct fresh planning without intermediate renders, persistent exact crop/perception cache, six policies including experimental hybrid_task, separate bounded boundary candidate, shared-decode equivalence and optional encoder quality studies, plan-only evaluation and blinded preview ratings. Local OWLv2 frame-pack adapter and external contact evidence contract remain experimental. Sequential FP32, original encoder and reference remain defaults. See `docs/V440_HIGH_PERFORMANCE_PERCEPTION.md` for commands and limitations. Portable 21 new and 200 previous focused tests passed; native verification pending.
+
+## v0.45.0
+
+- Experimental Viterbi sequence inference and temporal-only/object-assisted ablation.
+- Verified benchmark per-video checkpoints, no unnecessary re-decoding on resume.
+- Separate proxy and retrospective annotated Pareto frontiers.
+- Experimental phase-aligned shared decoding; legacy decoder remains default.
+- Pinned OWLv2 model asset provisioning and source-bound frame inference workflow; weights not bundled or downloaded in build.
+- NVENC preflight and skipped study receipt on incompatible driver; unchanged software production renderer.
+- User-scope optional environment backup/restore; no driver or Toolkit changes performed by installer.
+- Paired blind preview rating aggregation. Independent evaluation and pretrained contact-model execution remain pending.
+
+## v0.47.0
+Fixed cached ablations, hand-proximity and persistence proxies, expanded metrics, small optional pre-cap OWLv2 pilot. No automatic promotion.
+
+## v0.48.0 — Learned Recognition Research
+Adds NumPy-only learned residual ranking, train-only verb–noun compatibility, fixed candidate oracle, nested LOPO selection, top-label correctness calibration and fixed-class macro/weighted metrics. Existing functional source unchanged. Native scoring pending. No independent test or model promotion.
+
+## v0.49.0 — Advanced Recognition Research
+Adds six fixed experimental methods with three matched controls, participant-disjoint multi-objective model selection, confidence calibration, selective prediction, Pareto diagnostics and persistent numeric feature caching. Preserves all earlier functional modules and protected local data. Native evaluation pending.

@@ -1,0 +1,13 @@
+{
+  "aggregate_recomputed": true,
+  "archive_entries": 19,
+  "canonical_plan_fingerprints_verified": 3,
+  "encoded_count": 0,
+  "limitations": "Receipt hashes checked for MP4s; actual MP4 bytes absent. Previously inspected training cohort, no human or independent quality claim.",
+  "manifest_included_hashes_verified": 15,
+  "native_focused_tests": 20,
+  "omitted_mp4_files": 4,
+  "source_archive_sha256": "12b01c4b0c5e6bfa4e859b1f73634cbec89c12360cb37d703dbb7b649b299e57",
+  "wall_seconds_plan": 16.3920885,
+  "wall_seconds_render": 51.0535777
+}

@@ -1,0 +1,58 @@
+{
+  "aggregate": {
+    "correct": {
+      "candidate": 1531,
+      "reference": 1530
+    },
+    "eligible": 2751,
+    "episodes": 57,
+    "frames": 3793,
+    "frames_with_hands": 2404,
+    "frames_with_objects": 3098,
+    "frames_with_persistent_proximity": 103,
+    "gated_changes": 2,
+    "mean_video_internal_map": {
+      "candidate": 0.33935380000000004,
+      "reference": 0.3384342
+    },
+    "summaries": {
+      "interaction_gated": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 167,
+        "human_summary_f1": null,
+        "mean_distinct_pairs": 21.2,
+        "selected_seconds": 567.8615,
+        "target_seconds": 568.65915
+      },
+      "interaction_reference": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 165,
+        "human_summary_f1": null,
+        "mean_distinct_pairs": 21.2,
+        "selected_seconds": 567.6383,
+        "target_seconds": 568.65915
+      },
+      "reference_diverse_motion": {
+        "annotation_count": 1204,
+        "annotations_half_covered": 168,
+        "human_summary_f1": null,
+        "mean_distinct_pairs": 21.8,
+        "selected_seconds": 568.1026166666667,
+        "target_seconds": 568.65915
+      }
+    }
+  },
+  "automatic_promotion": false,
+  "development_labels_scored": false,
+  "independent_test": false,
+  "limitations": [
+    "COCO boxes do not cover all EPIC nouns; proximity is not contact or validated tracking.",
+    "One-second sampled geometry and IoU association are approximate; no camera-motion compensation.",
+    "Candidate gates existing temporal correction without semantic class mapping.",
+    "Audit replays stored detections; it does not rerun detector inference.",
+    "Training-only annotation coverage is not human summary agreement."
+  ],
+  "plan_sha256": "f8607fba04b836aacf999bbe46edb50bcf4b96dfb2f94b862417a241c8df4d23",
+  "status": "TRAIN_HAND_OBJECT_PROXIMITY_COMPLETE_NO_PROMOTION",
+  "weights_updated": false
+}

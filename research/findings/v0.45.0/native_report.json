@@ -1,0 +1,61 @@
+{
+  "automatic_promotion": false,
+  "candidate": {
+    "avg_fps": 50.0,
+    "duration_seconds": 94.16,
+    "has_audio": true,
+    "height": 1080,
+    "probe_status": "PROBED_UNVERIFIED",
+    "video_codec": "h264",
+    "video_stream_count": 1,
+    "width": 1920
+  },
+  "candidate_seconds": 143.15784259996144,
+  "candidate_sha256": "9141d61c6ae9b8cadfe9e83727c26c5a6ccc4095b58ea1c0079faf1d431eeeb1",
+  "comparison": {
+    "audio_present_both": true,
+    "candidate_decode": {
+      "audio_hash": "SHA256=31157a574ab3ddde578f157a105927417ad38feb05cdfd2fcd91ef68b105ccce",
+      "video_hash": "SHA256=e9d3ae8f40127f0316cb7f4c78b99fbca851199ec67430df9cd10a37c6e91fc6"
+    },
+    "candidate_fps": 50.0,
+    "candidate_geometry": [
+      1920,
+      1080
+    ],
+    "common_prefix_seconds": 94.16,
+    "comparison_status": "COMMON_PREFIX_DIAGNOSTIC",
+    "decoded_audio_hash_equal": false,
+    "duration_delta_seconds": 0.0,
+    "legacy_decode": {
+      "audio_hash": "SHA256=2934318624bba107f5334c46a56d33d185bb8af1cc27943b1de3bf6d786b8266",
+      "video_hash": "SHA256=f4980952dbb26862851dbfea1a4ca11f1e38f9f8ba10c111d360aa349c736d05"
+    },
+    "legacy_fps": 50.0,
+    "legacy_geometry": [
+      1920,
+      1080
+    ],
+    "psnr": 39.955402,
+    "psnr_infinite": false,
+    "ssim": 0.977824,
+    "ssim_infinite": false
+  },
+  "encoder": "h264_nvenc",
+  "legacy": {
+    "actual_seconds": 94.16,
+    "planned_seconds": 94.29764999999999,
+    "segments_sha256": "98d25d462ce033c84d8191d1f067a48d7048b9677201250b3dfa1e9b68c262f5",
+    "source_sha256": "e0368423d22e0ef22a4c417990ca45af88c92a308bdad82bb58213b838ee2e2f",
+    "summary_has_audio": true,
+    "summary_sha256": "1325f13bf4ed00a172d336ffb44b44fc8b2b929d533a07e1052a3f35a1b3c1f2",
+    "target_seconds": 94.29764999999999,
+    "trimmed_for_budget": true
+  },
+  "legacy_seconds": 183.82468580000568,
+  "limitations": [
+    "Metrics compare the aligned common output prefix only, not source-content equivalence or subjective quality. Audio hash equality does not establish synchronization. Hardware output not used by normal renderer."
+  ],
+  "source_sha256": "e0368423d22e0ef22a4c417990ca45af88c92a308bdad82bb58213b838ee2e2f",
+  "status": "V440_ENCODING_QUALITY_STUDY_NO_PROMOTION"
+}

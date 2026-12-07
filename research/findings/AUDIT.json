@@ -1,0 +1,29 @@
+{
+  "limitations": "Checksums and confusion arithmetic only; no raw inputs or native training replay. Aggregate projections do not retain private frame-level records.",
+  "managed_source_files_verified": 579,
+  "metric_audits": [
+    {
+      "archive_sha256": "cecc811d532e635eb19a9b3599a5a762b27ce50917fb53d493cf2fca5fcadca4",
+      "inner_folds": 20,
+      "metric_checks": 90,
+      "outer_folds": 5,
+      "score_link_verified": true,
+      "source_hash_verified": true,
+      "source_impl": "learned_v480.py",
+      "version": 48
+    },
+    {
+      "archive_sha256": "22e6bb4ecd3b6c9e6f74c09057c87d3f1d66edf7f07d0431444d9d3bd15ed5d6",
+      "inner_folds": 20,
+      "metric_checks": 150,
+      "outer_folds": 5,
+      "score_link_verified": true,
+      "source_hash_verified": true,
+      "source_impl": "advanced_v490.py",
+      "version": 49
+    }
+  ],
+  "native_latest_zip_sha256": "22e6bb4ecd3b6c9e6f74c09057c87d3f1d66edf7f07d0431444d9d3bd15ed5d6",
+  "source_archive": "ActionLens_v0.49.0_Advanced_Recognition_Research.zip",
+  "source_sha256": "7908064c4ef62bdecc6a2639d482b3a2a02109b1ea6a1947a65ec1855e98c4c7"
+}
