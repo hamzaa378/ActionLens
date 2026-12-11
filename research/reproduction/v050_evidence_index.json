@@ -1,0 +1,45 @@
+[
+  {
+    "archive": "ActionLens_V050A_Temporal_Evidence_20261207_184803_763.zip",
+    "entries": {
+      "P21_01_model.npz": "733f1ed5d4c4785fea25baea52f9f947602be7ebb450fa9ba86afdc712167987",
+      "P22_103_model.npz": "7f021ec0ecf32fb7b7a3ed8ac14e814ca597dea1ac0fe25bd400e381d4e0da74",
+      "P24_07_model.npz": "b916e753220048e682ba2ff7af3e4a8d55eb23ae2b30ce6552bb3bb4bff2e56d",
+      "P28_111_model.npz": "d26fbf26721584fed76abb2234da32c4620b1ed1efb46fa99d89eea7f2fd2b42",
+      "P30_101_model.npz": "59d7b8c600fd39e84b9f48aeb518908089df07d51d39325105702db945334004",
+      "frozen.json": "8ad953f6ca037f20e438c6dbfb6f0d74d4e005f97d85440f9dc6e7ff9265f323",
+      "score.json": "6002c0992ba365aff5ce0a559d25a3ef1cb1317acaa8677c1e2e91ba89e6a6cc"
+    },
+    "sha256": "97da97c6c1d20f49f6d497917e665967b9ff3cdb6a40bd5ca0289e3caa703526",
+    "stage": "A"
+  },
+  {
+    "archive": "ActionLens_V050B_Interaction_Evidence_20261207_214841_993.zip",
+    "entries": {
+      "frozen.json": "359965574e382cd6837ba790459afb669905255ba86364020c5d0b46c4f72a9d",
+      "score.json": "db0a597c5f30e0911db7acb17891aec3a4159b84f4e14815e243a8473ea2297e"
+    },
+    "sha256": "71a6af2a5fc7790f4a885eec46b733674a4c0a8349c26b4f6441c5db88e76022",
+    "stage": "B"
+  },
+  {
+    "archive": "ActionLens_V050C_Summary_Evidence_20261207_225927_083.zip",
+    "entries": {
+      "frozen_plans.json": "b7c1f262a1eb44dbc175d9a17068c903c33508be02b21123314a06b6846f5a26",
+      "score.json": "5711485ac30803a2cb47006546d69673d457bd51511d2caf8f3aaf752aa64166"
+    },
+    "sha256": "12775d912c2c315ee83c5d7230ad44f17027888dc5887443c55765a2a9ba1362",
+    "stage": "C"
+  },
+  {
+    "archive": "ActionLens_V050D_Heldout_Evidence_20261208_192635_289.zip",
+    "entries": {
+      "model.json": "1ae358b5f9b91eaf55153722159f0798243213dff7242a117ba75761975dbec6",
+      "predictions.json": "13eea87addf3557d62d544f3879be42ec387a7916eb5d0c6a8e37ef953be8c6e",
+      "protocol.json": "2a3aba82e677905b4d6221eb6573fad739b0275ef3161b444ec1d66edb78be63",
+      "score.json": "f7d8f7a072bfc30cb974da8538948bfd342b89e749c2b6d04702be05c14a1011"
+    },
+    "sha256": "e48c47f415a1e21b8425ed6b7c90c92cb490de466f93ae80b089b863dbb6e4a2",
+    "stage": "D"
+  }
+]

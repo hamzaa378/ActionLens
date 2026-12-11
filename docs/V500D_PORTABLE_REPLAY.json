@@ -1,0 +1,18 @@
+{
+  "status": "HISTORICAL_P30_REPLAY_NOT_HELDOUT",
+  "anchors": 629,
+  "elapsed_seconds": 7.315223964000097,
+  "parity": {
+    "reference": 629,
+    "equal_scale": 629,
+    "factorized": 629
+  },
+  "summary_budget": {
+    "uniform": 94.29765000000009,
+    "semantic_factorized": 94.29764999999998,
+    "continuity_factorized": 94.29764999999998,
+    "semantic_equal_scale": 94.29764999999998,
+    "semantic_consensus": 94.29764999999998
+  },
+  "gpu_calls": 0
+}

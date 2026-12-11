@@ -1,3 +1,17 @@
+# v0.50.0 — Consolidated research publication
+
+Source base: v0.50D HF2 (variable-width EPIC identifiers), with 32 explicitly retired legacy desktop files/launchers omitted. The production recognition path is unchanged. This is a publication snapshot, not a Windows installer. See [research findings](research/findings/README.md), [results](research/RESULTS_V050.md), [reproduction](REPRODUCIBILITY.md), and [retirement manifest](research/reproduction/retired_legacy_files.json). Native A/B/C/D experiments completed; full cumulative native regression and human validation are outstanding. Historical notes below describe their original release-time status, not current acceptance.
+
+---
+
+# v0.50.0-d — Staged project-held-out validation
+
+See [v0.50D validation guide](docs/V500D_HELDOUT_VALIDATION.md). Read-only local inventory, reviewed cohort freeze, final factorized fitting, separately authorized resumable prediction, immutable scoring, exact-budget summary evaluation and optional blind review. Backbone exposure is unverified; no independent-test or automatic-promotion claim. Native validation pending.
+
+# v0.50.0-a - Temporal neural recognition research
+
+See [the v0.50A research guide](docs/V500A_TEMPORAL_RECOGNITION.md). Cache-only temporal CNN and local attention, full-vocabulary factorized learning, bounded CPU training, nested development CV and frozen model evidence. Native scoring pending; production defaults unchanged.
+
 # v0.46.0 — Guarded perception and accelerated export
 
 See [v0.46 research guide](docs/V460_GUARDED_PERCEPTION.md) for the new launchers, native acceptance, model provisioning, and limitations. Historical defaults and earlier source modules are unchanged.
@@ -259,3 +273,20 @@ Adds NumPy-only learned residual ranking, train-only verb–noun compatibility, 
 
 ## v0.49.0 — Advanced Recognition Research
 Adds six fixed experimental methods with three matched controls, participant-disjoint multi-objective model selection, confidence calibration, selective prediction, Pareto diagnostics and persistent numeric feature caching. Preserves all earlier functional modules and protected local data. Native evaluation pending.
+
+
+## v0.50B — Guarded multimodal interaction research
+
+Cache-only hard-negative residual ranking over the matched v490 factorized control, with hand/object geometry, fixed confidence gates, nested validation and bounded future acquisition queues. Run `RUN_235_VERIFY_V500B_QUICK_WINDOWS_CMD.cmd` then `RUN_236_INTERACTION_RESEARCH_V500B_WINDOWS.ps1`. See `docs/V500B_INTERACTION_RECOGNITION.md`. Portable focused tests passed; native accuracy and independent evaluation pending. Contact is not validated.
+
+## 0.50.0-c
+
+Add deterministic, event-aware semantic and continuity planners for the frozen factorized and equal-scale predictions. Compare 30 exact 15% plans with 10 preserved historical plans; score common predicted-event metrics and native annotation overlap. Include neutral local preview and rating collection. Portable focused suite: 83 tests across v470–v500c, including 14 new tests. Native scoring and human review pending. No changes to prior functional modules.
+
+## v0.50D HF1 — EPIC identifier compatibility
+
+Fix the stage-D inventory, participant exclusion, media lookup and selected-video scoring paths for EPIC identifiers with two, three or four ASCII-digit video suffixes (including P02_1000). Historical fingerprinted modules remain unchanged. The selected-video reader retains the existing Action representation and rejects mismatched participants, invalid time intervals and out-of-vocabulary class IDs. The expanded staged fixture covers a four-digit training ID and a four-digit validation ID through freeze, prediction and score. Portable tests: 18/18 stage D, 101/101 combined v470–v500d. Native metadata and held-out performance remain unverified. Run RUN_239_VERIFY_V500D_QUICK_WINDOWS_CMD.cmd and RUN_240_HELDOUT_PREFLIGHT_V500D_WINDOWS.ps1 only; no new inference is authorized.
+
+## v0.50D HF2 — variable-width EPIC identifiers
+
+Remove the fixed video suffix-width restriction in the stage-D validator: two ASCII digits for the participant, an underscore, and one or more ASCII digits for the video suffix. Exact metadata IDs and leading zeros are preserved; no filename aliasing or normalization. Apply the same grammar to metadata, selected-video scoring, local media lookup and historical filename exposure scanning. Metadata parsing now reports the filename and CSV line on a malformed row; invalid metadata and participant mismatches still fail closed. Historical fingerprinted modules remain unchanged. Portable focused tests: 22/22; combined recent v470–v500d: 105/105. Synthetic staged inventory, freeze, prediction and score cover a single-digit held-out ID and mixed-width training metadata. Native metadata inventory and held-out performance remain unverified. Run RUN_239_VERIFY_V500D_QUICK_WINDOWS_CMD.cmd and RUN_240_HELDOUT_PREFLIGHT_V500D_WINDOWS.ps1 only; no new inference is authorized.

@@ -1,0 +1,78 @@
+{
+  "automatic_promotion": false,
+  "benchmark_plan_sha256": "e133380719287b685fd664efc4943186b99487d92050418e68e3fe1de85c8f9f",
+  "historical_plans_sha256": "a4835caa59d596453802781a24680b8d2a57042dbbfc9d45cdf0dd019e5c4d7d",
+  "human_validated": false,
+  "implementation_sha256": "9897f90403627960a620cb6de38d5850c1ebbec8a006601a5c49319aef2af291",
+  "independent_test": false,
+  "ratio": 0.15,
+  "recognition_frozen_sha256": "359965574e382cd6837ba790459afb669905255ba86364020c5d0b46c4f72a9d",
+  "status": "V500C_FROZEN_PLANS_NO_PROMOTION",
+  "videos": {
+    "P21_01": {
+      "duration": 692.949,
+      "policies": [
+        "confidence",
+        "continuity_factorized",
+        "historical_hybrid_task",
+        "historical_reference",
+        "semantic_consensus",
+        "semantic_equal_scale",
+        "semantic_factorized",
+        "uniform"
+      ]
+    },
+    "P22_103": {
+      "duration": 793.856,
+      "policies": [
+        "confidence",
+        "continuity_factorized",
+        "historical_hybrid_task",
+        "historical_reference",
+        "semantic_consensus",
+        "semantic_equal_scale",
+        "semantic_factorized",
+        "uniform"
+      ]
+    },
+    "P24_07": {
+      "duration": 911.488,
+      "policies": [
+        "confidence",
+        "continuity_factorized",
+        "historical_hybrid_task",
+        "historical_reference",
+        "semantic_consensus",
+        "semantic_equal_scale",
+        "semantic_factorized",
+        "uniform"
+      ]
+    },
+    "P28_111": {
+      "duration": 764.117,
+      "policies": [
+        "confidence",
+        "continuity_factorized",
+        "historical_hybrid_task",
+        "historical_reference",
+        "semantic_consensus",
+        "semantic_equal_scale",
+        "semantic_factorized",
+        "uniform"
+      ]
+    },
+    "P30_101": {
+      "duration": 628.651,
+      "policies": [
+        "confidence",
+        "continuity_factorized",
+        "historical_hybrid_task",
+        "historical_reference",
+        "semantic_consensus",
+        "semantic_equal_scale",
+        "semantic_factorized",
+        "uniform"
+      ]
+    }
+  }
+}

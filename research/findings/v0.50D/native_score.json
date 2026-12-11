@@ -1,0 +1,8389 @@
+{
+  "aggregate": {
+    "equal_scale": {
+      "action": {
+        "accuracy": 0.1930835734870317,
+        "confusion": [
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 2,
+            "prediction": 601,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 1208,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 302,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 313,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 7
+          },
+          {
+            "count": 1,
+            "prediction": 7,
+            "truth": 7
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 309,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 13
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 29,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 329,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 445,
+            "truth": 31
+          },
+          {
+            "count": 5,
+            "prediction": 19,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 1203,
+            "truth": 37
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 66,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 919,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 990,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 195,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 102
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 1215,
+            "truth": 102
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 301
+          },
+          {
+            "count": 3,
+            "prediction": 301,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 310,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 1800,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 302
+          },
+          {
+            "count": 2,
+            "prediction": 302,
+            "truth": 302
+          },
+          {
+            "count": 1,
+            "prediction": 1890,
+            "truth": 302
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 304
+          },
+          {
+            "count": 1,
+            "prediction": 604,
+            "truth": 304
+          },
+          {
+            "count": 3,
+            "prediction": 305,
+            "truth": 305
+          },
+          {
+            "count": 2,
+            "prediction": 2731,
+            "truth": 305
+          },
+          {
+            "count": 1,
+            "prediction": 2816,
+            "truth": 305
+          },
+          {
+            "count": 2,
+            "prediction": 10,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 13,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 310,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 40,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 302,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 304,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 347,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 2745,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 2747,
+            "truth": 327
+          },
+          {
+            "count": 2,
+            "prediction": 305,
+            "truth": 329
+          },
+          {
+            "count": 1,
+            "prediction": 329,
+            "truth": 329
+          },
+          {
+            "count": 1,
+            "prediction": 303,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 610,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 903,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 1231,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 1519,
+            "truth": 345
+          },
+          {
+            "count": 4,
+            "prediction": 1545,
+            "truth": 345
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 23,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 415,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 3619,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 556
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 556
+          },
+          {
+            "count": 6,
+            "prediction": 601,
+            "truth": 601
+          },
+          {
+            "count": 1,
+            "prediction": 604,
+            "truth": 601
+          },
+          {
+            "count": 4,
+            "prediction": 614,
+            "truth": 601
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 604
+          },
+          {
+            "count": 5,
+            "prediction": 604,
+            "truth": 604
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 611
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 611
+          },
+          {
+            "count": 1,
+            "prediction": 611,
+            "truth": 611
+          },
+          {
+            "count": 2,
+            "prediction": 4211,
+            "truth": 611
+          },
+          {
+            "count": 14,
+            "prediction": 613,
+            "truth": 613
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 13,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 310,
+            "truth": 640
+          },
+          {
+            "count": 2,
+            "prediction": 609,
+            "truth": 640
+          },
+          {
+            "count": 25,
+            "prediction": 610,
+            "truth": 640
+          },
+          {
+            "count": 2,
+            "prediction": 613,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 617,
+            "truth": 640
+          },
+          {
+            "count": 3,
+            "prediction": 650,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 913,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 1227,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 322,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 600,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 610,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 611,
+            "truth": 856
+          },
+          {
+            "count": 3,
+            "prediction": 613,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 617,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 1800,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 4511,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 5417,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 903
+          },
+          {
+            "count": 1,
+            "prediction": 7,
+            "truth": 903
+          },
+          {
+            "count": 2,
+            "prediction": 903,
+            "truth": 903
+          },
+          {
+            "count": 3,
+            "prediction": 908,
+            "truth": 908
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 933
+          },
+          {
+            "count": 1,
+            "prediction": 52,
+            "truth": 933
+          },
+          {
+            "count": 1,
+            "prediction": 919,
+            "truth": 933
+          },
+          {
+            "count": 3,
+            "prediction": 919,
+            "truth": 959
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 1203
+          },
+          {
+            "count": 2,
+            "prediction": 1203,
+            "truth": 1203
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 1208
+          },
+          {
+            "count": 1,
+            "prediction": 1208,
+            "truth": 1208
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 1231
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 1233
+          },
+          {
+            "count": 3,
+            "prediction": 26,
+            "truth": 1233
+          },
+          {
+            "count": 2,
+            "prediction": 326,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 352,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 4219,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 1250
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 1501
+          },
+          {
+            "count": 6,
+            "prediction": 345,
+            "truth": 1505
+          },
+          {
+            "count": 2,
+            "prediction": 7,
+            "truth": 1507
+          },
+          {
+            "count": 1,
+            "prediction": 307,
+            "truth": 1507
+          },
+          {
+            "count": 1,
+            "prediction": 322,
+            "truth": 1507
+          },
+          {
+            "count": 2,
+            "prediction": 908,
+            "truth": 1514
+          },
+          {
+            "count": 1,
+            "prediction": 27,
+            "truth": 1527
+          },
+          {
+            "count": 1,
+            "prediction": 1827,
+            "truth": 1527
+          },
+          {
+            "count": 2,
+            "prediction": 7827,
+            "truth": 1527
+          },
+          {
+            "count": 2,
+            "prediction": 44,
+            "truth": 1550
+          },
+          {
+            "count": 2,
+            "prediction": 344,
+            "truth": 1550
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 125,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 323,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 1501,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 305,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 322,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 345,
+            "truth": 1569
+          },
+          {
+            "count": 4,
+            "prediction": 355,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 425,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 450,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 10819,
+            "truth": 1577
+          },
+          {
+            "count": 2,
+            "prediction": 333,
+            "truth": 1686
+          },
+          {
+            "count": 1,
+            "prediction": 1800,
+            "truth": 1800
+          },
+          {
+            "count": 1,
+            "prediction": 1805,
+            "truth": 1800
+          },
+          {
+            "count": 1,
+            "prediction": 305,
+            "truth": 1846
+          },
+          {
+            "count": 2,
+            "prediction": 329,
+            "truth": 1846
+          },
+          {
+            "count": 7,
+            "prediction": 1824,
+            "truth": 1846
+          },
+          {
+            "count": 1,
+            "prediction": 2424,
+            "truth": 1846
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 1850
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 2400
+          },
+          {
+            "count": 2,
+            "prediction": 44,
+            "truth": 2727
+          },
+          {
+            "count": 4,
+            "prediction": 344,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 2444,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 1545,
+            "truth": 3045
+          },
+          {
+            "count": 12,
+            "prediction": 3045,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 24,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 3047
+          },
+          {
+            "count": 2,
+            "prediction": 1501,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 1516,
+            "truth": 3047
+          },
+          {
+            "count": 7,
+            "prediction": 1545,
+            "truth": 3047
+          },
+          {
+            "count": 2,
+            "prediction": 2701,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2731,
+            "truth": 3047
+          },
+          {
+            "count": 3,
+            "prediction": 2745,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2801,
+            "truth": 3047
+          },
+          {
+            "count": 6,
+            "prediction": 3016,
+            "truth": 3047
+          },
+          {
+            "count": 2,
+            "prediction": 3045,
+            "truth": 3047
+          },
+          {
+            "count": 2,
+            "prediction": 7501,
+            "truth": 3047
+          },
+          {
+            "count": 5,
+            "prediction": 7545,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 3677
+          },
+          {
+            "count": 1,
+            "prediction": 61,
+            "truth": 3715
+          },
+          {
+            "count": 1,
+            "prediction": 352,
+            "truth": 3977
+          },
+          {
+            "count": 1,
+            "prediction": 1252,
+            "truth": 4211
+          },
+          {
+            "count": 1,
+            "prediction": 12352,
+            "truth": 4211
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 10859
+          },
+          {
+            "count": 4,
+            "prediction": 1219,
+            "truth": 10859
+          },
+          {
+            "count": 2,
+            "prediction": 333,
+            "truth": 15650
+          }
+        ],
+        "gt_classes": 65,
+        "macro_f1": 0.16905850412481713,
+        "macro_precision": 0.19061342166605325,
+        "macro_recall": 0.1781002331002331,
+        "per_class": [
+          {
+            "class": 1,
+            "f1": 0.13333333333333333,
+            "precision": 0.09090909090909091,
+            "predicted": 11,
+            "recall": 0.25,
+            "support": 4
+          },
+          {
+            "class": 2,
+            "f1": 0.6666666666666666,
+            "precision": 0.5714285714285714,
+            "predicted": 7,
+            "recall": 0.8,
+            "support": 5
+          },
+          {
+            "class": 4,
+            "f1": 0.25,
+            "precision": 0.25,
+            "predicted": 4,
+            "recall": 0.25,
+            "support": 4
+          },
+          {
+            "class": 7,
+            "f1": 0.3333333333333333,
+            "precision": 0.25,
+            "predicted": 4,
+            "recall": 0.5,
+            "support": 2
+          },
+          {
+            "class": 9,
+            "f1": 0.5,
+            "precision": 1.0,
+            "predicted": 1,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 13,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 29,
+            "f1": 0.6666666666666666,
+            "precision": 1.0,
+            "predicted": 1,
+            "recall": 0.5,
+            "support": 2
+          },
+          {
+            "class": 31,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 33,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 37,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 38,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 45,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 6,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 50,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 77,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 102,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 301,
+            "f1": 0.33333333333333326,
+            "precision": 0.42857142857142855,
+            "predicted": 7,
+            "recall": 0.2727272727272727,
+            "support": 11
+          },
+          {
+            "class": 302,
+            "f1": 0.5,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 304,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 305,
+            "f1": 0.4615384615384615,
+            "precision": 0.42857142857142855,
+            "predicted": 7,
+            "recall": 0.5,
+            "support": 6
+          },
+          {
+            "class": 313,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 327,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 9
+          },
+          {
+            "class": 329,
+            "f1": 0.28571428571428575,
+            "precision": 0.25,
+            "predicted": 4,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 340,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 345,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 11,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 377,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 6
+          },
+          {
+            "class": 556,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 601,
+            "f1": 0.5454545454545454,
+            "precision": 0.5454545454545454,
+            "predicted": 11,
+            "recall": 0.5454545454545454,
+            "support": 11
+          },
+          {
+            "class": 604,
+            "f1": 0.7692307692307692,
+            "precision": 0.7142857142857143,
+            "predicted": 7,
+            "recall": 0.8333333333333334,
+            "support": 6
+          },
+          {
+            "class": 611,
+            "f1": 0.28571428571428575,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 0.2,
+            "support": 5
+          },
+          {
+            "class": 613,
+            "f1": 0.8484848484848484,
+            "precision": 0.7368421052631579,
+            "predicted": 19,
+            "recall": 1.0,
+            "support": 14
+          },
+          {
+            "class": 640,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 38
+          },
+          {
+            "class": 856,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 903,
+            "f1": 0.5714285714285715,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 908,
+            "f1": 0.7499999999999999,
+            "precision": 0.6,
+            "predicted": 5,
+            "recall": 1.0,
+            "support": 3
+          },
+          {
+            "class": 933,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 959,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 1203,
+            "f1": 0.5714285714285715,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 1208,
+            "f1": 0.4,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 1231,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1233,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 9
+          },
+          {
+            "class": 1250,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1501,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 3,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1505,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 6
+          },
+          {
+            "class": 1507,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1514,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1527,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1550,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1559,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 1569,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 1577,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1686,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1800,
+            "f1": 0.4,
+            "precision": 0.3333333333333333,
+            "predicted": 3,
+            "recall": 0.5,
+            "support": 2
+          },
+          {
+            "class": 1846,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 1850,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 2400,
+            "f1": 0.6666666666666666,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 1.0,
+            "support": 1
+          },
+          {
+            "class": 2727,
+            "f1": 0.2222222222222222,
+            "precision": 1.0,
+            "predicted": 1,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": 3045,
+            "f1": 0.8275862068965518,
+            "precision": 0.8571428571428571,
+            "predicted": 14,
+            "recall": 0.8,
+            "support": 15
+          },
+          {
+            "class": 3047,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 36
+          },
+          {
+            "class": 3677,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 3715,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 3977,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 4211,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 10859,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 15650,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          }
+        ],
+        "predictions_outside_gt_classes": 197,
+        "weighted_f1": 0.18807526513479011
+      },
+      "confidence": {
+        "brier": 0.1639356064232023,
+        "correctness_auroc": 0.8527185501066099,
+        "correctness_average_precision": 0.5945817872380973,
+        "ece_10": 0.22170480791279165,
+        "negative_incorrect": 280,
+        "positive_correct": 67
+      },
+      "mean_video_internal_map": 0.1831145,
+      "noun": {
+        "accuracy": 0.27953890489913547,
+        "confusion": [
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 0
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 0
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 1
+          },
+          {
+            "count": 16,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 2,
+            "prediction": 4,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 14,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 2
+          },
+          {
+            "count": 7,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 90,
+            "truth": 2
+          },
+          {
+            "count": 7,
+            "prediction": 3,
+            "truth": 3
+          },
+          {
+            "count": 1,
+            "prediction": 7,
+            "truth": 3
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 7,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 13,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 3,
+            "prediction": 5,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 31,
+            "truth": 5
+          },
+          {
+            "count": 6,
+            "prediction": 45,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 116,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 7
+          },
+          {
+            "count": 4,
+            "prediction": 7,
+            "truth": 7
+          },
+          {
+            "count": 1,
+            "prediction": 22,
+            "truth": 7
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 8
+          },
+          {
+            "count": 4,
+            "prediction": 8,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 9
+          },
+          {
+            "count": 4,
+            "prediction": 11,
+            "truth": 11
+          },
+          {
+            "count": 2,
+            "prediction": 52,
+            "truth": 11
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 11
+          },
+          {
+            "count": 3,
+            "prediction": 10,
+            "truth": 13
+          },
+          {
+            "count": 15,
+            "prediction": 13,
+            "truth": 13
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 13
+          },
+          {
+            "count": 2,
+            "prediction": 8,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 4,
+            "truth": 27
+          },
+          {
+            "count": 5,
+            "prediction": 27,
+            "truth": 27
+          },
+          {
+            "count": 1,
+            "prediction": 40,
+            "truth": 27
+          },
+          {
+            "count": 7,
+            "prediction": 44,
+            "truth": 27
+          },
+          {
+            "count": 3,
+            "prediction": 45,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 47,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 5,
+            "truth": 29
+          },
+          {
+            "count": 3,
+            "prediction": 29,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 145,
+            "truth": 31
+          },
+          {
+            "count": 11,
+            "prediction": 19,
+            "truth": 33
+          },
+          {
+            "count": 5,
+            "prediction": 26,
+            "truth": 33
+          },
+          {
+            "count": 2,
+            "prediction": 52,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 37
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 38
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 40
+          },
+          {
+            "count": 2,
+            "prediction": 9,
+            "truth": 40
+          },
+          {
+            "count": 28,
+            "prediction": 10,
+            "truth": 40
+          },
+          {
+            "count": 4,
+            "prediction": 13,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 27,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 40
+          },
+          {
+            "count": 3,
+            "prediction": 50,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 45
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 45
+          },
+          {
+            "count": 18,
+            "prediction": 45,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 46
+          },
+          {
+            "count": 8,
+            "prediction": 24,
+            "truth": 46
+          },
+          {
+            "count": 2,
+            "prediction": 29,
+            "truth": 46
+          },
+          {
+            "count": 8,
+            "prediction": 1,
+            "truth": 47
+          },
+          {
+            "count": 7,
+            "prediction": 16,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 24,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 47
+          },
+          {
+            "count": 18,
+            "prediction": 45,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 101,
+            "truth": 47
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 50
+          },
+          {
+            "count": 2,
+            "prediction": 33,
+            "truth": 50
+          },
+          {
+            "count": 4,
+            "prediction": 44,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 66,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 90,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 59
+          },
+          {
+            "count": 9,
+            "prediction": 19,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 23,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 125,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 69
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 22,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 69
+          },
+          {
+            "count": 4,
+            "prediction": 55,
+            "truth": 69
+          },
+          {
+            "count": 1,
+            "prediction": 125,
+            "truth": 69
+          },
+          {
+            "count": 1,
+            "prediction": 150,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 77
+          },
+          {
+            "count": 4,
+            "prediction": 19,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 23,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 52,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 115,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 195,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 102
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 61,
+            "truth": 115
+          },
+          {
+            "count": 2,
+            "prediction": 33,
+            "truth": 186
+          },
+          {
+            "count": 3,
+            "prediction": 0,
+            "truth": 256
+          },
+          {
+            "count": 2,
+            "prediction": 10,
+            "truth": 256
+          },
+          {
+            "count": 2,
+            "prediction": 11,
+            "truth": 256
+          },
+          {
+            "count": 3,
+            "prediction": 13,
+            "truth": 256
+          },
+          {
+            "count": 3,
+            "prediction": 17,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 22,
+            "truth": 256
+          }
+        ],
+        "gt_classes": 30,
+        "macro_f1": 0.2663669127312538,
+        "macro_precision": 0.26807436927002143,
+        "macro_recall": 0.28958342918487845,
+        "per_class": [
+          {
+            "class": 0,
+            "f1": 0.4444444444444444,
+            "precision": 0.3333333333333333,
+            "predicted": 6,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 1,
+            "f1": 0.5079365079365079,
+            "precision": 0.4444444444444444,
+            "predicted": 36,
+            "recall": 0.5925925925925926,
+            "support": 27
+          },
+          {
+            "class": 2,
+            "f1": 0.7000000000000001,
+            "precision": 0.6363636363636364,
+            "predicted": 11,
+            "recall": 0.7777777777777778,
+            "support": 9
+          },
+          {
+            "class": 3,
+            "f1": 0.7777777777777777,
+            "precision": 0.7,
+            "predicted": 10,
+            "recall": 0.875,
+            "support": 8
+          },
+          {
+            "class": 4,
+            "f1": 0.5833333333333334,
+            "precision": 0.5833333333333334,
+            "predicted": 12,
+            "recall": 0.5833333333333334,
+            "support": 12
+          },
+          {
+            "class": 5,
+            "f1": 0.3,
+            "precision": 0.375,
+            "predicted": 8,
+            "recall": 0.25,
+            "support": 12
+          },
+          {
+            "class": 7,
+            "f1": 0.7272727272727272,
+            "precision": 0.8,
+            "predicted": 5,
+            "recall": 0.6666666666666666,
+            "support": 6
+          },
+          {
+            "class": 8,
+            "f1": 0.6153846153846153,
+            "precision": 0.5714285714285714,
+            "predicted": 7,
+            "recall": 0.6666666666666666,
+            "support": 6
+          },
+          {
+            "class": 9,
+            "f1": 0.5714285714285715,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 11,
+            "f1": 0.6153846153846153,
+            "precision": 0.6666666666666666,
+            "predicted": 6,
+            "recall": 0.5714285714285714,
+            "support": 7
+          },
+          {
+            "class": 13,
+            "f1": 0.6976744186046512,
+            "precision": 0.6521739130434783,
+            "predicted": 23,
+            "recall": 0.75,
+            "support": 20
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 5,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 27,
+            "f1": 0.37037037037037035,
+            "precision": 0.8333333333333334,
+            "predicted": 6,
+            "recall": 0.23809523809523808,
+            "support": 21
+          },
+          {
+            "class": 29,
+            "f1": 0.6,
+            "precision": 0.6,
+            "predicted": 5,
+            "recall": 0.6,
+            "support": 5
+          },
+          {
+            "class": 31,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 33,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 18
+          },
+          {
+            "class": 37,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 38,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 40,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 42
+          },
+          {
+            "class": 45,
+            "f1": 0.48,
+            "precision": 0.34615384615384615,
+            "predicted": 52,
+            "recall": 0.782608695652174,
+            "support": 23
+          },
+          {
+            "class": 46,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 47,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 36
+          },
+          {
+            "class": 50,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 3,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 59,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 13
+          },
+          {
+            "class": 69,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 77,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 102,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 115,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 186,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 256,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 14
+          }
+        ],
+        "predictions_outside_gt_classes": 136,
+        "weighted_f1": 0.2536571455263232
+      },
+      "selective_prediction": [
+        {
+          "accuracy": 0.5402298850574713,
+          "retained": 87,
+          "target_coverage": 0.25
+        },
+        {
+          "accuracy": 0.3563218390804598,
+          "retained": 174,
+          "target_coverage": 0.5
+        },
+        {
+          "accuracy": 0.24904214559386972,
+          "retained": 261,
+          "target_coverage": 0.75
+        },
+        {
+          "accuracy": 0.1930835734870317,
+          "retained": 347,
+          "target_coverage": 1.0
+        }
+      ],
+      "verb": {
+        "accuracy": 0.48703170028818443,
+        "confusion": [
+          {
+            "count": 32,
+            "prediction": 0,
+            "truth": 0
+          },
+          {
+            "count": 5,
+            "prediction": 1,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 2,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 0
+          },
+          {
+            "count": 3,
+            "prediction": 4,
+            "truth": 0
+          },
+          {
+            "count": 16,
+            "prediction": 0,
+            "truth": 1
+          },
+          {
+            "count": 21,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 2,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 5,
+            "truth": 1
+          },
+          {
+            "count": 2,
+            "prediction": 6,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 9,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 12,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 0,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 2
+          },
+          {
+            "count": 72,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 14,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 18,
+            "truth": 2
+          },
+          {
+            "count": 5,
+            "prediction": 0,
+            "truth": 3
+          },
+          {
+            "count": 9,
+            "prediction": 3,
+            "truth": 3
+          },
+          {
+            "count": 10,
+            "prediction": 0,
+            "truth": 4
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 3,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 8,
+            "prediction": 0,
+            "truth": 5
+          },
+          {
+            "count": 26,
+            "prediction": 1,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 26,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 36,
+            "truth": 5
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 6
+          },
+          {
+            "count": 9,
+            "prediction": 6,
+            "truth": 6
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 6
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 9
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 3,
+            "prediction": 0,
+            "truth": 10
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 10
+          },
+          {
+            "count": 11,
+            "prediction": 5,
+            "truth": 10
+          },
+          {
+            "count": 7,
+            "prediction": 9,
+            "truth": 10
+          },
+          {
+            "count": 20,
+            "prediction": 10,
+            "truth": 10
+          },
+          {
+            "count": 7,
+            "prediction": 25,
+            "truth": 10
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 12
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 13
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 41,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 36
+          },
+          {
+            "count": 4,
+            "prediction": 4,
+            "truth": 36
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 52
+          }
+        ],
+        "gt_classes": 15,
+        "macro_f1": 0.28513677111903196,
+        "macro_precision": 0.3003013000071823,
+        "macro_recall": 0.32841669474436413,
+        "per_class": [
+          {
+            "class": 0,
+            "f1": 0.5,
+            "precision": 0.38095238095238093,
+            "predicted": 84,
+            "recall": 0.7272727272727273,
+            "support": 44
+          },
+          {
+            "class": 1,
+            "f1": 0.32558139534883723,
+            "precision": 0.2916666666666667,
+            "predicted": 72,
+            "recall": 0.3684210526315789,
+            "support": 57
+          },
+          {
+            "class": 2,
+            "f1": 0.878048780487805,
+            "precision": 0.9230769230769231,
+            "predicted": 78,
+            "recall": 0.8372093023255814,
+            "support": 86
+          },
+          {
+            "class": 3,
+            "f1": 0.6206896551724138,
+            "precision": 0.6,
+            "predicted": 15,
+            "recall": 0.6428571428571429,
+            "support": 14
+          },
+          {
+            "class": 4,
+            "f1": 0.1935483870967742,
+            "precision": 0.23076923076923078,
+            "predicted": 13,
+            "recall": 0.16666666666666666,
+            "support": 18
+          },
+          {
+            "class": 5,
+            "f1": 0.033898305084745756,
+            "precision": 0.058823529411764705,
+            "predicted": 17,
+            "recall": 0.023809523809523808,
+            "support": 42
+          },
+          {
+            "class": 6,
+            "f1": 0.6666666666666666,
+            "precision": 0.6923076923076923,
+            "predicted": 13,
+            "recall": 0.6428571428571429,
+            "support": 14
+          },
+          {
+            "class": 8,
+            "f1": 0.4,
+            "precision": 0.25,
+            "predicted": 4,
+            "recall": 1.0,
+            "support": 1
+          },
+          {
+            "class": 9,
+            "f1": 0.09523809523809525,
+            "precision": 0.07692307692307693,
+            "predicted": 13,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": 10,
+            "f1": 0.5633802816901409,
+            "precision": 1.0,
+            "predicted": 20,
+            "recall": 0.39215686274509803,
+            "support": 51
+          },
+          {
+            "class": 12,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 13,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 3,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 36,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 52,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          }
+        ],
+        "predictions_outside_gt_classes": 12,
+        "weighted_f1": 0.4867297466051449
+      }
+    },
+    "factorized": {
+      "action": {
+        "accuracy": 0.2219020172910663,
+        "confusion": [
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 2,
+            "prediction": 601,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 1208,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 302,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 613,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 7,
+            "truth": 7
+          },
+          {
+            "count": 2,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 13
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 14
+          },
+          {
+            "count": 2,
+            "prediction": 29,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 445,
+            "truth": 31
+          },
+          {
+            "count": 5,
+            "prediction": 19,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 1203,
+            "truth": 37
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 66,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 919,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 990,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 77
+          },
+          {
+            "count": 2,
+            "prediction": 10,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 1215,
+            "truth": 102
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 301
+          },
+          {
+            "count": 5,
+            "prediction": 301,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 310,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 302
+          },
+          {
+            "count": 2,
+            "prediction": 302,
+            "truth": 302
+          },
+          {
+            "count": 1,
+            "prediction": 1890,
+            "truth": 302
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 304
+          },
+          {
+            "count": 1,
+            "prediction": 604,
+            "truth": 304
+          },
+          {
+            "count": 3,
+            "prediction": 305,
+            "truth": 305
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 305
+          },
+          {
+            "count": 1,
+            "prediction": 2731,
+            "truth": 305
+          },
+          {
+            "count": 1,
+            "prediction": 2816,
+            "truth": 305
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 313
+          },
+          {
+            "count": 3,
+            "prediction": 310,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 302,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 306,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 338,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 2738,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 2745,
+            "truth": 327
+          },
+          {
+            "count": 2,
+            "prediction": 305,
+            "truth": 329
+          },
+          {
+            "count": 1,
+            "prediction": 329,
+            "truth": 329
+          },
+          {
+            "count": 1,
+            "prediction": 303,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 610,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 903,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 1231,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 345
+          },
+          {
+            "count": 4,
+            "prediction": 1545,
+            "truth": 345
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 415,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 3619,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 556
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 556
+          },
+          {
+            "count": 6,
+            "prediction": 601,
+            "truth": 601
+          },
+          {
+            "count": 5,
+            "prediction": 614,
+            "truth": 601
+          },
+          {
+            "count": 6,
+            "prediction": 604,
+            "truth": 604
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 611
+          },
+          {
+            "count": 1,
+            "prediction": 611,
+            "truth": 611
+          },
+          {
+            "count": 3,
+            "prediction": 4211,
+            "truth": 611
+          },
+          {
+            "count": 14,
+            "prediction": 613,
+            "truth": 613
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 640
+          },
+          {
+            "count": 2,
+            "prediction": 13,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 310,
+            "truth": 640
+          },
+          {
+            "count": 3,
+            "prediction": 609,
+            "truth": 640
+          },
+          {
+            "count": 26,
+            "prediction": 610,
+            "truth": 640
+          },
+          {
+            "count": 2,
+            "prediction": 613,
+            "truth": 640
+          },
+          {
+            "count": 2,
+            "prediction": 650,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 322,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 609,
+            "truth": 856
+          },
+          {
+            "count": 4,
+            "prediction": 613,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 617,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 1800,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 4511,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 5417,
+            "truth": 856
+          },
+          {
+            "count": 4,
+            "prediction": 903,
+            "truth": 903
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 908
+          },
+          {
+            "count": 2,
+            "prediction": 908,
+            "truth": 908
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 933
+          },
+          {
+            "count": 1,
+            "prediction": 52,
+            "truth": 933
+          },
+          {
+            "count": 2,
+            "prediction": 919,
+            "truth": 933
+          },
+          {
+            "count": 3,
+            "prediction": 919,
+            "truth": 959
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 1203
+          },
+          {
+            "count": 3,
+            "prediction": 1203,
+            "truth": 1203
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 1208
+          },
+          {
+            "count": 1,
+            "prediction": 903,
+            "truth": 1208
+          },
+          {
+            "count": 1,
+            "prediction": 1208,
+            "truth": 1208
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 1231
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 1233
+          },
+          {
+            "count": 4,
+            "prediction": 26,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 326,
+            "truth": 1233
+          },
+          {
+            "count": 2,
+            "prediction": 4219,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 1250
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 1501
+          },
+          {
+            "count": 6,
+            "prediction": 345,
+            "truth": 1505
+          },
+          {
+            "count": 2,
+            "prediction": 7,
+            "truth": 1507
+          },
+          {
+            "count": 1,
+            "prediction": 302,
+            "truth": 1507
+          },
+          {
+            "count": 1,
+            "prediction": 307,
+            "truth": 1507
+          },
+          {
+            "count": 2,
+            "prediction": 908,
+            "truth": 1514
+          },
+          {
+            "count": 1,
+            "prediction": 27,
+            "truth": 1527
+          },
+          {
+            "count": 3,
+            "prediction": 2727,
+            "truth": 1527
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 1550
+          },
+          {
+            "count": 3,
+            "prediction": 344,
+            "truth": 1550
+          },
+          {
+            "count": 4,
+            "prediction": 319,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 1501,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 55,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 322,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 345,
+            "truth": 1569
+          },
+          {
+            "count": 4,
+            "prediction": 355,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 450,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 2722,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 1577
+          },
+          {
+            "count": 1,
+            "prediction": 10819,
+            "truth": 1577
+          },
+          {
+            "count": 2,
+            "prediction": 333,
+            "truth": 1686
+          },
+          {
+            "count": 2,
+            "prediction": 1800,
+            "truth": 1800
+          },
+          {
+            "count": 1,
+            "prediction": 305,
+            "truth": 1846
+          },
+          {
+            "count": 2,
+            "prediction": 329,
+            "truth": 1846
+          },
+          {
+            "count": 7,
+            "prediction": 1824,
+            "truth": 1846
+          },
+          {
+            "count": 1,
+            "prediction": 2424,
+            "truth": 1846
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 1850
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 2400
+          },
+          {
+            "count": 2,
+            "prediction": 44,
+            "truth": 2727
+          },
+          {
+            "count": 4,
+            "prediction": 344,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 903,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 3045
+          },
+          {
+            "count": 13,
+            "prediction": 3045,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 28,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 3047
+          },
+          {
+            "count": 3,
+            "prediction": 1501,
+            "truth": 3047
+          },
+          {
+            "count": 3,
+            "prediction": 1516,
+            "truth": 3047
+          },
+          {
+            "count": 6,
+            "prediction": 1545,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2424,
+            "truth": 3047
+          },
+          {
+            "count": 2,
+            "prediction": 2716,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2731,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2734,
+            "truth": 3047
+          },
+          {
+            "count": 4,
+            "prediction": 2745,
+            "truth": 3047
+          },
+          {
+            "count": 4,
+            "prediction": 3016,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 3045,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 7501,
+            "truth": 3047
+          },
+          {
+            "count": 6,
+            "prediction": 7545,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 3677
+          },
+          {
+            "count": 1,
+            "prediction": 61,
+            "truth": 3715
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 3977
+          },
+          {
+            "count": 1,
+            "prediction": 1252,
+            "truth": 4211
+          },
+          {
+            "count": 1,
+            "prediction": 12352,
+            "truth": 4211
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 10859
+          },
+          {
+            "count": 4,
+            "prediction": 1219,
+            "truth": 10859
+          },
+          {
+            "count": 2,
+            "prediction": 333,
+            "truth": 15650
+          }
+        ],
+        "gt_classes": 65,
+        "macro_f1": 0.19427911316505483,
+        "macro_precision": 0.191996891996892,
+        "macro_recall": 0.21910256410256412,
+        "per_class": [
+          {
+            "class": 1,
+            "f1": 0.13333333333333333,
+            "precision": 0.09090909090909091,
+            "predicted": 11,
+            "recall": 0.25,
+            "support": 4
+          },
+          {
+            "class": 2,
+            "f1": 0.7272727272727272,
+            "precision": 0.6666666666666666,
+            "predicted": 6,
+            "recall": 0.8,
+            "support": 5
+          },
+          {
+            "class": 4,
+            "f1": 0.25,
+            "precision": 0.25,
+            "predicted": 4,
+            "recall": 0.25,
+            "support": 4
+          },
+          {
+            "class": 7,
+            "f1": 0.6666666666666666,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 1.0,
+            "support": 2
+          },
+          {
+            "class": 9,
+            "f1": 0.6666666666666666,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 13,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 29,
+            "f1": 1.0,
+            "precision": 1.0,
+            "predicted": 2,
+            "recall": 1.0,
+            "support": 2
+          },
+          {
+            "class": 31,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 33,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 37,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 38,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 45,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 50,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 77,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 102,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 301,
+            "f1": 0.5,
+            "precision": 0.5555555555555556,
+            "predicted": 9,
+            "recall": 0.45454545454545453,
+            "support": 11
+          },
+          {
+            "class": 302,
+            "f1": 0.4444444444444445,
+            "precision": 0.4,
+            "predicted": 5,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 304,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 305,
+            "f1": 0.5,
+            "precision": 0.5,
+            "predicted": 6,
+            "recall": 0.5,
+            "support": 6
+          },
+          {
+            "class": 313,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 327,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 9
+          },
+          {
+            "class": 329,
+            "f1": 0.3333333333333333,
+            "precision": 0.3333333333333333,
+            "predicted": 3,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 340,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 345,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 10,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 377,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 6
+          },
+          {
+            "class": 556,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 601,
+            "f1": 0.5714285714285713,
+            "precision": 0.6,
+            "predicted": 10,
+            "recall": 0.5454545454545454,
+            "support": 11
+          },
+          {
+            "class": 604,
+            "f1": 0.923076923076923,
+            "precision": 0.8571428571428571,
+            "predicted": 7,
+            "recall": 1.0,
+            "support": 6
+          },
+          {
+            "class": 611,
+            "f1": 0.33333333333333337,
+            "precision": 1.0,
+            "predicted": 1,
+            "recall": 0.2,
+            "support": 5
+          },
+          {
+            "class": 613,
+            "f1": 0.8,
+            "precision": 0.6666666666666666,
+            "predicted": 21,
+            "recall": 1.0,
+            "support": 14
+          },
+          {
+            "class": 640,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 38
+          },
+          {
+            "class": 856,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 903,
+            "f1": 0.7272727272727273,
+            "precision": 0.5714285714285714,
+            "predicted": 7,
+            "recall": 1.0,
+            "support": 4
+          },
+          {
+            "class": 908,
+            "f1": 0.5714285714285715,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 933,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 959,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 1203,
+            "f1": 0.75,
+            "precision": 0.75,
+            "predicted": 4,
+            "recall": 0.75,
+            "support": 4
+          },
+          {
+            "class": 1208,
+            "f1": 0.4,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 1231,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1233,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 9
+          },
+          {
+            "class": 1250,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1501,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1505,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 6
+          },
+          {
+            "class": 1507,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1514,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1527,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1550,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1559,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 1569,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 1577,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1686,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1800,
+            "f1": 0.8,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 1.0,
+            "support": 2
+          },
+          {
+            "class": 1846,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 1850,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 2400,
+            "f1": 0.5,
+            "precision": 0.3333333333333333,
+            "predicted": 3,
+            "recall": 1.0,
+            "support": 1
+          },
+          {
+            "class": 2727,
+            "f1": 0.13333333333333333,
+            "precision": 0.14285714285714285,
+            "predicted": 7,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": 3045,
+            "f1": 0.896551724137931,
+            "precision": 0.9285714285714286,
+            "predicted": 14,
+            "recall": 0.8666666666666667,
+            "support": 15
+          },
+          {
+            "class": 3047,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 36
+          },
+          {
+            "class": 3677,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 3715,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 3977,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 4211,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 3,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 10859,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 15650,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          }
+        ],
+        "predictions_outside_gt_classes": 186,
+        "weighted_f1": 0.20723334214340872
+      },
+      "confidence": {
+        "brier": 0.18797550011157294,
+        "correctness_auroc": 0.8004329004329005,
+        "correctness_average_precision": 0.5799035296211785,
+        "ece_10": 0.21872167121927538,
+        "negative_incorrect": 270,
+        "positive_correct": 77
+      },
+      "mean_video_internal_map": 0.1960895,
+      "noun": {
+        "accuracy": 0.2968299711815562,
+        "confusion": [
+          {
+            "count": 3,
+            "prediction": 0,
+            "truth": 0
+          },
+          {
+            "count": 19,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 14,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 2
+          },
+          {
+            "count": 7,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 90,
+            "truth": 2
+          },
+          {
+            "count": 8,
+            "prediction": 3,
+            "truth": 3
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 8,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 13,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 3,
+            "prediction": 5,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 27,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 5
+          },
+          {
+            "count": 6,
+            "prediction": 45,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 116,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 7
+          },
+          {
+            "count": 5,
+            "prediction": 7,
+            "truth": 7
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 8
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 8
+          },
+          {
+            "count": 3,
+            "prediction": 8,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 11
+          },
+          {
+            "count": 4,
+            "prediction": 11,
+            "truth": 11
+          },
+          {
+            "count": 2,
+            "prediction": 52,
+            "truth": 11
+          },
+          {
+            "count": 4,
+            "prediction": 10,
+            "truth": 13
+          },
+          {
+            "count": 14,
+            "prediction": 13,
+            "truth": 13
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 13
+          },
+          {
+            "count": 2,
+            "prediction": 8,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 27
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 27
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 27
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 27
+          },
+          {
+            "count": 6,
+            "prediction": 27,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 38,
+            "truth": 27
+          },
+          {
+            "count": 6,
+            "prediction": 44,
+            "truth": 27
+          },
+          {
+            "count": 3,
+            "prediction": 45,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 5,
+            "truth": 29
+          },
+          {
+            "count": 3,
+            "prediction": 29,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 145,
+            "truth": 31
+          },
+          {
+            "count": 12,
+            "prediction": 19,
+            "truth": 33
+          },
+          {
+            "count": 5,
+            "prediction": 26,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 52,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 37
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 38
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 40
+          },
+          {
+            "count": 3,
+            "prediction": 9,
+            "truth": 40
+          },
+          {
+            "count": 29,
+            "prediction": 10,
+            "truth": 40
+          },
+          {
+            "count": 4,
+            "prediction": 13,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 27,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 40
+          },
+          {
+            "count": 2,
+            "prediction": 50,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 45
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 45
+          },
+          {
+            "count": 18,
+            "prediction": 45,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 46
+          },
+          {
+            "count": 8,
+            "prediction": 24,
+            "truth": 46
+          },
+          {
+            "count": 2,
+            "prediction": 29,
+            "truth": 46
+          },
+          {
+            "count": 5,
+            "prediction": 1,
+            "truth": 47
+          },
+          {
+            "count": 9,
+            "prediction": 16,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 24,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 28,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 34,
+            "truth": 47
+          },
+          {
+            "count": 18,
+            "prediction": 45,
+            "truth": 47
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 50
+          },
+          {
+            "count": 2,
+            "prediction": 33,
+            "truth": 50
+          },
+          {
+            "count": 4,
+            "prediction": 44,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 66,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 90,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 59
+          },
+          {
+            "count": 12,
+            "prediction": 19,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 69
+          },
+          {
+            "count": 3,
+            "prediction": 22,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 69
+          },
+          {
+            "count": 5,
+            "prediction": 55,
+            "truth": 69
+          },
+          {
+            "count": 1,
+            "prediction": 150,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 77
+          },
+          {
+            "count": 6,
+            "prediction": 19,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 115,
+            "truth": 77
+          },
+          {
+            "count": 2,
+            "prediction": 10,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 61,
+            "truth": 115
+          },
+          {
+            "count": 2,
+            "prediction": 33,
+            "truth": 186
+          },
+          {
+            "count": 3,
+            "prediction": 0,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 256
+          },
+          {
+            "count": 4,
+            "prediction": 13,
+            "truth": 256
+          },
+          {
+            "count": 3,
+            "prediction": 17,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 22,
+            "truth": 256
+          }
+        ],
+        "gt_classes": 30,
+        "macro_f1": 0.27866305267485764,
+        "macro_precision": 0.27667672217361655,
+        "macro_recall": 0.31126332336477264,
+        "per_class": [
+          {
+            "class": 0,
+            "f1": 0.6666666666666666,
+            "precision": 0.5,
+            "predicted": 6,
+            "recall": 1.0,
+            "support": 3
+          },
+          {
+            "class": 1,
+            "f1": 0.6129032258064516,
+            "precision": 0.5428571428571428,
+            "predicted": 35,
+            "recall": 0.7037037037037037,
+            "support": 27
+          },
+          {
+            "class": 2,
+            "f1": 0.7000000000000001,
+            "precision": 0.6363636363636364,
+            "predicted": 11,
+            "recall": 0.7777777777777778,
+            "support": 9
+          },
+          {
+            "class": 3,
+            "f1": 0.761904761904762,
+            "precision": 0.6153846153846154,
+            "predicted": 13,
+            "recall": 1.0,
+            "support": 8
+          },
+          {
+            "class": 4,
+            "f1": 0.6956521739130435,
+            "precision": 0.7272727272727273,
+            "predicted": 11,
+            "recall": 0.6666666666666666,
+            "support": 12
+          },
+          {
+            "class": 5,
+            "f1": 0.3333333333333333,
+            "precision": 0.5,
+            "predicted": 6,
+            "recall": 0.25,
+            "support": 12
+          },
+          {
+            "class": 7,
+            "f1": 0.9090909090909091,
+            "precision": 1.0,
+            "predicted": 5,
+            "recall": 0.8333333333333334,
+            "support": 6
+          },
+          {
+            "class": 8,
+            "f1": 0.5,
+            "precision": 0.5,
+            "predicted": 6,
+            "recall": 0.5,
+            "support": 6
+          },
+          {
+            "class": 9,
+            "f1": 0.4,
+            "precision": 0.2857142857142857,
+            "predicted": 7,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 11,
+            "f1": 0.6153846153846153,
+            "precision": 0.6666666666666666,
+            "predicted": 6,
+            "recall": 0.5714285714285714,
+            "support": 7
+          },
+          {
+            "class": 13,
+            "f1": 0.6511627906976744,
+            "precision": 0.6086956521739131,
+            "predicted": 23,
+            "recall": 0.7,
+            "support": 20
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 6,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 27,
+            "f1": 0.4137931034482759,
+            "precision": 0.75,
+            "predicted": 8,
+            "recall": 0.2857142857142857,
+            "support": 21
+          },
+          {
+            "class": 29,
+            "f1": 0.6,
+            "precision": 0.6,
+            "predicted": 5,
+            "recall": 0.6,
+            "support": 5
+          },
+          {
+            "class": 31,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 3,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 33,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 18
+          },
+          {
+            "class": 37,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 38,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 40,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 42
+          },
+          {
+            "class": 45,
+            "f1": 0.5,
+            "precision": 0.3673469387755102,
+            "predicted": 49,
+            "recall": 0.782608695652174,
+            "support": 23
+          },
+          {
+            "class": 46,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 47,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 36
+          },
+          {
+            "class": 50,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 59,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 13
+          },
+          {
+            "class": 69,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 77,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 102,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 115,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 186,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 256,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 14
+          }
+        ],
+        "predictions_outside_gt_classes": 138,
+        "weighted_f1": 0.2693561960448814
+      },
+      "selective_prediction": [
+        {
+          "accuracy": 0.5287356321839081,
+          "retained": 87,
+          "target_coverage": 0.25
+        },
+        {
+          "accuracy": 0.3563218390804598,
+          "retained": 174,
+          "target_coverage": 0.5
+        },
+        {
+          "accuracy": 0.2720306513409962,
+          "retained": 261,
+          "target_coverage": 0.75
+        },
+        {
+          "accuracy": 0.2219020172910663,
+          "retained": 347,
+          "target_coverage": 1.0
+        }
+      ],
+      "verb": {
+        "accuracy": 0.5014409221902018,
+        "confusion": [
+          {
+            "count": 34,
+            "prediction": 0,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 0
+          },
+          {
+            "count": 3,
+            "prediction": 2,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 0
+          },
+          {
+            "count": 3,
+            "prediction": 4,
+            "truth": 0
+          },
+          {
+            "count": 14,
+            "prediction": 0,
+            "truth": 1
+          },
+          {
+            "count": 24,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 2,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 5,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 1
+          },
+          {
+            "count": 6,
+            "prediction": 9,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 12,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 0,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 2
+          },
+          {
+            "count": 71,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 2
+          },
+          {
+            "count": 3,
+            "prediction": 14,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 18,
+            "truth": 2
+          },
+          {
+            "count": 3,
+            "prediction": 0,
+            "truth": 3
+          },
+          {
+            "count": 11,
+            "prediction": 3,
+            "truth": 3
+          },
+          {
+            "count": 9,
+            "prediction": 0,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 4
+          },
+          {
+            "count": 4,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 6,
+            "prediction": 0,
+            "truth": 5
+          },
+          {
+            "count": 28,
+            "prediction": 1,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 5
+          },
+          {
+            "count": 4,
+            "prediction": 9,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 36,
+            "truth": 5
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 6
+          },
+          {
+            "count": 9,
+            "prediction": 6,
+            "truth": 6
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 6
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 9
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 10
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 10
+          },
+          {
+            "count": 12,
+            "prediction": 5,
+            "truth": 10
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 10
+          },
+          {
+            "count": 8,
+            "prediction": 9,
+            "truth": 10
+          },
+          {
+            "count": 18,
+            "prediction": 10,
+            "truth": 10
+          },
+          {
+            "count": 7,
+            "prediction": 25,
+            "truth": 10
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 12
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 13
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 41,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 36
+          },
+          {
+            "count": 4,
+            "prediction": 4,
+            "truth": 36
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 52
+          }
+        ],
+        "gt_classes": 15,
+        "macro_f1": 0.2946442028934891,
+        "macro_precision": 0.3149648728335293,
+        "macro_recall": 0.344793710048588,
+        "per_class": [
+          {
+            "class": 0,
+            "f1": 0.5528455284552845,
+            "precision": 0.43037974683544306,
+            "predicted": 79,
+            "recall": 0.7727272727272727,
+            "support": 44
+          },
+          {
+            "class": 1,
+            "f1": 0.375,
+            "precision": 0.3380281690140845,
+            "predicted": 71,
+            "recall": 0.42105263157894735,
+            "support": 57
+          },
+          {
+            "class": 2,
+            "f1": 0.8658536585365854,
+            "precision": 0.9102564102564102,
+            "predicted": 78,
+            "recall": 0.8255813953488372,
+            "support": 86
+          },
+          {
+            "class": 3,
+            "f1": 0.6875000000000001,
+            "precision": 0.6111111111111112,
+            "predicted": 18,
+            "recall": 0.7857142857142857,
+            "support": 14
+          },
+          {
+            "class": 4,
+            "f1": 0.2580645161290323,
+            "precision": 0.3076923076923077,
+            "predicted": 13,
+            "recall": 0.2222222222222222,
+            "support": 18
+          },
+          {
+            "class": 5,
+            "f1": 0.033898305084745756,
+            "precision": 0.058823529411764705,
+            "predicted": 17,
+            "recall": 0.023809523809523808,
+            "support": 42
+          },
+          {
+            "class": 6,
+            "f1": 0.7200000000000001,
+            "precision": 0.8181818181818182,
+            "predicted": 11,
+            "recall": 0.6428571428571429,
+            "support": 14
+          },
+          {
+            "class": 8,
+            "f1": 0.33333333333333337,
+            "precision": 0.2,
+            "predicted": 5,
+            "recall": 1.0,
+            "support": 1
+          },
+          {
+            "class": 9,
+            "f1": 0.07142857142857144,
+            "precision": 0.05,
+            "predicted": 20,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": 10,
+            "f1": 0.5217391304347826,
+            "precision": 1.0,
+            "predicted": 18,
+            "recall": 0.35294117647058826,
+            "support": 51
+          },
+          {
+            "class": 12,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 13,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 5,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 36,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 52,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          }
+        ],
+        "predictions_outside_gt_classes": 10,
+        "weighted_f1": 0.499858690337166
+      }
+    },
+    "reference": {
+      "action": {
+        "accuracy": 0.2017291066282421,
+        "confusion": [
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 2,
+            "prediction": 601,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 13,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 1201,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 7,
+            "truth": 7
+          },
+          {
+            "count": 2,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 13
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 29,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 329,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 53,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 1215,
+            "truth": 31
+          },
+          {
+            "count": 5,
+            "prediction": 19,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 1203,
+            "truth": 37
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 54,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 66,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 919,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 990,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 1203,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 102
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 315,
+            "truth": 102
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 301
+          },
+          {
+            "count": 3,
+            "prediction": 301,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 310,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 330,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 357,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 301
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 302
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 302
+          },
+          {
+            "count": 2,
+            "prediction": 302,
+            "truth": 302
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 304
+          },
+          {
+            "count": 1,
+            "prediction": 604,
+            "truth": 304
+          },
+          {
+            "count": 3,
+            "prediction": 305,
+            "truth": 305
+          },
+          {
+            "count": 2,
+            "prediction": 2731,
+            "truth": 305
+          },
+          {
+            "count": 1,
+            "prediction": 2816,
+            "truth": 305
+          },
+          {
+            "count": 4,
+            "prediction": 10,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 313
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 302,
+            "truth": 327
+          },
+          {
+            "count": 2,
+            "prediction": 306,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 347,
+            "truth": 327
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 327
+          },
+          {
+            "count": 2,
+            "prediction": 2745,
+            "truth": 327
+          },
+          {
+            "count": 2,
+            "prediction": 305,
+            "truth": 329
+          },
+          {
+            "count": 1,
+            "prediction": 329,
+            "truth": 329
+          },
+          {
+            "count": 2,
+            "prediction": 303,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 613,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 1231,
+            "truth": 340
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 345
+          },
+          {
+            "count": 1,
+            "prediction": 1519,
+            "truth": 345
+          },
+          {
+            "count": 3,
+            "prediction": 1545,
+            "truth": 345
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 377
+          },
+          {
+            "count": 2,
+            "prediction": 10,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 303,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 3619,
+            "truth": 377
+          },
+          {
+            "count": 1,
+            "prediction": 600,
+            "truth": 556
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 556
+          },
+          {
+            "count": 6,
+            "prediction": 601,
+            "truth": 601
+          },
+          {
+            "count": 5,
+            "prediction": 614,
+            "truth": 601
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 604
+          },
+          {
+            "count": 5,
+            "prediction": 604,
+            "truth": 604
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 611
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 611
+          },
+          {
+            "count": 1,
+            "prediction": 611,
+            "truth": 611
+          },
+          {
+            "count": 2,
+            "prediction": 4211,
+            "truth": 611
+          },
+          {
+            "count": 14,
+            "prediction": 613,
+            "truth": 613
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 640
+          },
+          {
+            "count": 3,
+            "prediction": 13,
+            "truth": 640
+          },
+          {
+            "count": 2,
+            "prediction": 310,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 609,
+            "truth": 640
+          },
+          {
+            "count": 26,
+            "prediction": 610,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 613,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 617,
+            "truth": 640
+          },
+          {
+            "count": 3,
+            "prediction": 650,
+            "truth": 640
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 600,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 601,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 610,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 611,
+            "truth": 856
+          },
+          {
+            "count": 2,
+            "prediction": 613,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 617,
+            "truth": 856
+          },
+          {
+            "count": 2,
+            "prediction": 4511,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 5417,
+            "truth": 856
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 903
+          },
+          {
+            "count": 1,
+            "prediction": 7,
+            "truth": 903
+          },
+          {
+            "count": 2,
+            "prediction": 903,
+            "truth": 903
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 908
+          },
+          {
+            "count": 2,
+            "prediction": 908,
+            "truth": 908
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 933
+          },
+          {
+            "count": 2,
+            "prediction": 919,
+            "truth": 933
+          },
+          {
+            "count": 3,
+            "prediction": 919,
+            "truth": 959
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 1203
+          },
+          {
+            "count": 1,
+            "prediction": 303,
+            "truth": 1203
+          },
+          {
+            "count": 2,
+            "prediction": 1203,
+            "truth": 1203
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 1208
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 1231
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 1233
+          },
+          {
+            "count": 3,
+            "prediction": 26,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 1233
+          },
+          {
+            "count": 2,
+            "prediction": 326,
+            "truth": 1233
+          },
+          {
+            "count": 2,
+            "prediction": 4219,
+            "truth": 1233
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 1250
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 1501
+          },
+          {
+            "count": 6,
+            "prediction": 345,
+            "truth": 1505
+          },
+          {
+            "count": 2,
+            "prediction": 7,
+            "truth": 1507
+          },
+          {
+            "count": 2,
+            "prediction": 307,
+            "truth": 1507
+          },
+          {
+            "count": 2,
+            "prediction": 908,
+            "truth": 1514
+          },
+          {
+            "count": 1,
+            "prediction": 27,
+            "truth": 1527
+          },
+          {
+            "count": 1,
+            "prediction": 1827,
+            "truth": 1527
+          },
+          {
+            "count": 2,
+            "prediction": 7827,
+            "truth": 1527
+          },
+          {
+            "count": 2,
+            "prediction": 44,
+            "truth": 1550
+          },
+          {
+            "count": 1,
+            "prediction": 344,
+            "truth": 1550
+          },
+          {
+            "count": 1,
+            "prediction": 903,
+            "truth": 1550
+          },
+          {
+            "count": 2,
+            "prediction": 345,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 399,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 425,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 1501,
+            "truth": 1559
+          },
+          {
+            "count": 1,
+            "prediction": 55,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 319,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 345,
+            "truth": 1569
+          },
+          {
+            "count": 5,
+            "prediction": 355,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 450,
+            "truth": 1569
+          },
+          {
+            "count": 1,
+            "prediction": 1555,
+            "truth": 1569
+          },
+          {
+            "count": 2,
+            "prediction": 10819,
+            "truth": 1577
+          },
+          {
+            "count": 2,
+            "prediction": 333,
+            "truth": 1686
+          },
+          {
+            "count": 1,
+            "prediction": 1800,
+            "truth": 1800
+          },
+          {
+            "count": 1,
+            "prediction": 1805,
+            "truth": 1800
+          },
+          {
+            "count": 3,
+            "prediction": 305,
+            "truth": 1846
+          },
+          {
+            "count": 2,
+            "prediction": 329,
+            "truth": 1846
+          },
+          {
+            "count": 6,
+            "prediction": 1824,
+            "truth": 1846
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 1850
+          },
+          {
+            "count": 1,
+            "prediction": 2400,
+            "truth": 2400
+          },
+          {
+            "count": 2,
+            "prediction": 44,
+            "truth": 2727
+          },
+          {
+            "count": 4,
+            "prediction": 344,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 1544,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 2727,
+            "truth": 2727
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 345,
+            "truth": 3045
+          },
+          {
+            "count": 12,
+            "prediction": 3045,
+            "truth": 3045
+          },
+          {
+            "count": 1,
+            "prediction": 301,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 1501,
+            "truth": 3047
+          },
+          {
+            "count": 5,
+            "prediction": 1516,
+            "truth": 3047
+          },
+          {
+            "count": 4,
+            "prediction": 1545,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2716,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2731,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2734,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 2738,
+            "truth": 3047
+          },
+          {
+            "count": 6,
+            "prediction": 2745,
+            "truth": 3047
+          },
+          {
+            "count": 7,
+            "prediction": 3016,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 3045,
+            "truth": 3047
+          },
+          {
+            "count": 3,
+            "prediction": 7501,
+            "truth": 3047
+          },
+          {
+            "count": 4,
+            "prediction": 7545,
+            "truth": 3047
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 3677
+          },
+          {
+            "count": 1,
+            "prediction": 61,
+            "truth": 3715
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 3977
+          },
+          {
+            "count": 1,
+            "prediction": 1252,
+            "truth": 4211
+          },
+          {
+            "count": 1,
+            "prediction": 12352,
+            "truth": 4211
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 10859
+          },
+          {
+            "count": 4,
+            "prediction": 1219,
+            "truth": 10859
+          },
+          {
+            "count": 2,
+            "prediction": 333,
+            "truth": 15650
+          }
+        ],
+        "gt_classes": 65,
+        "macro_f1": 0.17889527330030766,
+        "macro_precision": 0.19028787451864376,
+        "macro_recall": 0.19194638694638694,
+        "per_class": [
+          {
+            "class": 1,
+            "f1": 0.25,
+            "precision": 0.16666666666666666,
+            "predicted": 12,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 2,
+            "f1": 1.0,
+            "precision": 1.0,
+            "predicted": 5,
+            "recall": 1.0,
+            "support": 5
+          },
+          {
+            "class": 4,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 7,
+            "f1": 0.5714285714285715,
+            "precision": 0.4,
+            "predicted": 5,
+            "recall": 1.0,
+            "support": 2
+          },
+          {
+            "class": 9,
+            "f1": 0.6666666666666666,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 13,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 5,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 29,
+            "f1": 0.6666666666666666,
+            "precision": 1.0,
+            "predicted": 1,
+            "recall": 0.5,
+            "support": 2
+          },
+          {
+            "class": 31,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 33,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 37,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 38,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 45,
+            "f1": 0.2,
+            "precision": 0.14285714285714285,
+            "predicted": 7,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 50,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 77,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 102,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 301,
+            "f1": 0.33333333333333326,
+            "precision": 0.42857142857142855,
+            "predicted": 7,
+            "recall": 0.2727272727272727,
+            "support": 11
+          },
+          {
+            "class": 302,
+            "f1": 0.5714285714285715,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 304,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 305,
+            "f1": 0.42857142857142855,
+            "precision": 0.375,
+            "predicted": 8,
+            "recall": 0.5,
+            "support": 6
+          },
+          {
+            "class": 313,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 327,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 9
+          },
+          {
+            "class": 329,
+            "f1": 0.28571428571428575,
+            "precision": 0.25,
+            "predicted": 4,
+            "recall": 0.3333333333333333,
+            "support": 3
+          },
+          {
+            "class": 340,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 345,
+            "f1": 0.10526315789473682,
+            "precision": 0.07142857142857142,
+            "predicted": 14,
+            "recall": 0.2,
+            "support": 5
+          },
+          {
+            "class": 377,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 6
+          },
+          {
+            "class": 556,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 601,
+            "f1": 0.5217391304347826,
+            "precision": 0.5,
+            "predicted": 12,
+            "recall": 0.5454545454545454,
+            "support": 11
+          },
+          {
+            "class": 604,
+            "f1": 0.8333333333333334,
+            "precision": 0.8333333333333334,
+            "predicted": 6,
+            "recall": 0.8333333333333334,
+            "support": 6
+          },
+          {
+            "class": 611,
+            "f1": 0.28571428571428575,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 0.2,
+            "support": 5
+          },
+          {
+            "class": 613,
+            "f1": 0.8750000000000001,
+            "precision": 0.7777777777777778,
+            "predicted": 18,
+            "recall": 1.0,
+            "support": 14
+          },
+          {
+            "class": 640,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 38
+          },
+          {
+            "class": 856,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 903,
+            "f1": 0.5714285714285715,
+            "precision": 0.6666666666666666,
+            "predicted": 3,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 908,
+            "f1": 0.5714285714285715,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 933,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 959,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 1203,
+            "f1": 0.5,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.5,
+            "support": 4
+          },
+          {
+            "class": 1208,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 1231,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1233,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 9
+          },
+          {
+            "class": 1250,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1501,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 1505,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 6
+          },
+          {
+            "class": 1507,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1514,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1527,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1550,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 4
+          },
+          {
+            "class": 1559,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 1569,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 1577,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1686,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 1800,
+            "f1": 0.6666666666666666,
+            "precision": 1.0,
+            "predicted": 1,
+            "recall": 0.5,
+            "support": 2
+          },
+          {
+            "class": 1846,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 1850,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 2400,
+            "f1": 0.6666666666666666,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 1.0,
+            "support": 1
+          },
+          {
+            "class": 2727,
+            "f1": 0.2,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": 3045,
+            "f1": 0.8571428571428571,
+            "precision": 0.9230769230769231,
+            "predicted": 13,
+            "recall": 0.8,
+            "support": 15
+          },
+          {
+            "class": 3047,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 36
+          },
+          {
+            "class": 3677,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 3715,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 3977,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 4211,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 10859,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 15650,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          }
+        ],
+        "predictions_outside_gt_classes": 199,
+        "weighted_f1": 0.19555707022222893
+      },
+      "confidence": {
+        "brier": 0.16253950738857575,
+        "correctness_auroc": 0.8145951521402783,
+        "correctness_average_precision": 0.5942420279799565,
+        "ece_10": 0.18563180708754146,
+        "negative_incorrect": 277,
+        "positive_correct": 70
+      },
+      "mean_video_internal_map": 0.1668265,
+      "noun": {
+        "accuracy": 0.2824207492795389,
+        "confusion": [
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 0
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 0
+          },
+          {
+            "count": 17,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 14,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 30,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 57,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 2
+          },
+          {
+            "count": 7,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 2
+          },
+          {
+            "count": 7,
+            "prediction": 3,
+            "truth": 3
+          },
+          {
+            "count": 1,
+            "prediction": 7,
+            "truth": 3
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 6,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 13,
+            "truth": 4
+          },
+          {
+            "count": 1,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 3,
+            "prediction": 5,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 31,
+            "truth": 5
+          },
+          {
+            "count": 6,
+            "prediction": 45,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 116,
+            "truth": 5
+          },
+          {
+            "count": 6,
+            "prediction": 7,
+            "truth": 7
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 8,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 9
+          },
+          {
+            "count": 4,
+            "prediction": 11,
+            "truth": 11
+          },
+          {
+            "count": 2,
+            "prediction": 52,
+            "truth": 11
+          },
+          {
+            "count": 1,
+            "prediction": 63,
+            "truth": 11
+          },
+          {
+            "count": 4,
+            "prediction": 10,
+            "truth": 13
+          },
+          {
+            "count": 14,
+            "prediction": 13,
+            "truth": 13
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 13
+          },
+          {
+            "count": 2,
+            "prediction": 8,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 2,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 6,
+            "truth": 27
+          },
+          {
+            "count": 6,
+            "prediction": 27,
+            "truth": 27
+          },
+          {
+            "count": 7,
+            "prediction": 44,
+            "truth": 27
+          },
+          {
+            "count": 4,
+            "prediction": 45,
+            "truth": 27
+          },
+          {
+            "count": 1,
+            "prediction": 47,
+            "truth": 27
+          },
+          {
+            "count": 2,
+            "prediction": 5,
+            "truth": 29
+          },
+          {
+            "count": 3,
+            "prediction": 29,
+            "truth": 29
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 31
+          },
+          {
+            "count": 1,
+            "prediction": 53,
+            "truth": 31
+          },
+          {
+            "count": 13,
+            "prediction": 19,
+            "truth": 33
+          },
+          {
+            "count": 5,
+            "prediction": 26,
+            "truth": 33
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 37
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 38
+          },
+          {
+            "count": 1,
+            "prediction": 45,
+            "truth": 38
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 40
+          },
+          {
+            "count": 29,
+            "prediction": 10,
+            "truth": 40
+          },
+          {
+            "count": 5,
+            "prediction": 13,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 17,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 40
+          },
+          {
+            "count": 3,
+            "prediction": 50,
+            "truth": 40
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 45
+          },
+          {
+            "count": 2,
+            "prediction": 19,
+            "truth": 45
+          },
+          {
+            "count": 19,
+            "prediction": 45,
+            "truth": 45
+          },
+          {
+            "count": 1,
+            "prediction": 54,
+            "truth": 45
+          },
+          {
+            "count": 3,
+            "prediction": 5,
+            "truth": 46
+          },
+          {
+            "count": 6,
+            "prediction": 24,
+            "truth": 46
+          },
+          {
+            "count": 2,
+            "prediction": 29,
+            "truth": 46
+          },
+          {
+            "count": 5,
+            "prediction": 1,
+            "truth": 47
+          },
+          {
+            "count": 13,
+            "prediction": 16,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 31,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 34,
+            "truth": 47
+          },
+          {
+            "count": 1,
+            "prediction": 38,
+            "truth": 47
+          },
+          {
+            "count": 15,
+            "prediction": 45,
+            "truth": 47
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 3,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 50
+          },
+          {
+            "count": 2,
+            "prediction": 33,
+            "truth": 50
+          },
+          {
+            "count": 3,
+            "prediction": 44,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 66,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 90,
+            "truth": 50
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 59
+          },
+          {
+            "count": 8,
+            "prediction": 19,
+            "truth": 59
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 99,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 125,
+            "truth": 59
+          },
+          {
+            "count": 1,
+            "prediction": 19,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 69
+          },
+          {
+            "count": 7,
+            "prediction": 55,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 150,
+            "truth": 69
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 77
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 77
+          },
+          {
+            "count": 2,
+            "prediction": 10,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 11,
+            "truth": 77
+          },
+          {
+            "count": 4,
+            "prediction": 19,
+            "truth": 77
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 15,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 44,
+            "truth": 102
+          },
+          {
+            "count": 2,
+            "prediction": 45,
+            "truth": 102
+          },
+          {
+            "count": 1,
+            "prediction": 61,
+            "truth": 115
+          },
+          {
+            "count": 2,
+            "prediction": 33,
+            "truth": 186
+          },
+          {
+            "count": 3,
+            "prediction": 0,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 1,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 256
+          },
+          {
+            "count": 1,
+            "prediction": 10,
+            "truth": 256
+          },
+          {
+            "count": 3,
+            "prediction": 11,
+            "truth": 256
+          },
+          {
+            "count": 2,
+            "prediction": 13,
+            "truth": 256
+          },
+          {
+            "count": 3,
+            "prediction": 17,
+            "truth": 256
+          }
+        ],
+        "gt_classes": 30,
+        "macro_f1": 0.2687395124831676,
+        "macro_precision": 0.27959087545838984,
+        "macro_recall": 0.289410129591289,
+        "per_class": [
+          {
+            "class": 0,
+            "f1": 0.5,
+            "precision": 0.4,
+            "predicted": 5,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 1,
+            "f1": 0.53125,
+            "precision": 0.4594594594594595,
+            "predicted": 37,
+            "recall": 0.6296296296296297,
+            "support": 27
+          },
+          {
+            "class": 2,
+            "f1": 0.823529411764706,
+            "precision": 0.875,
+            "predicted": 8,
+            "recall": 0.7777777777777778,
+            "support": 9
+          },
+          {
+            "class": 3,
+            "f1": 0.6666666666666667,
+            "precision": 0.5384615384615384,
+            "predicted": 13,
+            "recall": 0.875,
+            "support": 8
+          },
+          {
+            "class": 4,
+            "f1": 0.631578947368421,
+            "precision": 0.8571428571428571,
+            "predicted": 7,
+            "recall": 0.5,
+            "support": 12
+          },
+          {
+            "class": 5,
+            "f1": 0.28571428571428575,
+            "precision": 0.3333333333333333,
+            "predicted": 9,
+            "recall": 0.25,
+            "support": 12
+          },
+          {
+            "class": 7,
+            "f1": 0.923076923076923,
+            "precision": 0.8571428571428571,
+            "predicted": 7,
+            "recall": 1.0,
+            "support": 6
+          },
+          {
+            "class": 8,
+            "f1": 0.4,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.3333333333333333,
+            "support": 6
+          },
+          {
+            "class": 9,
+            "f1": 0.5714285714285715,
+            "precision": 0.5,
+            "predicted": 4,
+            "recall": 0.6666666666666666,
+            "support": 3
+          },
+          {
+            "class": 11,
+            "f1": 0.5333333333333333,
+            "precision": 0.5,
+            "predicted": 8,
+            "recall": 0.5714285714285714,
+            "support": 7
+          },
+          {
+            "class": 13,
+            "f1": 0.6511627906976744,
+            "precision": 0.6086956521739131,
+            "predicted": 23,
+            "recall": 0.7,
+            "support": 20
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 6,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 27,
+            "f1": 0.4444444444444445,
+            "precision": 1.0,
+            "predicted": 6,
+            "recall": 0.2857142857142857,
+            "support": 21
+          },
+          {
+            "class": 29,
+            "f1": 0.6,
+            "precision": 0.6,
+            "predicted": 5,
+            "recall": 0.6,
+            "support": 5
+          },
+          {
+            "class": 31,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 3
+          },
+          {
+            "class": 33,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 18
+          },
+          {
+            "class": 37,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 38,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 40,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 42
+          },
+          {
+            "class": 45,
+            "f1": 0.5,
+            "precision": 0.3584905660377358,
+            "predicted": 53,
+            "recall": 0.8260869565217391,
+            "support": 23
+          },
+          {
+            "class": 46,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 47,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 36
+          },
+          {
+            "class": 50,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 3,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 59,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 13
+          },
+          {
+            "class": 69,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 12
+          },
+          {
+            "class": 77,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "class": 102,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 115,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 186,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 256,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 14
+          }
+        ],
+        "predictions_outside_gt_classes": 139,
+        "weighted_f1": 0.2589021226788921
+      },
+      "selective_prediction": [
+        {
+          "accuracy": 0.5287356321839081,
+          "retained": 87,
+          "target_coverage": 0.25
+        },
+        {
+          "accuracy": 0.3390804597701149,
+          "retained": 174,
+          "target_coverage": 0.5
+        },
+        {
+          "accuracy": 0.2567049808429119,
+          "retained": 261,
+          "target_coverage": 0.75
+        },
+        {
+          "accuracy": 0.2017291066282421,
+          "retained": 347,
+          "target_coverage": 1.0
+        }
+      ],
+      "verb": {
+        "accuracy": 0.4956772334293948,
+        "confusion": [
+          {
+            "count": 34,
+            "prediction": 0,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 2,
+            "truth": 0
+          },
+          {
+            "count": 2,
+            "prediction": 3,
+            "truth": 0
+          },
+          {
+            "count": 4,
+            "prediction": 4,
+            "truth": 0
+          },
+          {
+            "count": 15,
+            "prediction": 0,
+            "truth": 1
+          },
+          {
+            "count": 24,
+            "prediction": 1,
+            "truth": 1
+          },
+          {
+            "count": 5,
+            "prediction": 2,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 1
+          },
+          {
+            "count": 4,
+            "prediction": 5,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 1
+          },
+          {
+            "count": 6,
+            "prediction": 9,
+            "truth": 1
+          },
+          {
+            "count": 1,
+            "prediction": 12,
+            "truth": 1
+          },
+          {
+            "count": 8,
+            "prediction": 0,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 2
+          },
+          {
+            "count": 71,
+            "prediction": 2,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 14,
+            "truth": 2
+          },
+          {
+            "count": 2,
+            "prediction": 15,
+            "truth": 2
+          },
+          {
+            "count": 1,
+            "prediction": 18,
+            "truth": 2
+          },
+          {
+            "count": 5,
+            "prediction": 0,
+            "truth": 3
+          },
+          {
+            "count": 9,
+            "prediction": 3,
+            "truth": 3
+          },
+          {
+            "count": 9,
+            "prediction": 0,
+            "truth": 4
+          },
+          {
+            "count": 5,
+            "prediction": 1,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 4,
+            "truth": 4
+          },
+          {
+            "count": 2,
+            "prediction": 14,
+            "truth": 4
+          },
+          {
+            "count": 7,
+            "prediction": 0,
+            "truth": 5
+          },
+          {
+            "count": 25,
+            "prediction": 1,
+            "truth": 5
+          },
+          {
+            "count": 3,
+            "prediction": 3,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 5,
+            "truth": 5
+          },
+          {
+            "count": 1,
+            "prediction": 6,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 26,
+            "truth": 5
+          },
+          {
+            "count": 2,
+            "prediction": 36,
+            "truth": 5
+          },
+          {
+            "count": 6,
+            "prediction": 1,
+            "truth": 6
+          },
+          {
+            "count": 8,
+            "prediction": 6,
+            "truth": 6
+          },
+          {
+            "count": 1,
+            "prediction": 8,
+            "truth": 8
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 9
+          },
+          {
+            "count": 4,
+            "prediction": 1,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 5,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 9,
+            "truth": 9
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 10
+          },
+          {
+            "count": 3,
+            "prediction": 1,
+            "truth": 10
+          },
+          {
+            "count": 10,
+            "prediction": 5,
+            "truth": 10
+          },
+          {
+            "count": 10,
+            "prediction": 9,
+            "truth": 10
+          },
+          {
+            "count": 20,
+            "prediction": 10,
+            "truth": 10
+          },
+          {
+            "count": 7,
+            "prediction": 25,
+            "truth": 10
+          },
+          {
+            "count": 2,
+            "prediction": 0,
+            "truth": 12
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 13
+          },
+          {
+            "count": 1,
+            "prediction": 4,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 41,
+            "truth": 14
+          },
+          {
+            "count": 1,
+            "prediction": 0,
+            "truth": 36
+          },
+          {
+            "count": 4,
+            "prediction": 4,
+            "truth": 36
+          },
+          {
+            "count": 2,
+            "prediction": 1,
+            "truth": 52
+          }
+        ],
+        "gt_classes": 15,
+        "macro_f1": 0.3074601612895273,
+        "macro_precision": 0.3342604546794716,
+        "macro_recall": 0.3273022690277353,
+        "per_class": [
+          {
+            "class": 0,
+            "f1": 0.5271317829457364,
+            "precision": 0.4,
+            "predicted": 85,
+            "recall": 0.7727272727272727,
+            "support": 44
+          },
+          {
+            "class": 1,
+            "f1": 0.36923076923076925,
+            "precision": 0.3287671232876712,
+            "predicted": 73,
+            "recall": 0.42105263157894735,
+            "support": 57
+          },
+          {
+            "class": 2,
+            "f1": 0.8658536585365854,
+            "precision": 0.9102564102564102,
+            "predicted": 78,
+            "recall": 0.8255813953488372,
+            "support": 86
+          },
+          {
+            "class": 3,
+            "f1": 0.6428571428571429,
+            "precision": 0.6428571428571429,
+            "predicted": 14,
+            "recall": 0.6428571428571429,
+            "support": 14
+          },
+          {
+            "class": 4,
+            "f1": 0.13333333333333333,
+            "precision": 0.16666666666666666,
+            "predicted": 12,
+            "recall": 0.1111111111111111,
+            "support": 18
+          },
+          {
+            "class": 5,
+            "f1": 0.06779661016949151,
+            "precision": 0.11764705882352941,
+            "predicted": 17,
+            "recall": 0.047619047619047616,
+            "support": 42
+          },
+          {
+            "class": 6,
+            "f1": 0.6956521739130435,
+            "precision": 0.8888888888888888,
+            "predicted": 9,
+            "recall": 0.5714285714285714,
+            "support": 14
+          },
+          {
+            "class": 8,
+            "f1": 0.6666666666666666,
+            "precision": 0.5,
+            "predicted": 2,
+            "recall": 1.0,
+            "support": 1
+          },
+          {
+            "class": 9,
+            "f1": 0.07999999999999999,
+            "precision": 0.058823529411764705,
+            "predicted": 17,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": 10,
+            "f1": 0.5633802816901409,
+            "precision": 1.0,
+            "predicted": 20,
+            "recall": 0.39215686274509803,
+            "support": 51
+          },
+          {
+            "class": 12,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 1,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 13,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 1
+          },
+          {
+            "class": 14,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 4,
+            "recall": 0.0,
+            "support": 2
+          },
+          {
+            "class": 36,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 2,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "class": 52,
+            "f1": 0.0,
+            "precision": 0.0,
+            "predicted": 0,
+            "recall": 0.0,
+            "support": 2
+          }
+        ],
+        "predictions_outside_gt_classes": 13,
+        "weighted_f1": 0.49777814416333627
+      }
+    }
+  },
+  "automatic_promotion": false,
+  "eligible": 347,
+  "independent_test": false,
+  "limitations": [
+    "Operator-declared project-held-out participants; backbone training exposure not independently verified.",
+    "Small local availability-selected cohort; not representative or confirmatory.",
+    "Internal temporal mAP and correctness AUROC/AP, not official challenge scores.",
+    "No human preference or encoded-output evaluation."
+  ],
+  "official_score": false,
+  "paired_factorized_reference": {
+    "clusters": 2,
+    "confirmatory": false,
+    "descriptive_cluster_interval_95": null,
+    "participant_mean_gain": 0.01714727924405344,
+    "pooled_gain": 0.020172910662824207,
+    "resamples": 2000,
+    "seed": 500
+  },
+  "per_video": {
+    "P18_01": {
+      "eligible": 99,
+      "equal_scale": {
+        "accuracy": 0.1111111111111111,
+        "correct": 11,
+        "corrected": 0,
+        "internal_map": 0.127778,
+        "introduced": 2
+      },
+      "factorized": {
+        "accuracy": 0.1414141414141414,
+        "correct": 14,
+        "corrected": 2,
+        "internal_map": 0.125,
+        "introduced": 1
+      },
+      "reference": {
+        "accuracy": 0.13131313131313133,
+        "correct": 13,
+        "corrected": 0,
+        "internal_map": 0.130555,
+        "introduced": 0
+      }
+    },
+    "P32_01": {
+      "eligible": 248,
+      "equal_scale": {
+        "accuracy": 0.22580645161290322,
+        "correct": 56,
+        "corrected": 5,
+        "internal_map": 0.238451,
+        "introduced": 6
+      },
+      "factorized": {
+        "accuracy": 0.2540322580645161,
+        "correct": 63,
+        "corrected": 11,
+        "internal_map": 0.267179,
+        "introduced": 5
+      },
+      "reference": {
+        "accuracy": 0.22983870967741934,
+        "correct": 57,
+        "corrected": 0,
+        "internal_map": 0.203098,
+        "introduced": 0
+      }
+    }
+  },
+  "predictions_sha256": "13eea87addf3557d62d544f3879be42ec387a7916eb5d0c6a8e37ef953be8c6e",
+  "protocol_sha256": "2a3aba82e677905b4d6221eb6573fad739b0275ef3161b444ec1d66edb78be63",
+  "status": "PROJECT_HELDOUT_VALIDATION_NO_PROMOTION",
+  "summary": {
+    "aggregate": {
+      "continuity_factorized": {
+        "annotation_count": 103,
+        "annotations_half_covered": 21,
+        "continuous_runs": 12,
+        "covered_quarters": 4.0,
+        "cuts_inside_predicted_events": 3,
+        "distinct_nouns": 12.0,
+        "distinct_pairs": 18.5,
+        "distinct_verbs": 7.5,
+        "mean_annotation_duration_coverage": 0.17375929046442606,
+        "mean_confidence": 0.5808453495038044,
+        "predicted_events_fully_covered": 39,
+        "predicted_events_half_covered": 41,
+        "recognizer_agreement_fraction": 0.8527150943036965,
+        "selected_seconds": 99.1968,
+        "target_seconds": 99.1968
+      },
+      "semantic_consensus": {
+        "annotation_count": 103,
+        "annotations_half_covered": 21,
+        "continuous_runs": 20,
+        "covered_quarters": 4.0,
+        "cuts_inside_predicted_events": 10,
+        "distinct_nouns": 12.5,
+        "distinct_pairs": 17.5,
+        "distinct_verbs": 7.5,
+        "mean_annotation_duration_coverage": 0.19808664377246943,
+        "mean_confidence": 0.6633122903081603,
+        "predicted_events_fully_covered": 28,
+        "predicted_events_half_covered": 32,
+        "recognizer_agreement_fraction": 0.9665015452586345,
+        "selected_seconds": 99.1968,
+        "target_seconds": 99.1968
+      },
+      "semantic_equal_scale": {
+        "annotation_count": 103,
+        "annotations_half_covered": 20,
+        "continuous_runs": 21,
+        "covered_quarters": 4.0,
+        "cuts_inside_predicted_events": 19,
+        "distinct_nouns": 14.0,
+        "distinct_pairs": 18.0,
+        "distinct_verbs": 7.5,
+        "mean_annotation_duration_coverage": 0.19210947262381373,
+        "mean_confidence": 0.667224683453439,
+        "predicted_events_fully_covered": 20,
+        "predicted_events_half_covered": 33,
+        "recognizer_agreement_fraction": 0.9048693279818447,
+        "selected_seconds": 99.1968,
+        "target_seconds": 99.1968
+      },
+      "semantic_factorized": {
+        "annotation_count": 103,
+        "annotations_half_covered": 20,
+        "continuous_runs": 22,
+        "covered_quarters": 4.0,
+        "cuts_inside_predicted_events": 13,
+        "distinct_nouns": 14.0,
+        "distinct_pairs": 18.0,
+        "distinct_verbs": 7.5,
+        "mean_annotation_duration_coverage": 0.1861226297796314,
+        "mean_confidence": 0.662832787266437,
+        "predicted_events_fully_covered": 26,
+        "predicted_events_half_covered": 33,
+        "recognizer_agreement_fraction": 0.8947656439765828,
+        "selected_seconds": 99.1968,
+        "target_seconds": 99.1968
+      },
+      "uniform": {
+        "annotation_count": 103,
+        "annotations_half_covered": 15,
+        "continuous_runs": 8,
+        "covered_quarters": 4.0,
+        "cuts_inside_predicted_events": 16,
+        "distinct_nouns": 11.5,
+        "distinct_pairs": 20.0,
+        "distinct_verbs": 7.0,
+        "mean_annotation_duration_coverage": 0.15320542839473494,
+        "mean_confidence": 0.3378962180798515,
+        "predicted_events_fully_covered": 42,
+        "predicted_events_half_covered": 53,
+        "recognizer_agreement_fraction": 0.7414671374736986,
+        "selected_seconds": 99.19679999999991,
+        "target_seconds": 99.1968
+      }
+    },
+    "automatic_promotion": false,
+    "human_summary_f1": null,
+    "independent_test": false,
+    "limitations": [
+      "Annotation coverage and predicted completeness are proxies, not human summary quality.",
+      "Exact 15% plans; no video encoding or human ratings performed."
+    ],
+    "per_video": {
+      "P18_01": {
+        "continuity_factorized": {
+          "annotation_count": 43,
+          "annotation_duration_coverage": 0.1577285438765671,
+          "annotations_half_covered": 10,
+          "continuous_runs": 4,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 1,
+          "distinct_nouns": 7,
+          "distinct_pairs": 10,
+          "distinct_verbs": 4,
+          "mean_confidence": 0.5262808469379703,
+          "predicted_events": 97,
+          "predicted_events_fully_covered": 12,
+          "predicted_events_half_covered": 12,
+          "recognizer_agreement_fraction": 0.7997312393231717,
+          "selected_seconds": 24.966450000000002,
+          "target_seconds": 24.966450000000002
+        },
+        "semantic_consensus": {
+          "annotation_count": 43,
+          "annotation_duration_coverage": 0.1866581485053039,
+          "annotations_half_covered": 8,
+          "continuous_runs": 7,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 4,
+          "distinct_nouns": 9,
+          "distinct_pairs": 12,
+          "distinct_verbs": 4,
+          "mean_confidence": 0.612831373241901,
+          "predicted_events": 97,
+          "predicted_events_fully_covered": 9,
+          "predicted_events_half_covered": 11,
+          "recognizer_agreement_fraction": 0.9599462478646343,
+          "selected_seconds": 24.96645000000001,
+          "target_seconds": 24.966450000000002
+        },
+        "semantic_equal_scale": {
+          "annotation_count": 43,
+          "annotation_duration_coverage": 0.18129218900675037,
+          "annotations_half_covered": 8,
+          "continuous_runs": 7,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 5,
+          "distinct_nouns": 9,
+          "distinct_pairs": 12,
+          "distinct_verbs": 5,
+          "mean_confidence": 0.5917047117098082,
+          "predicted_events": 97,
+          "predicted_events_fully_covered": 8,
+          "predicted_events_half_covered": 11,
+          "recognizer_agreement_fraction": 0.8397849914585374,
+          "selected_seconds": 24.966450000000002,
+          "target_seconds": 24.966450000000002
+        },
+        "semantic_factorized": {
+          "annotation_count": 43,
+          "annotation_duration_coverage": 0.18309016393442637,
+          "annotations_half_covered": 8,
+          "continuous_runs": 7,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 4,
+          "distinct_nouns": 9,
+          "distinct_pairs": 11,
+          "distinct_verbs": 5,
+          "mean_confidence": 0.6067645343184531,
+          "predicted_events": 97,
+          "predicted_events_fully_covered": 8,
+          "predicted_events_half_covered": 10,
+          "recognizer_agreement_fraction": 0.8397849914585375,
+          "selected_seconds": 24.96645000000001,
+          "target_seconds": 24.966450000000002
+        },
+        "uniform": {
+          "annotation_count": 43,
+          "annotation_duration_coverage": 0.18199873432979724,
+          "annotations_half_covered": 8,
+          "continuous_runs": 4,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 8,
+          "distinct_nouns": 9,
+          "distinct_pairs": 14,
+          "distinct_verbs": 5,
+          "mean_confidence": 0.3166403683749018,
+          "predicted_events": 97,
+          "predicted_events_fully_covered": 10,
+          "predicted_events_half_covered": 15,
+          "recognizer_agreement_fraction": 0.6751322775164268,
+          "selected_seconds": 24.96644999999998,
+          "target_seconds": 24.966450000000002
+        }
+      },
+      "P32_01": {
+        "continuity_factorized": {
+          "annotation_count": 60,
+          "annotation_duration_coverage": 0.189790037052285,
+          "annotations_half_covered": 11,
+          "continuous_runs": 8,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 2,
+          "distinct_nouns": 17,
+          "distinct_pairs": 27,
+          "distinct_verbs": 11,
+          "mean_confidence": 0.6354098520696384,
+          "predicted_events": 271,
+          "predicted_events_fully_covered": 27,
+          "predicted_events_half_covered": 29,
+          "recognizer_agreement_fraction": 0.9056989492842213,
+          "selected_seconds": 74.23034999999999,
+          "target_seconds": 74.23035
+        },
+        "semantic_consensus": {
+          "annotation_count": 60,
+          "annotation_duration_coverage": 0.20951513903963495,
+          "annotations_half_covered": 13,
+          "continuous_runs": 13,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 6,
+          "distinct_nouns": 16,
+          "distinct_pairs": 23,
+          "distinct_verbs": 11,
+          "mean_confidence": 0.7137932073744198,
+          "predicted_events": 271,
+          "predicted_events_fully_covered": 19,
+          "predicted_events_half_covered": 21,
+          "recognizer_agreement_fraction": 0.9730568426526347,
+          "selected_seconds": 74.23034999999999,
+          "target_seconds": 74.23035
+        },
+        "semantic_equal_scale": {
+          "annotation_count": 60,
+          "annotation_duration_coverage": 0.20292675624087705,
+          "annotations_half_covered": 12,
+          "continuous_runs": 14,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 14,
+          "distinct_nouns": 19,
+          "distinct_pairs": 24,
+          "distinct_verbs": 10,
+          "mean_confidence": 0.7427446551970697,
+          "predicted_events": 271,
+          "predicted_events_fully_covered": 12,
+          "predicted_events_half_covered": 22,
+          "recognizer_agreement_fraction": 0.9699536645051521,
+          "selected_seconds": 74.23034999999999,
+          "target_seconds": 74.23035
+        },
+        "semantic_factorized": {
+          "annotation_count": 60,
+          "annotation_duration_coverage": 0.18915509562483646,
+          "annotations_half_covered": 12,
+          "continuous_runs": 15,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 9,
+          "distinct_nouns": 19,
+          "distinct_pairs": 25,
+          "distinct_verbs": 10,
+          "mean_confidence": 0.7189010402144209,
+          "predicted_events": 271,
+          "predicted_events_fully_covered": 18,
+          "predicted_events_half_covered": 23,
+          "recognizer_agreement_fraction": 0.949746296494628,
+          "selected_seconds": 74.23034999999999,
+          "target_seconds": 74.23035
+        },
+        "uniform": {
+          "annotation_count": 60,
+          "annotation_duration_coverage": 0.12441212245967263,
+          "annotations_half_covered": 7,
+          "continuous_runs": 4,
+          "covered_quarters": 4,
+          "cuts_inside_predicted_events": 8,
+          "distinct_nouns": 14,
+          "distinct_pairs": 26,
+          "distinct_verbs": 9,
+          "mean_confidence": 0.3591520677848012,
+          "predicted_events": 271,
+          "predicted_events_fully_covered": 32,
+          "predicted_events_half_covered": 38,
+          "recognizer_agreement_fraction": 0.8078019974309705,
+          "selected_seconds": 74.23034999999993,
+          "target_seconds": 74.23035
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source_cache_sha256": "2f4589e2fc69ea8a2ea2d37691f3dec4ddc0b181425c13c5a7ffb3fa9874264d",
+  "shape": [
+    629,
+    3,
+    397
+  ],
+  "marginal_extract_seconds": 0.07385952899994663,
+  "cache_restore_seconds": 0.033943864999969264,
+  "cache_bytes": 2854761,
+  "exact_cache_parity": true,
+  "untrained_forward_checks": {
+    "tcn": {
+      "parameters": 60819,
+      "seconds": 0.10506385800010776,
+      "valid_predictions": 629
+    },
+    "local_attention": {
+      "parameters": 68631,
+      "seconds": 0.104849167999987,
+      "valid_predictions": 629
+    }
+  },
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "new_tests": 12,
+  "preserved_tests": 41,
+  "full_historical_regression": false,
+  "native_windows_training": false,
+  "actual_accuracy_validated": false
+}

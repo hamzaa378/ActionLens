@@ -1,0 +1,34 @@
+{
+  "hand_sample_sha256": "2e7a4ea09a9bae26484ef3df17e11806a31a7d6e5c446b8444415c719eb6b190",
+  "owl_report_sha256": "efdd995f9e6df73348248c58e2707af84fb5805622ac883ebdf11f28c677860e",
+  "geometry_only": {
+    "legacy": {
+      "frames": 629,
+      "boxes_before": 584,
+      "boxes_after_nms_and_person_hand_exclusion": 168,
+      "frames_with_hands": 467,
+      "near_frames": 31,
+      "persistent_near_frames": 5,
+      "co_motion_proxy_frames": 2,
+      "seconds": 0.00742956999999933
+    },
+    "owlv2": {
+      "frames": 629,
+      "boxes_before": 7449,
+      "boxes_after_nms_and_person_hand_exclusion": 6910,
+      "frames_with_hands": 467,
+      "near_frames": 460,
+      "persistent_near_frames": 406,
+      "co_motion_proxy_frames": 264,
+      "seconds": 0.2833044159999645
+    }
+  },
+  "contact_validated": false,
+  "accuracy_validated": false,
+  "new_tests": 16,
+  "preserved_tests": 53,
+  "full_historical_regression": false,
+  "native_windows_training": false,
+  "actual_accuracy_validated": false,
+  "geometry_comparison_scope": "P30 v460 guarded legacy detections and same-video dense OWLv2, not v370 five-video evaluation"
+}

@@ -32,3 +32,14 @@
 *.zip
 .env.*
 !.env.example
+
+# Local evidence archives and temporary downloads
+*.part
+*.mp4
+*.MP4
+*.ckpt
+*.safetensors
+*.pth
+*.npz
+*.pt
+*.zip

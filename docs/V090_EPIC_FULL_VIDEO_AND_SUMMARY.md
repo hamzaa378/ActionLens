@@ -1,7 +1,7 @@
 # ActionLens v0.9.0 — Full EPIC-T100 inference and non-oracle summarization
 
 ## Proven current checkpoint (Windows 2026-11-22)
-- v0.8.4 installed in `%USERPROFILE%\Downloads\ActionLens`; native tests **199/199 PASS**.
+- v0.8.4 installed in `C:\Users\<user>\Downloads\ActionLens`; native tests **199/199 PASS**.
 - Original official EPIC-T100 RGB TSM source commit `e8e1a791944305c33adef09a966c51c0dfef0d38` (local Git pin).
 - Restricted `weights_only=True` model load, exact `strict=True` state match, model eval-mode gate **PASS**.
 - Local checkpoint SHA256 `b56b6e7210c89e7dfc93daadafa90fda9d4ea73dfec7e9d3399240bca664139c`, 320 tensors; local checksum is not an official signature.

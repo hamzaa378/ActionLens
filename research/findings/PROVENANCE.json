@@ -2,15 +2,6 @@
   {
     "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
     "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
-    "entry": "research/findings/README.md",
-    "entry_sha256": "949e7e92cf996f5fd1d99964949cd13bff3d7a83f9460dd2f559d6d667aa3b67",
-    "publication_sha256": "949e7e92cf996f5fd1d99964949cd13bff3d7a83f9460dd2f559d6d667aa3b67",
-    "published_path": "research/findings/README.md",
-    "transformation": "exact bytes"
-  },
-  {
-    "archive": "ActionLens_v0.41.0_HF1_GitHub_Native_Verified_Source_and_Findings.zip",
-    "archive_sha256": "d5dc1e1e2155dabc09a1ad5aed5980545f1c78b6a2a47fe4dac05db4a8cfbfd0",
     "entry": "research/findings/v0.35.0/README.md",
     "entry_sha256": "3479db194371738e3ee5fda9cd7f0450118b78a2abe423dcc1f0989df3d0db84",
     "publication_sha256": "3479db194371738e3ee5fda9cd7f0450118b78a2abe423dcc1f0989df3d0db84",
@@ -356,5 +347,77 @@
     "source": "Native v0.42 console log (not distributed)",
     "source_log_sha256": "cbc9052c284c37df4dca88f680f438827f4dab903b15b3a618d81002be1e9f8c",
     "transformation": "Parsed two reported JSON objects and recorded elapsed duration; no raw media audit."
+  },
+  {
+    "archive": "ActionLens_V050A_Temporal_Evidence_20261207_184803_763.zip",
+    "archive_sha256": "97da97c6c1d20f49f6d497917e665967b9ff3cdb6a40bd5ca0289e3caa703526",
+    "entry": "score.json",
+    "entry_sha256": "6002c0992ba365aff5ce0a559d25a3ef1cb1317acaa8677c1e2e91ba89e6a6cc",
+    "publication_sha256": "6002c0992ba365aff5ce0a559d25a3ef1cb1317acaa8677c1e2e91ba89e6a6cc",
+    "published_path": "research/findings/v0.50A/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V050A_Temporal_Evidence_20261207_184803_763.zip",
+    "archive_sha256": "97da97c6c1d20f49f6d497917e665967b9ff3cdb6a40bd5ca0289e3caa703526",
+    "entry": "frozen.json",
+    "entry_sha256": "8ad953f6ca037f20e438c6dbfb6f0d74d4e005f97d85440f9dc6e7ff9265f323",
+    "publication_sha256": "6d7c82ef3c1ed91278e00200827d872ee759b20c547ede8ec830f81b7067f779",
+    "published_path": "research/findings/v0.50A/fold_provenance.json",
+    "transformation": "selected provenance fields; per-anchor predictions, weights and acquisition queues omitted"
+  },
+  {
+    "archive": "ActionLens_V050B_Interaction_Evidence_20261207_214841_993.zip",
+    "archive_sha256": "71a6af2a5fc7790f4a885eec46b733674a4c0a8349c26b4f6441c5db88e76022",
+    "entry": "score.json",
+    "entry_sha256": "db0a597c5f30e0911db7acb17891aec3a4159b84f4e14815e243a8473ea2297e",
+    "publication_sha256": "db0a597c5f30e0911db7acb17891aec3a4159b84f4e14815e243a8473ea2297e",
+    "published_path": "research/findings/v0.50B/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V050B_Interaction_Evidence_20261207_214841_993.zip",
+    "archive_sha256": "71a6af2a5fc7790f4a885eec46b733674a4c0a8349c26b4f6441c5db88e76022",
+    "entry": "frozen.json",
+    "entry_sha256": "359965574e382cd6837ba790459afb669905255ba86364020c5d0b46c4f72a9d",
+    "publication_sha256": "05441399000a955eba844d1efbc8108790d1de3e76a131a5e0c3125b498ecc86",
+    "published_path": "research/findings/v0.50B/fold_provenance.json",
+    "transformation": "selected provenance fields; per-anchor predictions, weights and acquisition queues omitted"
+  },
+  {
+    "archive": "ActionLens_V050C_Summary_Evidence_20261207_225927_083.zip",
+    "archive_sha256": "12775d912c2c315ee83c5d7230ad44f17027888dc5887443c55765a2a9ba1362",
+    "entry": "score.json",
+    "entry_sha256": "5711485ac30803a2cb47006546d69673d457bd51511d2caf8f3aaf752aa64166",
+    "publication_sha256": "5711485ac30803a2cb47006546d69673d457bd51511d2caf8f3aaf752aa64166",
+    "published_path": "research/findings/v0.50C/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V050C_Summary_Evidence_20261207_225927_083.zip",
+    "archive_sha256": "12775d912c2c315ee83c5d7230ad44f17027888dc5887443c55765a2a9ba1362",
+    "entry": "frozen_plans.json",
+    "entry_sha256": "b7c1f262a1eb44dbc175d9a17068c903c33508be02b21123314a06b6846f5a26",
+    "publication_sha256": "f2f47193955a8701dab3faf96888955e996f499c4a7d0b59a603e2ebc06b034c",
+    "published_path": "research/findings/v0.50C/plan_provenance.json",
+    "transformation": "selected provenance fields; per-anchor predictions, weights and acquisition queues omitted"
+  },
+  {
+    "archive": "ActionLens_V050D_Heldout_Evidence_20261208_192635_289.zip",
+    "archive_sha256": "e48c47f415a1e21b8425ed6b7c90c92cb490de466f93ae80b089b863dbb6e4a2",
+    "entry": "score.json",
+    "entry_sha256": "f7d8f7a072bfc30cb974da8538948bfd342b89e749c2b6d04702be05c14a1011",
+    "publication_sha256": "f7d8f7a072bfc30cb974da8538948bfd342b89e749c2b6d04702be05c14a1011",
+    "published_path": "research/findings/v0.50D/native_score.json",
+    "transformation": "exact bytes"
+  },
+  {
+    "archive": "ActionLens_V050D_Heldout_Evidence_20261208_192635_289.zip",
+    "archive_sha256": "e48c47f415a1e21b8425ed6b7c90c92cb490de466f93ae80b089b863dbb6e4a2",
+    "entry": "protocol.json",
+    "entry_sha256": "2a3aba82e677905b4d6221eb6573fad739b0275ef3161b444ec1d66edb78be63",
+    "publication_sha256": "2a3aba82e677905b4d6221eb6573fad739b0275ef3161b444ec1d66edb78be63",
+    "published_path": "research/findings/v0.50D/frozen_protocol.json",
+    "transformation": "exact bytes"
   }
 ]

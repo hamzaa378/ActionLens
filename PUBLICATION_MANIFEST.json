@@ -7,8 +7,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "dc98e126c635610767e3e47a214136ca9b6c0ddcdaafc4ac0b1dfd879dbc8e4b",
-      "size_bytes": 404
+      "sha256": "e44d6b7824357c2ed58b714ab050eaf975b12542c030da9afb42dcb44c81edc2",
+      "size_bytes": 518
     },
     {
       "path": "COLLECT_V460_EVIDENCE_WINDOWS.ps1",
@@ -17,28 +17,28 @@
     },
     {
       "path": "PROJECT_VERSION.txt",
-      "sha256": "1c7f777c218b03f67bee54115cff1b9ca2abf8c3d04605903cf0701dedd6cece",
+      "sha256": "7f897019268dc93e942ade9ee8d9015bbc17f630e1a3de24bfee4ddc2dd53cc2",
       "size_bytes": 7
     },
     {
       "path": "PUBLICATION_NOTES.md",
-      "sha256": "1b0437739911404f6beb219be452192e0ff7037c4830f79b840c12fa954ba53a",
-      "size_bytes": 726
+      "sha256": "e3c5960a9a5f9de5eb9391d8d25346294fe916d2d8a38662695848975c77ffe3",
+      "size_bytes": 1798
     },
     {
       "path": "README.md",
-      "sha256": "0fc87c922b93994d31faa8233d47c486b444fe14b33ef55095ad2b4d7c4d7dbf",
-      "size_bytes": 2437
+      "sha256": "975f894d383afadf5c58a6c1016a8d9ad786140a2463fa53d83e6a2ac28413aa",
+      "size_bytes": 3339
     },
     {
       "path": "RELEASE_NOTES.md",
-      "sha256": "cbef4ce1805f42dcc6541a0c17deb0bdde43b04ab8af67d606e10f4c73198ab8",
-      "size_bytes": 29457
+      "sha256": "d741ea4d6a2b775946b3c4493fbf2b864f3258399fb45e316abf00ae6a8d7992",
+      "size_bytes": 33753
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "sha256": "d0ad34267d1bdd47b23a8524cbf1d5bac93e1f0c7cefa7727f9d2361c1877b49",
-      "size_bytes": 4226
+      "sha256": "27a3e0a70e227e20e457eb8cc142b7318a4798f7159570ba687b7f4321eabca9",
+      "size_bytes": 6866
     },
     {
       "path": "RUN_01_PREFLIGHT_FRESH_WINDOWS_CMD.cmd",
@@ -91,11 +91,6 @@
       "size_bytes": 305
     },
     {
-      "path": "RUN_101_OPEN_ML_DIAGNOSTICS_V170_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "277ddf4576508f649c5bbfe673c4007db4ca5b8e1d64016e3a8d04cf4016df6b",
-      "size_bytes": 392
-    },
-    {
       "path": "RUN_102_VERIFY_V180_SOURCE_FRESH_WINDOWS_CMD.cmd",
       "sha256": "d7ce6fef29557c11b8fff08830f174023589db613316f5cbbf2ae29848cae1a6",
       "size_bytes": 436
@@ -116,19 +111,9 @@
       "size_bytes": 235
     },
     {
-      "path": "RUN_106_OPT_IN_GPU_HEAD_FINETUNE_V180_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "248d068d657e537111f49b1aefbcbc36718b7e2b21acd4a2d76a9bde171265fa",
-      "size_bytes": 672
-    },
-    {
       "path": "RUN_107_OPT_IN_DEV_EVAL_V180_FRESH_WINDOWS_CMD.cmd",
       "sha256": "37593779cfdd08bb2303ba0ad3b59df302cbe860709fb6796ed54591a53d398a",
       "size_bytes": 616
-    },
-    {
-      "path": "RUN_108_OPEN_RECOGNITION_ATLAS_V180_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "3706f990f4c1b405bd7b0fd8381e2ba200e3541ec4afc9396f85acd3924a5b95",
-      "size_bytes": 300
     },
     {
       "path": "RUN_109_VERIFY_V181_WINDOWS_HOTFIX_FRESH_WINDOWS_CMD.cmd",
@@ -161,19 +146,9 @@
       "size_bytes": 225
     },
     {
-      "path": "RUN_114_OPT_IN_TRAIN_ONLY_LOPO_V190_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "da48201977a2b7e908d8eb3fd74299e313c609c0359fb310979879ada49f1d60",
-      "size_bytes": 753
-    },
-    {
       "path": "RUN_115_AUDIT_TRAIN_ONLY_LOPO_V190_FRESH_WINDOWS_CMD.cmd",
       "sha256": "b7c0b6dc54915e5e2a9bc5d3692de77e78243b82908f2f5bde6e9649291c41d2",
       "size_bytes": 230
-    },
-    {
-      "path": "RUN_116_OPEN_FAILURE_DASHBOARD_V190_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "65e45ee215c71c7338b58371959e1fa4da71c05dc260ca3e6ff51109f33f0048",
-      "size_bytes": 271
     },
     {
       "path": "RUN_117_VERIFY_V200_SOURCE_FRESH_WINDOWS_CMD.cmd",
@@ -541,11 +516,6 @@
       "size_bytes": 230
     },
     {
-      "path": "RUN_183_OPEN_V350_REVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "28c9412ec26998ac0d9717432ca92cea73ecf3b338cc5fbd46886cb1437bbe85",
-      "size_bytes": 286
-    },
-    {
       "path": "RUN_184_VERIFY_V360_SOURCE_FRESH_WINDOWS_CMD.cmd",
       "sha256": "1fab76858ad1aab3e4b2fcb96d3a11b0268ec326ef34281799db65d16af3684c",
       "size_bytes": 393
@@ -559,16 +529,6 @@
       "path": "RUN_186_AUDIT_V360_TIMELINE_FRESH_WINDOWS_CMD.cmd",
       "sha256": "753b24eccfd05d187035030cef75a5884cf399457a7e7422b199f48ee09ea090",
       "size_bytes": 242
-    },
-    {
-      "path": "RUN_187_OPEN_V360_REVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "f85f1a3398805cd2270fcb1b6bce7ca505cfb67e57ec196234c110a7a8c299fb",
-      "size_bytes": 179
-    },
-    {
-      "path": "RUN_188_RENDER_V360_PREVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "e6b159b665de859821d844662862ef5d31f3f050df6614dc4b8ed6e9161de29d",
-      "size_bytes": 282
     },
     {
       "path": "RUN_189_VERIFY_V370_SOURCE_FRESH_WINDOWS_CMD.cmd",
@@ -591,11 +551,6 @@
       "size_bytes": 243
     },
     {
-      "path": "RUN_192_RENDER_V370_AUDIO_PREVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "87fe888016f3a0f55eb26e25121dab0dd64daa4d5eeef3b34e7fd2ec4b91f42e",
-      "size_bytes": 283
-    },
-    {
       "path": "RUN_193_VERIFY_V380_SOURCE_FRESH_WINDOWS_CMD.cmd",
       "sha256": "988dc30677c44ac54206dc12b1d4dceb676fad2b0bf78cfe47f31bef91824389",
       "size_bytes": 389
@@ -609,11 +564,6 @@
       "path": "RUN_195_AUDIT_V380_SUMMARY_FRESH_WINDOWS_CMD.cmd",
       "sha256": "b642d83052d054cdecbd1dd785d4454304404a35eca8471d9a1eefccb1381cb3",
       "size_bytes": 238
-    },
-    {
-      "path": "RUN_196_RENDER_V380_PREVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "f344a5e363bc09dcaacbbe61aabfaafcd79361dff6b71239b7f94fd3861d93b0",
-      "size_bytes": 317
     },
     {
       "path": "RUN_197_VERIFY_V390_SOURCE_FRESH_WINDOWS_CMD.cmd",
@@ -666,11 +616,6 @@
       "size_bytes": 244
     },
     {
-      "path": "RUN_203_OPEN_V400_STUDIO_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "a9b77b96ae52fbf845afd9f7aff09c0c059eebec4a7e3a803c3214da3aa914ba",
-      "size_bytes": 232
-    },
-    {
       "path": "RUN_204_VERIFY_V410_SOURCE_FRESH_WINDOWS_CMD.cmd",
       "sha256": "49a48d054692dde0581f5825977e65e07484a71f77fe0c2aedb9b9de95252255",
       "size_bytes": 401
@@ -684,11 +629,6 @@
       "path": "RUN_206_BENCHMARK_V410_FRESH_WINDOWS_CMD.cmd",
       "sha256": "5fe8caabaf1e3966a2fc3d1601080d89a41e5558b878a5e19349a8c1055e7f49",
       "size_bytes": 243
-    },
-    {
-      "path": "RUN_207_OPEN_V410_STUDIO_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "faaf041749540773977ba253caf055cff7b6e40b266600d5c3415e2d0cfe728c",
-      "size_bytes": 237
     },
     {
       "path": "RUN_208_VERIFY_V420_SOURCE_FRESH_WINDOWS_CMD.cmd",
@@ -706,11 +646,6 @@
       "size_bytes": 562
     },
     {
-      "path": "RUN_210_OPEN_V420_STUDIO_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "e68bf47f576d1d65614a8d08442aef7b45cc5199ed595bbcaf101eaddc882197",
-      "size_bytes": 226
-    },
-    {
       "path": "RUN_211_SMOKE_V420_DOMAIN_MODELS_FRESH_WINDOWS_CMD.cmd",
       "sha256": "79dd4e16dd2997a31c44f51989b85750318580d3da5fc7e15b778a3d8a00fdde",
       "size_bytes": 228
@@ -726,11 +661,6 @@
       "size_bytes": 329
     },
     {
-      "path": "RUN_214_OPEN_V430_STUDIO_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "67e9df225df1e9f07eab92779e8cbe59a290c18d18063178a6cade6d62e747e1",
-      "size_bytes": 228
-    },
-    {
       "path": "RUN_215_BENCHMARK_V430_FRESH_WINDOWS_CMD.cmd",
       "sha256": "2d6ed7b61aa1f28d650f5ffbe711cc1d54a76d8226859458ac24434e0d7ff292",
       "size_bytes": 234
@@ -744,11 +674,6 @@
       "path": "RUN_217_VERIFY_V440_QUICK_WINDOWS_CMD.cmd",
       "sha256": "dad544cf2619ba4d81065f8c9267f1b00455d02d1f3acf8f7ebfde14eff417a5",
       "size_bytes": 329
-    },
-    {
-      "path": "RUN_218_OPEN_V440_STUDIO_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "ebc03a56c6ca9c3c5cc6caec6ff86ffb0716b97fcbc6e2fa6fda7d68e68ae21a",
-      "size_bytes": 242
     },
     {
       "path": "RUN_219_BENCHMARK_V440_FRESH_WINDOWS_CMD.cmd",
@@ -831,9 +756,49 @@
       "size_bytes": 1239
     },
     {
+      "path": "RUN_233_VERIFY_V500A_QUICK_WINDOWS_CMD.cmd",
+      "sha256": "66931e2a3792fe7eabe81fe96473eee6ca85744a840dfb266454d18376474edc",
+      "size_bytes": 466
+    },
+    {
+      "path": "RUN_234_TEMPORAL_RESEARCH_V500A_WINDOWS.ps1",
+      "sha256": "de4256c00ed03c68733ced9e58403b4de0be727eac1d1ccc1021819cd3473686",
+      "size_bytes": 1345
+    },
+    {
+      "path": "RUN_235_VERIFY_V500B_QUICK_WINDOWS_CMD.cmd",
+      "sha256": "0c727c97c962e56fbf4393edf2266bd69feb3cd60a2c0398a8e5827d77fd6ef4",
+      "size_bytes": 466
+    },
+    {
+      "path": "RUN_236_INTERACTION_RESEARCH_V500B_WINDOWS.ps1",
+      "sha256": "a3919dda795bb3f022622a1dfa753a06466e1063bde301a6164e01d0471cc6d8",
+      "size_bytes": 1253
+    },
+    {
+      "path": "RUN_237_VERIFY_V500C_QUICK_WINDOWS_CMD.cmd",
+      "sha256": "5163e36fac535d7eef6bcc18afe62ee7b8a5f38e7695ee8692603e9bc9a64cc7",
+      "size_bytes": 466
+    },
+    {
+      "path": "RUN_238_SUMMARY_RESEARCH_V500C_WINDOWS.ps1",
+      "sha256": "f87de98b18c6bfc558f3270522e4789a5f40239af473306f48c1f97232bdbd26",
+      "size_bytes": 1795
+    },
+    {
+      "path": "RUN_239_VERIFY_V500D_QUICK_WINDOWS_CMD.cmd",
+      "sha256": "f53aafca843005500db28d5308775be8df8a4c96b3c048feac17babd7feb52dd",
+      "size_bytes": 456
+    },
+    {
       "path": "RUN_23_VERIFY_PRETRAINED_INFERENCE_FOUNDATION_FRESH_WINDOWS_CMD.cmd",
       "sha256": "7c81b9ac4a75ae5e1030fb65a8800161f33121dac7cb38267fb4dcc0766ec96d",
       "size_bytes": 467
+    },
+    {
+      "path": "RUN_240_HELDOUT_PREFLIGHT_V500D_WINDOWS.ps1",
+      "sha256": "4f99d4e64e425f444ef32a90ee4611cf83756eee468aca5df9b0d3f482c92f7d",
+      "size_bytes": 1404
     },
     {
       "path": "RUN_24_VERIFY_V060_FOUNDATION_FRESH_WINDOWS_CMD.cmd",
@@ -846,21 +811,6 @@
       "size_bytes": 530
     },
     {
-      "path": "RUN_26_GENERIC_PREVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "09c5d3d86454401a90e0ced74161652cd2c00b15ece5896ba333f22c9ed1c970",
-      "size_bytes": 223
-    },
-    {
-      "path": "RUN_27_GENERIC_PREVIEW_MP4_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "c19ad7bb6b3020e5ced0e9bb190909855924085d52481adc5f4889eb6ea8e44f",
-      "size_bytes": 543
-    },
-    {
-      "path": "RUN_28_COMPARE_GENERIC_WITH_BASELINE_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "6a9a1edb7d462f946671f56521f1dd9d4ef8645b615035c0d543af0c13a1a63d",
-      "size_bytes": 222
-    },
-    {
       "path": "RUN_29_DOWNLOAD_OFFICIAL_EPIC_TSM_WINDOWS.ps1",
       "sha256": "1a60f30c21a25b80803751da64b164132e3d9881bc8c30c0c7391c11712933c7",
       "size_bytes": 2755
@@ -869,21 +819,6 @@
       "path": "RUN_30_VERIFY_V070_FOUNDATION_FRESH_WINDOWS_CMD.cmd",
       "sha256": "3be867815288ebfc6d11e5465f373bbedc9ebea91fc6ac52667a2cbaa643a21e",
       "size_bytes": 502
-    },
-    {
-      "path": "RUN_31_DIVERSE_PREVIEW_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "2a704587441455b9575ab563994a4abcfb46cc6e62c7e4adb090c681fa42a7d2",
-      "size_bytes": 220
-    },
-    {
-      "path": "RUN_32_RENDER_DIVERSE_MP4_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "6af2944fe503d3be4343ffccc7f17f5e07d181f4f3b90d01a934a72f343e2b6b",
-      "size_bytes": 496
-    },
-    {
-      "path": "RUN_33_THREE_WAY_COMPARE_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "f467266b1f6f001996ed722ecdf51ac991d7d9ba19ee3bccc0aae5405a7c64aa",
-      "size_bytes": 214
     },
     {
       "path": "RUN_34_EPIC_TSM_ASSET_GATE_FRESH_WINDOWS_CMD.cmd",
@@ -1011,11 +946,6 @@
       "size_bytes": 249
     },
     {
-      "path": "RUN_58_OPEN_ACTION_REVIEW_V100_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "a62e8de4b60923610b4d7733c22e84458fa77fa09bbfe69a0672bad606d9349d",
-      "size_bytes": 276
-    },
-    {
       "path": "RUN_59_RENDER_LABELED_MP4_V100_FRESH_WINDOWS_CMD.cmd",
       "sha256": "0c7115b4c3032b30cec44e99c9e8093be42cbbce49c1403cd3ef7806cb7b4b60",
       "size_bytes": 618
@@ -1039,11 +969,6 @@
       "path": "RUN_63_POSTHOC_MODEL_EVALUATION_V110_FRESH_WINDOWS_CMD.cmd",
       "sha256": "d3b17eea2b379efd478911347f2f3a24e9f0fc189581484bdd89c6faf9f17bbe",
       "size_bytes": 354
-    },
-    {
-      "path": "RUN_64_OPEN_PERFORMANCE_DASHBOARD_V110_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "d804c140515a150fe8e261c2f3cd554959b2e4c359d0760ac43872c40fcb9e25",
-      "size_bytes": 281
     },
     {
       "path": "RUN_65_AUDIT_MODEL_STATISTICS_V110_FRESH_WINDOWS_CMD.cmd",
@@ -1076,11 +1001,6 @@
       "size_bytes": 575
     },
     {
-      "path": "RUN_71_OPEN_TEMPORAL_DASHBOARD_V120_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "b68504e57891e54893975702044bd4ea683326f6610cc70b08fc95bcbf1f2b33",
-      "size_bytes": 293
-    },
-    {
       "path": "RUN_72_VERIFY_V130_SOURCE_FRESH_WINDOWS_CMD.cmd",
       "sha256": "16d0abec207277751e92dc4e09c394fee2a64128fefc61b1383d3826c7edd329",
       "size_bytes": 406
@@ -1094,11 +1014,6 @@
       "path": "RUN_74_AUDIT_TEMPORAL_ERRORS_V130_FRESH_WINDOWS_CMD.cmd",
       "sha256": "38c5944b0cc4f1102ab52d67c37abd924b1f90d7bafdfb73295760ee5bd13025",
       "size_bytes": 253
-    },
-    {
-      "path": "RUN_75_OPEN_TEMPORAL_ERROR_DASHBOARD_V130_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "cf743cbd5477bbad854b4ceb355ed02cae4dd02542659d22e7e944d5496dbe51",
-      "size_bytes": 269
     },
     {
       "path": "RUN_76_VERIFY_V140_SOURCE_FRESH_WINDOWS_CMD.cmd",
@@ -1119,11 +1034,6 @@
       "path": "RUN_79_AUDIT_PERFORMANCE_V140_FRESH_WINDOWS_CMD.cmd",
       "sha256": "1856c7876a6f63372f678ea685f462add7be457fa3b19d5826a2a81ea2b8682a",
       "size_bytes": 251
-    },
-    {
-      "path": "RUN_80_OPEN_ML_DASHBOARD_V140_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "95feb9f3c1da00373b0ac1eed11ca50fac4ba3324a54ca9c25af2b3ee448476b",
-      "size_bytes": 323
     },
     {
       "path": "RUN_81_PARTICIPANT_BENCHMARK_V140_FRESH_WINDOWS_CMD.cmd",
@@ -1164,11 +1074,6 @@
       "path": "RUN_87_AUDIT_RERANKER_V150_FRESH_WINDOWS_CMD.cmd",
       "sha256": "6013f9629595184924cac4bd7a37f2883aa3dfb70e733352a78b18f717469b4c",
       "size_bytes": 426
-    },
-    {
-      "path": "RUN_88_OPEN_RESEARCH_TRIAGE_V150_FRESH_WINDOWS_CMD.cmd",
-      "sha256": "25b99dd757a226119cbd926f726b2caf6d4f327d49b38a2cd1fc6aa9680e346f",
-      "size_bytes": 287
     },
     {
       "path": "RUN_89_VERIFY_V160_SOURCE_FRESH_WINDOWS_CMD.cmd",
@@ -1286,11 +1191,6 @@
       "size_bytes": 16372
     },
     {
-      "path": "docs/HISTORICAL_README.md",
-      "sha256": "128863a570c6dc2d105e36edc9a08a92b426c88db34f22e26ee4054651af966c",
-      "size_bytes": 27205
-    },
-    {
       "path": "docs/INSTALL_AND_UPDATES.md",
       "sha256": "4873bacee165a3bc303a5d8c8b963d97883a121f64306bac7398cdb0b637020e",
       "size_bytes": 2516
@@ -1342,8 +1242,8 @@
     },
     {
       "path": "docs/V090_EPIC_FULL_VIDEO_AND_SUMMARY.md",
-      "sha256": "288eed2fda81db63dbb2796307f10cdc48ca03549e371adca9eb62e97e8f7e74",
-      "size_bytes": 5227
+      "sha256": "aa65d8873d773e6b0aa6b1adda3aa5d04df9ac58b5f022913fef2371d713004b",
+      "size_bytes": 5229
     },
     {
       "path": "docs/V091_PROVENANCE_AND_ACCEPTANCE.md",
@@ -1586,6 +1486,46 @@
       "size_bytes": 3312
     },
     {
+      "path": "docs/V500A_PORTABLE_RESULTS.json",
+      "sha256": "1de25098821b8ba278c2aed084c2a381d65181b47843529e3d4b1ed44ce7fcbc",
+      "size_bytes": 774
+    },
+    {
+      "path": "docs/V500A_TEMPORAL_RECOGNITION.md",
+      "sha256": "c76c3ea424c135e79ecfd81fee99fccba1fff8b4386a5fc193cf13ea37cdcbf3",
+      "size_bytes": 4250
+    },
+    {
+      "path": "docs/V500B_INTERACTION_RECOGNITION.md",
+      "sha256": "ab11a39ab713465ab485ad321cd2335b03193627f38e4caa9eb54416ce91df8c",
+      "size_bytes": 4454
+    },
+    {
+      "path": "docs/V500B_PORTABLE_RESULTS.json",
+      "sha256": "30fcea196c5462ec19ab2613afc7f60af86d58323afb5828f0845359f4b71ff0",
+      "size_bytes": 1144
+    },
+    {
+      "path": "docs/V500C_PORTABLE_RESULTS.json",
+      "sha256": "0463a4f4ac38553abc516a4a39774c7176a39f422e6bfd315df579270374399e",
+      "size_bytes": 5096
+    },
+    {
+      "path": "docs/V500C_SEMANTIC_SUMMARY.md",
+      "sha256": "8b02a0939734bad5535d52a85895212898987cf27a19ace628f538d839727aaf",
+      "size_bytes": 4816
+    },
+    {
+      "path": "docs/V500D_HELDOUT_VALIDATION.md",
+      "sha256": "37f73bdb598ee816b766afce3ebb707c8f154a8a72583afd137d456fdacf12b8",
+      "size_bytes": 8420
+    },
+    {
+      "path": "docs/V500D_PORTABLE_REPLAY.json",
+      "sha256": "1f9893c6e2a4a271abae95b37b64a247026396ddb91f2c1e0ab59eeb85515fb4",
+      "size_bytes": 461
+    },
+    {
       "path": "docs/VIDEO_PIPELINE_V030.md",
       "sha256": "db467c266ca3c4402e0e6dc377d9c4f4b04eb874f3a052eddcaeab1a6035e3b7",
       "size_bytes": 4129
@@ -1596,19 +1536,24 @@
       "size_bytes": 2846
     },
     {
+      "path": "research/RESULTS_V050.md",
+      "sha256": "f4d3bfe4d52d173be8a8cf24b5e9360cd1b2f7d4290000064cde7fee94d8181a",
+      "size_bytes": 6209
+    },
+    {
       "path": "research/findings/AUDIT.json",
       "sha256": "dacdd3eba049c0798b5fd58f3c21f468cf64f6c9caea83c624c2488ddf1ec9b4",
       "size_bytes": 1122
     },
     {
       "path": "research/findings/PROVENANCE.json",
-      "sha256": "8b7da239a1fbd3afc52009ded0206f0f5f494f403956a6f43cca736ccfa1f8b8",
-      "size_bytes": 20763
+      "sha256": "975488fbce6050b4be50d94e10aaec31005ade902b806239c63c44a54f058a24",
+      "size_bytes": 24436
     },
     {
       "path": "research/findings/README.md",
-      "sha256": "eb323108b0b8ee61203e7088dfe9b7035c3686aac99c25bbf143f7587d9891fc",
-      "size_bytes": 1069
+      "sha256": "261d5543bd7e38cce252efdf4f0d2ee20c934879a079635f32a038e4a5c9dcc4",
+      "size_bytes": 1183
     },
     {
       "path": "research/findings/v0.35.0/README.md",
@@ -1836,9 +1781,64 @@
       "size_bytes": 2510637
     },
     {
+      "path": "research/findings/v0.50A/fold_provenance.json",
+      "sha256": "6d7c82ef3c1ed91278e00200827d872ee759b20c547ede8ec830f81b7067f779",
+      "size_bytes": 20205
+    },
+    {
+      "path": "research/findings/v0.50A/native_score.json",
+      "sha256": "6002c0992ba365aff5ce0a559d25a3ef1cb1317acaa8677c1e2e91ba89e6a6cc",
+      "size_bytes": 2048458
+    },
+    {
+      "path": "research/findings/v0.50B/fold_provenance.json",
+      "sha256": "05441399000a955eba844d1efbc8108790d1de3e76a131a5e0c3125b498ecc86",
+      "size_bytes": 20002
+    },
+    {
+      "path": "research/findings/v0.50B/native_score.json",
+      "sha256": "db0a597c5f30e0911db7acb17891aec3a4159b84f4e14815e243a8473ea2297e",
+      "size_bytes": 2018074
+    },
+    {
+      "path": "research/findings/v0.50C/native_score.json",
+      "sha256": "5711485ac30803a2cb47006546d69673d457bd51511d2caf8f3aaf752aa64166",
+      "size_bytes": 34247
+    },
+    {
+      "path": "research/findings/v0.50C/plan_provenance.json",
+      "sha256": "f2f47193955a8701dab3faf96888955e996f499c4a7d0b59a603e2ebc06b034c",
+      "size_bytes": 2113
+    },
+    {
+      "path": "research/findings/v0.50D/frozen_protocol.json",
+      "sha256": "2a3aba82e677905b4d6221eb6573fad739b0275ef3161b444ec1d66edb78be63",
+      "size_bytes": 4536
+    },
+    {
+      "path": "research/findings/v0.50D/native_score.json",
+      "sha256": "f7d8f7a072bfc30cb974da8538948bfd342b89e749c2b6d04702be05c14a1011",
+      "size_bytes": 199421
+    },
+    {
+      "path": "research/findings/v0.50_recognition_metrics.csv",
+      "sha256": "1b8e876d13ed3c850c131807e850d330e2a0d244fb06f90c3b4dfa409262a745",
+      "size_bytes": 4282
+    },
+    {
+      "path": "research/findings/v0.50_summary_metrics.csv",
+      "sha256": "e64771665e15a10d520ccd514189a2bacdbe90408c9460ee2970a04a8379a137",
+      "size_bytes": 2331
+    },
+    {
       "path": "research/reproduction/input_fingerprints.json",
       "sha256": "feda711c5c04787e02e1a80bfe0a772b285568a4d04c99b0e82c5db943605af0",
       "size_bytes": 824
+    },
+    {
+      "path": "research/reproduction/retired_legacy_files.json",
+      "sha256": "85189e7ba90cb28572b01acbbea487ecbdccad2ea54c2f2281517a35b320a695",
+      "size_bytes": 5566
     },
     {
       "path": "research/reproduction/upstream_v049_release_manifest.json",
@@ -1846,9 +1846,24 @@
       "size_bytes": 104601
     },
     {
+      "path": "research/reproduction/upstream_v050d_hf2_release_manifest.json",
+      "sha256": "343cbd20c44772188e47c2c08e0b1b37eb5673e59781ecbf9527b56c38d05177",
+      "size_bytes": 109617
+    },
+    {
+      "path": "research/reproduction/v050_evidence_index.json",
+      "sha256": "16ec5ea788320b0309872fa2e95c7e970af18218d917e591981d431dddc3d67a",
+      "size_bytes": 2207
+    },
+    {
       "path": "research/reproduction/v450_benchmark_plan.json",
       "sha256": "13b0135af3759edb029c00f343c02802bb351dae8a87733549579f25239d40ac",
       "size_bytes": 2937
+    },
+    {
+      "path": "research/stage_publication.py",
+      "sha256": "2ecf0fc882cde7c608008e09c056847d1024424e54a6fa11a2d59eee2d18558a",
+      "size_bytes": 3659
     },
     {
       "path": "research/v350_stage_a/README.md",
@@ -1877,8 +1892,8 @@
     },
     {
       "path": "research/verify_publication.py",
-      "sha256": "b638ee9b5aa7a5b1fdb124784b3625018bafd014d559a353badd429434142fce",
-      "size_bytes": 1729
+      "sha256": "515a231ae1f5a3ae9e5f72233b02278e438ab870ba53b7ba78de6dcc26ba6b2f",
+      "size_bytes": 4694
     },
     {
       "path": "scripts/acquire_metadata.py",
@@ -2151,6 +2166,26 @@
       "size_bytes": 730
     },
     {
+      "path": "scripts/research_v500a.py",
+      "sha256": "96deb823ed2bf9b2fb523ecf6b8eff1432431e4c9b969ffd20672296244cf893",
+      "size_bytes": 622
+    },
+    {
+      "path": "scripts/research_v500b.py",
+      "sha256": "0dd869106ccc7b3dcadcf1fcb5fb8ad4c591fbd288987cc2d41f1a00893f0706",
+      "size_bytes": 625
+    },
+    {
+      "path": "scripts/research_v500c.py",
+      "sha256": "6c51ec529682d27cf13e26111a2317e37125ad5410315ad1d4a521b155c8abb4",
+      "size_bytes": 1371
+    },
+    {
+      "path": "scripts/research_v500d.py",
+      "sha256": "cafdf9003c8ce1723b68822c04465c94489a7702235f4e0f24c497e369d0abf0",
+      "size_bytes": 3095
+    },
+    {
       "path": "scripts/run_diverse_preview_v070.py",
       "sha256": "f6bb6f9db0abdd901240fa05e96272ddaee7cfadb8b60e1e08a31657dab80821",
       "size_bytes": 3596
@@ -2406,31 +2441,6 @@
       "size_bytes": 14363
     },
     {
-      "path": "src/actionlens/desktop_v400.py",
-      "sha256": "67c779b7dd1cef2846cfcbd623ef153a6caa4940490c066ec46f6cecef791abd",
-      "size_bytes": 5233
-    },
-    {
-      "path": "src/actionlens/desktop_v410.py",
-      "sha256": "8b98f2ae36e9917d76df4210d541c5e72b017f74e1736625a4ceb4fdf910b174",
-      "size_bytes": 5018
-    },
-    {
-      "path": "src/actionlens/desktop_v420.py",
-      "sha256": "76dd6dff07da8af143d58f6b04592a1b7cfec90cdb5706d3cb0ec3212d0c883a",
-      "size_bytes": 5291
-    },
-    {
-      "path": "src/actionlens/desktop_v430.py",
-      "sha256": "37eb9e08194a268b779d7d68bd62386bf233e8174f3a8175421600e4905e6fb5",
-      "size_bytes": 5568
-    },
-    {
-      "path": "src/actionlens/desktop_v440.py",
-      "sha256": "646bbb90077b7106287c2e5adbdd4ace2bbc04c7e63d665fd0bab5ffca56c43e",
-      "size_bytes": 5583
-    },
-    {
       "path": "src/actionlens/desktop_v460.py",
       "sha256": "5f1d74231bdc33ce7aaef46647b5483c47f000f99e6e41806445b7b1b21734e0",
       "size_bytes": 5583
@@ -2581,6 +2591,11 @@
       "size_bytes": 19107
     },
     {
+      "path": "src/actionlens/interaction_v500b.py",
+      "sha256": "64cea3a73eb608be6ecb70ab38b15dfe6dfc04c0c3a3d850d48777a07cd4b0e6",
+      "size_bytes": 18121
+    },
+    {
       "path": "src/actionlens/label_pack_v420.py",
       "sha256": "20b1f09a147559a2b1ffec5da1554428de676b9ab8bcf4a1bb059fd9a5dc73ad",
       "size_bytes": 4888
@@ -2711,6 +2726,11 @@
       "size_bytes": 6008
     },
     {
+      "path": "src/actionlens/review_v500c.py",
+      "sha256": "80c074a0376b83beacbbf0ec6261c8b98bc863ff32c9e2b06ba55a7bf794b7d5",
+      "size_bytes": 6066
+    },
+    {
       "path": "src/actionlens/second_batch_v280.py",
       "sha256": "c808cd3816240f395dca0b478d6eaa2c7c5346491b633a5e119f618a199107f3",
       "size_bytes": 8728
@@ -2776,6 +2796,11 @@
       "size_bytes": 14880
     },
     {
+      "path": "src/actionlens/summary_v500c.py",
+      "sha256": "9897f90403627960a620cb6de38d5850c1ebbec8a006601a5c49319aef2af291",
+      "size_bytes": 11470
+    },
+    {
       "path": "src/actionlens/temporal_context_v200.py",
       "sha256": "0d353ca43e53bfbb14ff5cd841b983c962bfd91615d192c45bd89528df0cd027",
       "size_bytes": 12920
@@ -2789,6 +2814,11 @@
       "path": "src/actionlens/temporal_refinement_v120.py",
       "sha256": "cfe28bff2e8b7ba13c123e13ce7d19cf87d05f2de427a0f408eaca3c1726a2db",
       "size_bytes": 5502
+    },
+    {
+      "path": "src/actionlens/temporal_v500a.py",
+      "sha256": "cfef7f48b12281772049976a5065d8018eafabd0248902fb9d804da567efa894",
+      "size_bytes": 16928
     },
     {
       "path": "src/actionlens/third_cache_v320.py",
@@ -2809,6 +2839,11 @@
       "path": "src/actionlens/tsm_checkpoint_diagnostics_v081.py",
       "sha256": "b69ff8874366030d938ae5730ce1efd34b989dbc6d58282e1273baff5cefa307",
       "size_bytes": 6755
+    },
+    {
+      "path": "src/actionlens/validation_v500d.py",
+      "sha256": "596d6858dd953ee804773a6271c4ea4d017035dd7b1281b064bb953a626d4125",
+      "size_bytes": 23800
     },
     {
       "path": "src/actionlens/video_baseline.py",
@@ -3144,8 +3179,69 @@
       "path": "tests/test_v490_advanced.py",
       "sha256": "cb9d1451a41f7004b7bbba1da1845b13abbefd04fb9cf2fccd496041818c7f65",
       "size_bytes": 4267
+    },
+    {
+      "path": "tests/test_v500a_temporal.py",
+      "sha256": "a5105207aeb2f1cb3a20e7746abcd4462810ea5b1a833684d32fd40519735543",
+      "size_bytes": 4548
+    },
+    {
+      "path": "tests/test_v500b_interaction.py",
+      "sha256": "c8ff5298dcdb82507816e7370e46bd10b1ebb7e1bbca762e8910e78df6050f8a",
+      "size_bytes": 5451
+    },
+    {
+      "path": "tests/test_v500c_summary.py",
+      "sha256": "00ff3ee10dc35cac9d6ab975d1ab6aaf86ee45f3ec5daa734f3885ee6c34a819",
+      "size_bytes": 3405
+    },
+    {
+      "path": "tests/test_v500d_validation.py",
+      "sha256": "690b043808c24216290fa838467081d2f5e0bc2b1c57bcacc14e5b58e7bdd78b",
+      "size_bytes": 11108
     }
   ],
-  "source_sha256": "7908064c4ef62bdecc6a2639d482b3a2a02109b1ea6a1947a65ec1855e98c4c7",
-  "source_version": "0.49.0"
+  "modified_upstream_paths": [
+    ".gitignore",
+    "PROJECT_VERSION.txt",
+    "README.md",
+    "RELEASE_NOTES.md",
+    "docs/V090_EPIC_FULL_VIDEO_AND_SUMMARY.md"
+  ],
+  "publication_version": "0.50.0",
+  "retired_upstream_paths": [
+    "RUN_101_OPEN_ML_DIAGNOSTICS_V170_FRESH_WINDOWS_CMD.cmd",
+    "RUN_106_OPT_IN_GPU_HEAD_FINETUNE_V180_FRESH_WINDOWS_CMD.cmd",
+    "RUN_108_OPEN_RECOGNITION_ATLAS_V180_FRESH_WINDOWS_CMD.cmd",
+    "RUN_114_OPT_IN_TRAIN_ONLY_LOPO_V190_FRESH_WINDOWS_CMD.cmd",
+    "RUN_116_OPEN_FAILURE_DASHBOARD_V190_FRESH_WINDOWS_CMD.cmd",
+    "RUN_183_OPEN_V350_REVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_187_OPEN_V360_REVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_188_RENDER_V360_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_192_RENDER_V370_AUDIO_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_196_RENDER_V380_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_203_OPEN_V400_STUDIO_FRESH_WINDOWS_CMD.cmd",
+    "RUN_207_OPEN_V410_STUDIO_FRESH_WINDOWS_CMD.cmd",
+    "RUN_210_OPEN_V420_STUDIO_FRESH_WINDOWS_CMD.cmd",
+    "RUN_214_OPEN_V430_STUDIO_FRESH_WINDOWS_CMD.cmd",
+    "RUN_218_OPEN_V440_STUDIO_FRESH_WINDOWS_CMD.cmd",
+    "RUN_26_GENERIC_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_27_GENERIC_PREVIEW_MP4_FRESH_WINDOWS_CMD.cmd",
+    "RUN_28_COMPARE_GENERIC_WITH_BASELINE_FRESH_WINDOWS_CMD.cmd",
+    "RUN_31_DIVERSE_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+    "RUN_32_RENDER_DIVERSE_MP4_FRESH_WINDOWS_CMD.cmd",
+    "RUN_33_THREE_WAY_COMPARE_FRESH_WINDOWS_CMD.cmd",
+    "RUN_58_OPEN_ACTION_REVIEW_V100_FRESH_WINDOWS_CMD.cmd",
+    "RUN_64_OPEN_PERFORMANCE_DASHBOARD_V110_FRESH_WINDOWS_CMD.cmd",
+    "RUN_71_OPEN_TEMPORAL_DASHBOARD_V120_FRESH_WINDOWS_CMD.cmd",
+    "RUN_75_OPEN_TEMPORAL_ERROR_DASHBOARD_V130_FRESH_WINDOWS_CMD.cmd",
+    "RUN_80_OPEN_ML_DASHBOARD_V140_FRESH_WINDOWS_CMD.cmd",
+    "RUN_88_OPEN_RESEARCH_TRIAGE_V150_FRESH_WINDOWS_CMD.cmd",
+    "src/actionlens/desktop_v400.py",
+    "src/actionlens/desktop_v410.py",
+    "src/actionlens/desktop_v420.py",
+    "src/actionlens/desktop_v430.py",
+    "src/actionlens/desktop_v440.py"
+  ],
+  "upstream_release": "0.50.0-d-hf2"
 }

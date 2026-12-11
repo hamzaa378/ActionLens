@@ -1,0 +1,776 @@
+{
+  "annotation_sha256": "2d692435e217a3fb199e094d034ac051ddcd685f97e7b83f444c12183d53f162",
+  "automatic_promotion": false,
+  "benchmark_plan_sha256": "e133380719287b685fd664efc4943186b99487d92050418e68e3fe1de85c8f9f",
+  "cache_hashes": {
+    "P21_01": "8ae3f8433ad03cc0c228adef866c22f6fb347b27ccefd0b110242941d0402821",
+    "P22_103": "6a142754136ac74bd8259c0c3f46d18335218263dcf26dde24c9d34f35bc6122",
+    "P24_07": "db66fda2a276556d893642ce9a1c14d6b4d75c41600a320fb5d5c7f2f5bc11f4",
+    "P28_111": "fa6e37e4c36deb75488770188cc2017052ce6dee2993f517039c447111783e02",
+    "P30_101": "b09ef8062bab07ae10976d5204ee7cfdf084d8d443979606a3c89f5799aecb53"
+  },
+  "contact_validated": false,
+  "dependencies": {
+    "advanced_v490.py": "eeb5cd329c31711ec161a566e92f5813f0292c19d2f09fc775b8563b364d59ce",
+    "interaction_detection_v370.py": "d5bfd70ee35081be888ca4e1f3d43eece8d91bf9ad61b4ae02c222275e478219",
+    "learned_v480.py": "301f3e1dac20939f596c270b270e8f13e86b7653f94f72f80c2af89e7056490d",
+    "semantic_summary_v380.py": "e88e92e8a0017578cdc33ebae609a4bd75b4ea162ead27a820448491e1db3295"
+  },
+  "detector_hashes": {
+    "P21_01": "b4ce7237fff745aa24555ea554837e7ef03dfa8ad48c851a58c5accc3ecbf907",
+    "P22_103": "48574fd876271112038bf33f877d36533631feee854220518ae54c9fbfa987a9",
+    "P24_07": "7d7880465d223f49b480f756932789597dc0d55972adf780cdc8326825ad89a7",
+    "P28_111": "79a912678f0785b2ae35c25fddf84777354fae54569656d53d990f10a3f18974",
+    "P30_101": "33cb8f8b10f243b66bdc0c455988be3a2b8fcd59cbd04d147a93d9d40348cc90"
+  },
+  "feature_cache_hits": {
+    "P21_01": true,
+    "P22_103": true,
+    "P24_07": true,
+    "P28_111": true,
+    "P30_101": true
+  },
+  "folds": {
+    "P21_01": {
+      "calibration": {
+        "context_residual": [
+          0.24499786502645216,
+          1.0221940098114677
+        ],
+        "equal_scale": [
+          0.5442649546634979,
+          1.0877183076313846
+        ],
+        "factorized": [
+          0.27203746958891606,
+          1.0021782318951704
+        ],
+        "interaction_guarded": [
+          0.27203746958891606,
+          1.0021782318951704
+        ],
+        "interaction_residual": [
+          0.23228721117285347,
+          1.0281956197774402
+        ],
+        "interaction_strict": [
+          0.27203746958891606,
+          1.0021782318951704
+        ],
+        "reference": [
+          0.26832446586967573,
+          0.9545694601063194
+        ]
+      },
+      "hard_negative_pairs": {
+        "context": {
+          "P22_103": 2760,
+          "P24_07": 3190,
+          "P28_111": 2905,
+          "P30_101": 2175
+        },
+        "interaction": {
+          "P22_103": 2760,
+          "P24_07": 3190,
+          "P28_111": 2905,
+          "P30_101": 2175
+        }
+      },
+      "held_out": "P21_01",
+      "inner_folds": [
+        {
+          "training": [
+            "P24_07",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P22_103",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P28_111"
+        },
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy_f1_map": {
+        "context_residual": [
+          0.6350560240710258,
+          0.5057066184632231,
+          0.417958
+        ],
+        "equal_scale": [
+          0.628410469875092,
+          0.5153827702696929,
+          0.42878099999999997
+        ],
+        "factorized": [
+          0.6390984757345736,
+          0.5125797752998887,
+          0.41877775
+        ],
+        "interaction_guarded": [
+          0.6390984757345736,
+          0.5125797752998887,
+          0.41877775
+        ],
+        "interaction_residual": [
+          0.6326382927508555,
+          0.50260911753044,
+          0.41359175000000004
+        ],
+        "interaction_strict": [
+          0.6390984757345736,
+          0.5125797752998887,
+          0.41877775
+        ],
+        "reference": [
+          0.5979057785800117,
+          0.43350581697291884,
+          0.343726
+        ]
+      },
+      "inner_utility": {
+        "context_residual": 0.5528315975744799,
+        "equal_scale": 0.5545762660184539,
+        "factorized": 0.5570787204572534,
+        "interaction_guarded": 0.5570787204572534,
+        "interaction_residual": 0.5498202316345597,
+        "interaction_strict": 0.5570787204572534,
+        "reference": 0.49774983438188153
+      },
+      "selected_method": "factorized",
+      "training": [
+        "P22_103",
+        "P24_07",
+        "P28_111",
+        "P30_101"
+      ]
+    },
+    "P22_103": {
+      "calibration": {
+        "context_residual": [
+          0.10372466007047498,
+          1.018966074099672
+        ],
+        "equal_scale": [
+          0.31227383830763095,
+          1.1019996207299547
+        ],
+        "factorized": [
+          0.15442021316243515,
+          0.9874870682415828
+        ],
+        "interaction_guarded": [
+          0.15442021316243515,
+          0.9874870682415828
+        ],
+        "interaction_residual": [
+          0.11175315035989881,
+          1.0168464214394957
+        ],
+        "interaction_strict": [
+          0.15442021316243515,
+          0.9874870682415828
+        ],
+        "reference": [
+          0.16660314391462877,
+          1.0049949844461274
+        ]
+      },
+      "hard_negative_pairs": {
+        "context": {
+          "P21_01": 2105,
+          "P24_07": 3190,
+          "P28_111": 2910,
+          "P30_101": 2175
+        },
+        "interaction": {
+          "P21_01": 2105,
+          "P24_07": 3190,
+          "P28_111": 2910,
+          "P30_101": 2175
+        }
+      },
+      "held_out": "P22_103",
+      "inner_folds": [
+        {
+          "training": [
+            "P24_07",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P28_111"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy_f1_map": {
+        "context_residual": [
+          0.5592900653951907,
+          0.44246381931704837,
+          0.39039725000000003
+        ],
+        "equal_scale": [
+          0.5456182620828842,
+          0.46035287629133936,
+          0.40603500000000003
+        ],
+        "factorized": [
+          0.5668812897341654,
+          0.4454526422782302,
+          0.393508
+        ],
+        "interaction_guarded": [
+          0.5668812897341654,
+          0.4454526422782302,
+          0.393508
+        ],
+        "interaction_residual": [
+          0.5602750491600673,
+          0.44028546093970145,
+          0.38916850000000003
+        ],
+        "interaction_strict": [
+          0.5668812897341654,
+          0.4454526422782302,
+          0.393508
+        ],
+        "reference": [
+          0.5338153974164599,
+          0.4055047562925615,
+          0.35118425
+        ]
+      },
+      "inner_utility": {
+        "context_residual": 0.4904636284927098,
+        "equal_scale": 0.4921219939288439,
+        "factorized": 0.49577803755055183,
+        "interaction_guarded": 0.49577803755055183,
+        "interaction_residual": 0.49005686286194405,
+        "interaction_strict": 0.49577803755055183,
+        "reference": 0.4587959755959984
+      },
+      "selected_method": "factorized",
+      "training": [
+        "P21_01",
+        "P24_07",
+        "P28_111",
+        "P30_101"
+      ]
+    },
+    "P24_07": {
+      "calibration": {
+        "context_residual": [
+          0.07284991252887599,
+          1.0024747719178482
+        ],
+        "equal_scale": [
+          0.39836846226733674,
+          1.1427841690008462
+        ],
+        "factorized": [
+          0.11361101853638438,
+          0.9744840608490657
+        ],
+        "interaction_guarded": [
+          0.11361101853638438,
+          0.9744840608490657
+        ],
+        "interaction_residual": [
+          0.08750285277086545,
+          0.9832813236714324
+        ],
+        "interaction_strict": [
+          0.11361101853638438,
+          0.9744840608490657
+        ],
+        "reference": [
+          0.10845858909658469,
+          0.9308431733455128
+        ]
+      },
+      "hard_negative_pairs": {
+        "context": {
+          "P21_01": 2095,
+          "P22_103": 2760,
+          "P28_111": 2910,
+          "P30_101": 2180
+        },
+        "interaction": {
+          "P21_01": 2095,
+          "P22_103": 2760,
+          "P28_111": 2910,
+          "P30_101": 2180
+        }
+      },
+      "held_out": "P24_07",
+      "inner_folds": [
+        {
+          "training": [
+            "P22_103",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P28_111",
+            "P30_101"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P30_101"
+          ],
+          "validation": "P28_111"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P28_111"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy_f1_map": {
+        "context_residual": [
+          0.5622089277830806,
+          0.45232242068916706,
+          0.38712474999999996
+        ],
+        "equal_scale": [
+          0.5594715612500847,
+          0.46177485013478425,
+          0.38652425
+        ],
+        "factorized": [
+          0.56803224171656,
+          0.4541368257230889,
+          0.38473925
+        ],
+        "interaction_guarded": [
+          0.56803224171656,
+          0.4541368257230889,
+          0.38473925
+        ],
+        "interaction_residual": [
+          0.5645817220919529,
+          0.45391538993891134,
+          0.38728225
+        ],
+        "interaction_strict": [
+          0.56803224171656,
+          0.4541368257230889,
+          0.38473925
+        ],
+        "reference": [
+          0.5250746485739939,
+          0.39059694201344236,
+          0.31909825
+        ]
+      },
+      "inner_utility": {
+        "context_residual": 0.4942261400982904,
+        "equal_scale": 0.49557308566547764,
+        "factorized": 0.49720501857520666,
+        "interaction_guarded": 0.49720501857520666,
+        "interaction_residual": 0.4959219280276499,
+        "interaction_strict": 0.49720501857520666,
+        "reference": 0.44353605689102965
+      },
+      "selected_method": "factorized",
+      "training": [
+        "P21_01",
+        "P22_103",
+        "P28_111",
+        "P30_101"
+      ]
+    },
+    "P28_111": {
+      "calibration": {
+        "context_residual": [
+          0.11069805559106118,
+          1.0776476104816495
+        ],
+        "equal_scale": [
+          0.3584645251598993,
+          1.1675965736843177
+        ],
+        "factorized": [
+          0.16292486667179515,
+          1.0348409316950178
+        ],
+        "interaction_guarded": [
+          0.16292486667179515,
+          1.0348409316950178
+        ],
+        "interaction_residual": [
+          0.11025368305199343,
+          1.058162751838091
+        ],
+        "interaction_strict": [
+          0.16292486667179515,
+          1.0348409316950178
+        ],
+        "reference": [
+          0.15908428522885534,
+          1.0557320969853619
+        ]
+      },
+      "hard_negative_pairs": {
+        "context": {
+          "P21_01": 2090,
+          "P22_103": 2755,
+          "P24_07": 3190,
+          "P30_101": 2175
+        },
+        "interaction": {
+          "P21_01": 2090,
+          "P22_103": 2755,
+          "P24_07": 3190,
+          "P30_101": 2175
+        }
+      },
+      "held_out": "P28_111",
+      "inner_folds": [
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P30_101"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P30_101"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P24_07"
+          ],
+          "validation": "P30_101"
+        }
+      ],
+      "inner_mean_accuracy_f1_map": {
+        "context_residual": [
+          0.5475532847577035,
+          0.4314606024563813,
+          0.37105950000000004
+        ],
+        "equal_scale": [
+          0.5393862390723377,
+          0.45208038917540294,
+          0.380653
+        ],
+        "factorized": [
+          0.5556064891031532,
+          0.43672868744811405,
+          0.36676849999999994
+        ],
+        "interaction_guarded": [
+          0.5556064891031532,
+          0.43672868744811405,
+          0.36676849999999994
+        ],
+        "interaction_residual": [
+          0.5478263036925402,
+          0.4289850588327383,
+          0.366888
+        ],
+        "interaction_strict": [
+          0.5556064891031532,
+          0.43672868744811405,
+          0.36676849999999994
+        ],
+        "reference": [
+          0.5203414245894833,
+          0.39530180241523655,
+          0.33405799999999997
+        ]
+      },
+      "inner_utility": {
+        "context_residual": 0.4774267231157661,
+        "equal_scale": 0.48144783628878973,
+        "factorized": 0.4821755507860108,
+        "interaction_guarded": 0.4821755507860108,
+        "interaction_residual": 0.4759862694960915,
+        "interaction_strict": 0.4821755507860108,
+        "reference": 0.4455728530193126
+      },
+      "selected_method": "factorized",
+      "training": [
+        "P21_01",
+        "P22_103",
+        "P24_07",
+        "P30_101"
+      ]
+    },
+    "P30_101": {
+      "calibration": {
+        "context_residual": [
+          0.1256213040439524,
+          1.0354101344857143
+        ],
+        "equal_scale": [
+          0.37961258066794684,
+          1.1222365922331383
+        ],
+        "factorized": [
+          0.16760977255126056,
+          1.0064049894839953
+        ],
+        "interaction_guarded": [
+          0.16760977255126056,
+          1.0064049894839953
+        ],
+        "interaction_residual": [
+          0.1332529473913267,
+          1.0302249327609594
+        ],
+        "interaction_strict": [
+          0.16760977255126056,
+          1.0064049894839953
+        ],
+        "reference": [
+          0.19426389395162094,
+          0.9843028623109388
+        ]
+      },
+      "hard_negative_pairs": {
+        "context": {
+          "P21_01": 2095,
+          "P22_103": 2760,
+          "P24_07": 3185,
+          "P28_111": 2910
+        },
+        "interaction": {
+          "P21_01": 2095,
+          "P22_103": 2760,
+          "P24_07": 3185,
+          "P28_111": 2910
+        }
+      },
+      "held_out": "P30_101",
+      "inner_folds": [
+        {
+          "training": [
+            "P22_103",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P21_01"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P24_07",
+            "P28_111"
+          ],
+          "validation": "P22_103"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P28_111"
+          ],
+          "validation": "P24_07"
+        },
+        {
+          "training": [
+            "P21_01",
+            "P22_103",
+            "P24_07"
+          ],
+          "validation": "P28_111"
+        }
+      ],
+      "inner_mean_accuracy_f1_map": {
+        "context_residual": [
+          0.5725459226017471,
+          0.45311331688750106,
+          0.38509375
+        ],
+        "equal_scale": [
+          0.5524436589082811,
+          0.4635192591706294,
+          0.39804174999999997
+        ],
+        "factorized": [
+          0.578377554689291,
+          0.45125669250873757,
+          0.38475725
+        ],
+        "interaction_guarded": [
+          0.578377554689291,
+          0.45125669250873757,
+          0.38475725
+        ],
+        "interaction_residual": [
+          0.5739902822471216,
+          0.4503928752612364,
+          0.38151675
+        ],
+        "interaction_strict": [
+          0.578377554689291,
+          0.45125669250873757,
+          0.38475725
+        ],
+        "reference": [
+          0.5434901941644273,
+          0.42337360167206955,
+          0.3441045
+        ]
+      },
+      "inner_utility": {
+        "context_residual": 0.4992257063671239,
+        "equal_scale": 0.49488595720532935,
+        "factorized": 0.5015172350972668,
+        "interaction_guarded": 0.5015172350972668,
+        "interaction_residual": 0.4984163537019317,
+        "interaction_strict": 0.5015172350972668,
+        "reference": 0.4675780775838346
+      },
+      "selected_method": "factorized",
+      "training": [
+        "P21_01",
+        "P22_103",
+        "P24_07",
+        "P28_111"
+      ]
+    }
+  },
+  "gpu_inference_calls": 0,
+  "implementation_sha256": "64cea3a73eb608be6ecb70ab38b15dfe6dfc04c0c3a3d850d48777a07cd4b0e6",
+  "independent_test": false,
+  "interaction_diagnostics": {
+    "P21_01": {
+      "anchors": 693,
+      "anchors_with_candidate_near_support": 7,
+      "anchors_with_candidate_object_support": 86,
+      "anchors_with_mapped_objects": 290,
+      "contact_validated": false,
+      "frames": 693,
+      "frames_with_co_motion_proxy": 10,
+      "frames_with_hands": 392,
+      "frames_with_near_objects": 68,
+      "frames_with_persistent_near_objects": 14
+    },
+    "P22_103": {
+      "anchors": 794,
+      "anchors_with_candidate_near_support": 19,
+      "anchors_with_candidate_object_support": 109,
+      "anchors_with_mapped_objects": 280,
+      "contact_validated": false,
+      "frames": 794,
+      "frames_with_co_motion_proxy": 3,
+      "frames_with_hands": 263,
+      "frames_with_near_objects": 55,
+      "frames_with_persistent_near_objects": 12
+    },
+    "P24_07": {
+      "anchors": 912,
+      "anchors_with_candidate_near_support": 22,
+      "anchors_with_candidate_object_support": 147,
+      "anchors_with_mapped_objects": 412,
+      "contact_validated": false,
+      "frames": 912,
+      "frames_with_co_motion_proxy": 12,
+      "frames_with_hands": 627,
+      "frames_with_near_objects": 62,
+      "frames_with_persistent_near_objects": 17
+    },
+    "P28_111": {
+      "anchors": 764,
+      "anchors_with_candidate_near_support": 31,
+      "anchors_with_candidate_object_support": 80,
+      "anchors_with_mapped_objects": 238,
+      "contact_validated": false,
+      "frames": 765,
+      "frames_with_co_motion_proxy": 23,
+      "frames_with_hands": 654,
+      "frames_with_near_objects": 107,
+      "frames_with_persistent_near_objects": 24
+    },
+    "P30_101": {
+      "anchors": 629,
+      "anchors_with_candidate_near_support": 1,
+      "anchors_with_candidate_object_support": 11,
+      "anchors_with_mapped_objects": 81,
+      "contact_validated": false,
+      "frames": 629,
+      "frames_with_co_motion_proxy": 3,
+      "frames_with_hands": 468,
+      "frames_with_near_objects": 32,
+      "frames_with_persistent_near_objects": 5
+    }
+  },
+  "noun_vocabulary_sha256": "40f0a81c5bd06b33050df9f0bd17cd3c2fccd759f9581e4e5e04fec7562be893",
+  "numpy": "2.5.4",
+  "status": "V500B_NESTED_DEVELOPMENT_FROZEN",
+  "unique_training_subsets": 15,
+  "video_decodes": 0,
+  "video_encodes": 0
+}

@@ -1,0 +1,136 @@
+{
+  "local_retirement_confirmed": false,
+  "recovery": "Restore exact files from the original HF2 release or the local retirement archive. Historical direct GUI commands require restoration.",
+  "retired": [
+    {
+      "path": "RUN_101_OPEN_ML_DIAGNOSTICS_V170_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "277ddf4576508f649c5bbfe673c4007db4ca5b8e1d64016e3a8d04cf4016df6b"
+    },
+    {
+      "path": "RUN_106_OPT_IN_GPU_HEAD_FINETUNE_V180_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "248d068d657e537111f49b1aefbcbc36718b7e2b21acd4a2d76a9bde171265fa"
+    },
+    {
+      "path": "RUN_108_OPEN_RECOGNITION_ATLAS_V180_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "3706f990f4c1b405bd7b0fd8381e2ba200e3541ec4afc9396f85acd3924a5b95"
+    },
+    {
+      "path": "RUN_114_OPT_IN_TRAIN_ONLY_LOPO_V190_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "da48201977a2b7e908d8eb3fd74299e313c609c0359fb310979879ada49f1d60"
+    },
+    {
+      "path": "RUN_116_OPEN_FAILURE_DASHBOARD_V190_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "65e45ee215c71c7338b58371959e1fa4da71c05dc260ca3e6ff51109f33f0048"
+    },
+    {
+      "path": "RUN_183_OPEN_V350_REVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "28c9412ec26998ac0d9717432ca92cea73ecf3b338cc5fbd46886cb1437bbe85"
+    },
+    {
+      "path": "RUN_187_OPEN_V360_REVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "f85f1a3398805cd2270fcb1b6bce7ca505cfb67e57ec196234c110a7a8c299fb"
+    },
+    {
+      "path": "RUN_188_RENDER_V360_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "e6b159b665de859821d844662862ef5d31f3f050df6614dc4b8ed6e9161de29d"
+    },
+    {
+      "path": "RUN_192_RENDER_V370_AUDIO_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "87fe888016f3a0f55eb26e25121dab0dd64daa4d5eeef3b34e7fd2ec4b91f42e"
+    },
+    {
+      "path": "RUN_196_RENDER_V380_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "f344a5e363bc09dcaacbbe61aabfaafcd79361dff6b71239b7f94fd3861d93b0"
+    },
+    {
+      "path": "RUN_203_OPEN_V400_STUDIO_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "a9b77b96ae52fbf845afd9f7aff09c0c059eebec4a7e3a803c3214da3aa914ba"
+    },
+    {
+      "path": "RUN_207_OPEN_V410_STUDIO_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "faaf041749540773977ba253caf055cff7b6e40b266600d5c3415e2d0cfe728c"
+    },
+    {
+      "path": "RUN_210_OPEN_V420_STUDIO_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "e68bf47f576d1d65614a8d08442aef7b45cc5199ed595bbcaf101eaddc882197"
+    },
+    {
+      "path": "RUN_214_OPEN_V430_STUDIO_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "67e9df225df1e9f07eab92779e8cbe59a290c18d18063178a6cade6d62e747e1"
+    },
+    {
+      "path": "RUN_218_OPEN_V440_STUDIO_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "ebc03a56c6ca9c3c5cc6caec6ff86ffb0716b97fcbc6e2fa6fda7d68e68ae21a"
+    },
+    {
+      "path": "RUN_26_GENERIC_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "09c5d3d86454401a90e0ced74161652cd2c00b15ece5896ba333f22c9ed1c970"
+    },
+    {
+      "path": "RUN_27_GENERIC_PREVIEW_MP4_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "c19ad7bb6b3020e5ced0e9bb190909855924085d52481adc5f4889eb6ea8e44f"
+    },
+    {
+      "path": "RUN_28_COMPARE_GENERIC_WITH_BASELINE_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "6a9a1edb7d462f946671f56521f1dd9d4ef8645b615035c0d543af0c13a1a63d"
+    },
+    {
+      "path": "RUN_31_DIVERSE_PREVIEW_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "2a704587441455b9575ab563994a4abcfb46cc6e62c7e4adb090c681fa42a7d2"
+    },
+    {
+      "path": "RUN_32_RENDER_DIVERSE_MP4_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "6af2944fe503d3be4343ffccc7f17f5e07d181f4f3b90d01a934a72f343e2b6b"
+    },
+    {
+      "path": "RUN_33_THREE_WAY_COMPARE_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "f467266b1f6f001996ed722ecdf51ac991d7d9ba19ee3bccc0aae5405a7c64aa"
+    },
+    {
+      "path": "RUN_58_OPEN_ACTION_REVIEW_V100_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "a62e8de4b60923610b4d7733c22e84458fa77fa09bbfe69a0672bad606d9349d"
+    },
+    {
+      "path": "RUN_64_OPEN_PERFORMANCE_DASHBOARD_V110_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "d804c140515a150fe8e261c2f3cd554959b2e4c359d0760ac43872c40fcb9e25"
+    },
+    {
+      "path": "RUN_71_OPEN_TEMPORAL_DASHBOARD_V120_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "b68504e57891e54893975702044bd4ea683326f6610cc70b08fc95bcbf1f2b33"
+    },
+    {
+      "path": "RUN_75_OPEN_TEMPORAL_ERROR_DASHBOARD_V130_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "cf743cbd5477bbad854b4ceb355ed02cae4dd02542659d22e7e944d5496dbe51"
+    },
+    {
+      "path": "RUN_80_OPEN_ML_DASHBOARD_V140_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "95feb9f3c1da00373b0ac1eed11ca50fac4ba3324a54ca9c25af2b3ee448476b"
+    },
+    {
+      "path": "RUN_88_OPEN_RESEARCH_TRIAGE_V150_FRESH_WINDOWS_CMD.cmd",
+      "sha256": "25b99dd757a226119cbd926f726b2caf6d4f327d49b38a2cd1fc6aa9680e346f"
+    },
+    {
+      "path": "src/actionlens/desktop_v400.py",
+      "sha256": "67c779b7dd1cef2846cfcbd623ef153a6caa4940490c066ec46f6cecef791abd"
+    },
+    {
+      "path": "src/actionlens/desktop_v410.py",
+      "sha256": "8b98f2ae36e9917d76df4210d541c5e72b017f74e1736625a4ceb4fdf910b174"
+    },
+    {
+      "path": "src/actionlens/desktop_v420.py",
+      "sha256": "76dd6dff07da8af143d58f6b04592a1b7cfec90cdb5706d3cb0ec3212d0c883a"
+    },
+    {
+      "path": "src/actionlens/desktop_v430.py",
+      "sha256": "37eb9e08194a268b779d7d68bd62386bf233e8174f3a8175421600e4905e6fb5"
+    },
+    {
+      "path": "src/actionlens/desktop_v440.py",
+      "sha256": "646bbb90077b7106287c2e5adbdd4ace2bbc04c7e63d665fd0bab5ffca56c43e"
+    }
+  ],
+  "upstream_release": "ActionLens_v0.50D_HF2_Variable_Width_EPIC_Identifiers.zip",
+  "upstream_sha256": "cee334b96fa449a0814792116f3060e2aeac43251956d32fa921c4748966406c"
+}

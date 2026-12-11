@@ -1,29 +1,36 @@
-# ActionLens — Action-aware first-person video summarization (v0.49.0)
+# ActionLens
 
-Research software for egocentric verb–noun recognition, object/hand perception, temporal action localization and approximately 15% duration video summaries. The production reference is unchanged; learned methods are experimental.
+**v0.50.0 — Research publication snapshot**
 
-## Latest verified development results
+ActionLens investigates egocentric action recognition and semantic video summarization with a configurable duration budget (15% in the reported experiments). It combines pretrained verb/noun recognition, cache-first factorized reranking, confidence analysis, hand/object proximity evidence and event-aware summary selection.
 
-Five previously inspected EPIC-KITCHENS-100 training participants; 2,751 eligible anchors. Nested participant-disjoint evaluation excludes each outer participant from reranker training, inner selection and calibration. It does **not** establish untouched independent generalization; original TSM training exposure is unchanged.
+## Latest findings
 
-| Method | Accuracy | Macro F1 | Internal temporal mAP |
+| Evaluation | Reference action accuracy | Factorized action accuracy | Eligible anchors |
 |---|---:|---:|---:|
-| Reference | 55.62% | 38.78% | 0.338434 |
-| Equal-scale | 57.47% | 43.71% | 0.400007 |
-| Learned compatibility | 58.27% | 40.89% | 0.384511 |
-| Factorized (selected in all outer folds) | 59.69% | 41.35% | 0.393650 |
-| Sequence | 59.80% | 40.38% | 0.375482 |
+| Five-participant development CV | 55.62% | 59.69% | 2,751 |
+| Two-participant project-held-out evaluation | 20.17% | 22.19% | 347 |
 
-Complete v0.49 native research run: 89.45 s on the owner's Windows machine; zero new backbone inference or media decoding. Native focused gate: 13/13 tests. Full cumulative regression not rerun. Top-50 action oracle 2,666/2,751 (96.91%), a ground-truth diagnostic rather than achieved accuracy. Human summary quality and independent evaluation remain unvalidated.
+Factorized reranking improved both held-out participants, but the absolute generalization gap is substantial. Temporal neural and legacy interaction experiments did not beat the factorized recognition control. On the held-out cohort, continuity and consensus summaries each covered at least half of 21 of 103 annotated events versus 15 for uniform sampling. These are annotation proxies, not human preference or official challenge scores. No automatic production promotion.
 
-## Reproduce
+- [Consolidated research report](research/RESULTS_V050.md)
+- [Historical and current findings](research/findings/README.md)
+- [Recognition metrics CSV](research/findings/v0.50_recognition_metrics.csv) and [summary metrics CSV](research/findings/v0.50_summary_metrics.csv)
+- [Reproducibility guide](REPRODUCIBILITY.md) and [release history](RELEASE_NOTES.md)
+- [Held-out protocol](research/findings/v0.50D/frozen_protocol.json) and [source/evidence provenance](research/reproduction/)
 
-- [Reproduction guide and required inputs](REPRODUCIBILITY.md)
-- [v0.49 method details](docs/V490_ADVANCED_RECOGNITION.md)
-- [v0.48 nested evaluation](docs/V480_LEARNED_RECOGNITION.md)
-- [All available curated native research findings](research/findings/README.md)
-- [Historical release notes](RELEASE_NOTES.md) and [historical README](docs/HISTORICAL_README.md)
+## Repository layout
 
-`python research/verify_publication.py` verifies publication integrity and aggregate metrics without any media, GPU or additional dependencies. Native Windows cached reproduction uses `RUN_231_VERIFY_V490_QUICK_WINDOWS_CMD.cmd` and `RUN_232_ADVANCED_RESEARCH_V490_WINDOWS.ps1` once the original external inputs and environment are present. See the guide for limitations and exact checksums.
+`src/actionlens/` contains algorithms and the retained interface; `scripts/` and root Windows launchers provide experiments; `tests/` contains regressions; `docs/` contains historical stage guides; `research/` contains curated results and input fingerprints. The v0.46 Studio launcher remains `RUN_225_OPEN_V460_STUDIO_FRESH_WINDOWS_CMD.cmd`. The earlier five desktop interfaces and 27 launchers are retired from this snapshot; historical algorithms remain for reproducibility. Historical direct GUI commands may require restoration.
 
-No dataset videos, original annotations, pretrained weights, virtual environments, user logs or private local predictions are redistributed. Obtain external assets under their original terms. No new software license is asserted; review existing rights before redistribution or licensing.
+## Start here
+
+Run `python research/verify_publication.py` from the repository root for a standard-library-only publication audit. It does not download data or run inference. A fresh clone does not include local data, weights, environments or cached probabilities. Read [REPRODUCIBILITY.md](REPRODUCIBILITY.md) before executing research or GUI commands. On an existing compatible native Windows installation use the focused RUN_227–240 gates as documented; do not rerun expensive completed experiments.
+
+## Data and external models
+
+EPIC-KITCHENS videos and annotations, pretrained checkpoints and third-party assets must be obtained from their official sources under their applicable terms. This repository does not redistribute these assets or the private original evidence archives. See [publication scope](PUBLICATION_NOTES.md).
+
+## Open research questions
+
+Noun recognition under domain shift, calibrated abstention, active-object perception, verified hand–object contact, a larger untouched evaluation cohort and blinded human evaluation remain unresolved. P18/P32 are now inspected diagnostic participants and must not be treated as untouched after tuning.

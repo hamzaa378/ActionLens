@@ -1,3 +1,28 @@
+# Reproducing ActionLens v0.50.0
+
+## 1. Public audit (no external dependencies)
+
+Run `python research/verify_publication.py`. It checks all snapshot file hashes, recalculates classification metrics from published confusion tables, verifies summary aggregates from per-video records and checks available provenance linkage. It does not reproduce model fitting, annotation alignment, inference, encoded output or human evaluations.
+
+## 2. Reproduce the native experiments on the original installation
+
+The snapshot is not a self-contained executable install. Retain the original HF2 installation, its native Python environments, and all protected inputs. Do not replace the permanent project with this publication snapshot. Exact historical inputs and fingerprints are documented in the guides below and the previous v0.49 reproduction notes.
+
+| Stage | Native guide | Focused verification | Research command |
+|---|---|---|---|
+| A | `docs/V500A_TEMPORAL_RECOGNITION.md` | RUN_233 | RUN_234 |
+| B | `docs/V500B_INTERACTION_RECOGNITION.md` | RUN_235 | RUN_236 |
+| C | `docs/V500C_SEMANTIC_SUMMARY.md` | RUN_237 | RUN_238 |
+| D HF2 | `docs/V500D_HELDOUT_VALIDATION.md` | RUN_239 | RUN_240 (inventory only), then freeze/predict/score/bundle |
+
+For A/B/C reuse original development caches and evidence as prescribed. For D preserve the original job `reports/v500d/heldout_20261208_190640_361` including `protocol.json`, `model.json`, `predictions.json`, `score.json`, and both `cache/<video>/recognition_cache.json` files. Preserve the original media and validation CSV; the public protocol records their hashes. Check the exact evidence SHA-256 values in `research/reproduction/v050_evidence_index.json`. Do not rewrite frozen artifacts or regenerate them to force a checksum match. Existing D scoring refuses overwrites. New inference requires a separately reviewed frozen protocol and explicit authorization. P18/P32 must not be reused as untouched test subjects after inspecting their results.
+
+For a full native source regression (without launching research inference), from a compatible local installation: ` .\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py" -q `. Review dependencies and fixtures first. The package does not claim that this has passed. Five retired desktop GUI modules and historical launchers can be restored from the verified original HF2 release if needed for historical direct GUI execution.
+
+## 3. Historical v0.49 exact-cache instructions
+
+The following original guide describes the previous publication and its specific input paths. Its historical scope and version numbers are intentional.
+
 # Reproducing ActionLens v0.49.0
 
 ## Scope and tiers
